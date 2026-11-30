@@ -58,7 +58,7 @@ Reemplaza a la edición anterior del PMS. Lo más importante que cambia:
   </tbody>
 </table>
 
-Tiene el mismo formato que **Cargar reserva**: tarjetas, un **?** con la explicación de los campos que generan dudas (CC, CCO, fecha límite) y una barra fija al pie con el resumen de lo que se va a guardar.
+Tiene el mismo formato que **Cargar reserva**: tarjetas, un **?** con la explicación de los campos que generan dudas (CC, CCO, fecha de cancelación automática) y una barra fija al pie con el resumen de lo que se va a guardar.
 
 ---
 
@@ -191,7 +191,7 @@ Si el titular que sale **ya hizo check-in**, antes de cambiarlo aparece el aviso
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Idioma</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El de los mails y la confirmación del huésped.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Mutadores</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El origen de la reserva.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Punto de venta</b> y <b>Establecimiento</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Dónde se vendió y en qué establecimiento está. <b>Cambiar el establecimiento recalcula los importes</b>: el resumen lo avisa antes de guardar.</td></tr>
-    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Fecha límite de bloqueo</b> <span style={{color:'#64748b'}}>(?)</span></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Hasta esa fecha la reserva sigue activa y con las habitaciones bloqueadas aunque el huésped no haya pagado ni dado una garantía. Si llega sin pago ni garantía, vence y libera el inventario. Tiene <b>Quitar</b>.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Fecha de cancelación automática</b> <span style={{color:'#64748b'}}>(?)</span></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Hasta esa fecha la reserva sigue activa y con las habitaciones bloqueadas aunque el huésped no haya pagado ni dado una garantía. Si llega la fecha sin pago ni garantía, el sistema la cancela sola (pasa a Caídas) y libera las habitaciones. Tiene <b>Quitar</b>: sin fecha, la reserva no se cancela sola.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Late check-out</b> y <b>Tax Free</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Interruptores. Late check-out se ve sin habitaciones asignadas; con habitaciones, va en cada habitación. Tax Free muestra el desglose en Pagos y Facturación.</td></tr>
   </tbody>
 </table>
@@ -248,7 +248,7 @@ La barra del pie lista **qué se va a guardar** a medida que editas. Si no cambi
 
 Al tocar **Guardar cambios** aparece *"Los cambios se guardaron correctamente"* y:
 
-- Se guardan **solo los campos que cambiaste**. Corregir el email, la fecha límite o las copias **no recalcula importes** ni saca la reserva del pase automático de preventa a venta.
+- Se guardan **solo los campos que cambiaste**. Corregir el email, la fecha de cancelación automática o las copias **no recalcula importes** ni saca la reserva del pase automático de preventa a venta.
 - Cada cambio queda en el historial de la reserva con el usuario que lo hizo.
 - La ocupación se actualiza solo si cambiaste el titular o los huéspedes.
 - **El plano, la cabecera y la lista de reservas se actualizan solos**, también en las pantallas que tu equipo tiene abiertas.
