@@ -43,7 +43,7 @@ description: "En esta guía explicaremos cómo cargar una reserva desde la Aplic
 * **Moneda:** Definir en qué moneda se gestionará la carga de la tarifa.
 * **Comentarios de la reserva:** Campo opcional para dejar especificaciones del huésped.
 * **Carpeta:** Elija si esta reserva se cargará como Nueva (Pendiente de Confirmación) o como una reserva Confirmada (Garantizada).
-* **Fecha de bloqueo:** Se habilita al seleccionar la carpeta Nueva para que se defina hasta cuándo se mantendrá activa y el inventario bloqueado para la reserva si el huésped no abona o no garantiza la misma.
+* **Fecha de cancelación automática:** Se habilita al seleccionar la carpeta Nueva. Si la reserva no se paga ni se garantiza hasta esta fecha, el sistema la cancela sola (pasa a Caídas) y libera la habitación. Si se deja vacía, la reserva no se cancela sola.
 * **Facturar a:** Por si se debe emitir el comprobante a otra persona o empresa distinta al huésped titular de la reserva.
 * **Código externo:** Se coloca el código cuando se realiza carga manual de una reserva de otro canal de venta.
 * **Mutadores:** Permite agrupar las reservas y los clientes en grupos.
@@ -52,6 +52,10 @@ description: "En esta guía explicaremos cómo cargar una reserva desde la Aplic
 <Frame>
   <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-Apr-28-2022-04-17-46-71-PM.png" alt="Campos de datos de la reserva" />
 </Frame>
+
+<Note>
+  En la captura el campo aparece con su nombre anterior, «Fecha de bloqueo». Ahora se llama «Fecha de cancelación automática».
+</Note>
 
 **5-** Seleccionar Buscar habitaciones.
 
