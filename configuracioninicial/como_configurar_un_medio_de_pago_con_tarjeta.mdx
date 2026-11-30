@@ -69,6 +69,24 @@ Esta guía es parte de [¿Cómo gestionar los medios de pago?](/configuracionini
     </Frame>
   </Step>
 
+  <Step title="Elige en cuántas cuotas puede pagar el huésped">
+    Esta pregunta aparece solo en los medios con tarjeta que cobran con Payway. Las cuotas se cargan en la credencial de Payway, en Marketplace (Integraciones); aquí eliges cuáles de ellas ofrece este medio:
+
+    * **Todas las de la credencial**: el huésped ve todas las cuotas de la credencial, como hasta ahora.
+    * **Solo en 1 pago**: el huésped no ve el selector de cuotas.
+    * **Elegir cuotas**: solo las cantidades que marques. Cada una indica con qué tarjetas aplica y si es sin interés o con recargo. 1 pago siempre está y no se puede desmarcar.
+
+    El motor de reservas y los links de pago respetan esta elección. Debajo del nombre del medio, el huésped ve en verde hasta cuántas cuotas puede pagar y, si no aplican a todas las tarjetas, con cuáles. Si ingresa una tarjeta que en este medio no tiene cuotas, un aviso en verde le indica que paga en 1 pago, sin impedirle seguir.
+
+    <Tip>
+      Para tener una tarifa en 1 pago y otra en cuotas con la misma credencial, crea dos medios de pago: uno con **Solo en 1 pago** y otro con **Elegir cuotas** y, por ejemplo, **3 cuotas**. Luego asigna cada uno a la política de pago de su tarifa en el paso **¿Alguna condición adicional?**.
+    </Tip>
+
+    <Note>
+      **Cobrar reserva** desde el PMS siempre ofrece todas las cuotas de la credencial, elijas lo que elijas aquí.
+    </Note>
+  </Step>
+
   <Step title="Selecciona las marcas de tarjeta">
     Especifica qué marcas de tarjeta son aceptadas. Puedes optar por aceptar todas las marcas, las mismas que están configuradas en el punto de venta, o seleccionar manualmente marcas específicas como **VISA** y **Mastercard**.
 
