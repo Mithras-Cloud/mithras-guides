@@ -7,7 +7,7 @@ description: "Este procedimiento detalla cómo crear un link de pago desde una r
 Si la reserva tiene una tarjeta guardada, puedes cobrarla directamente con **Cobrar reserva**, sin enviarle un link al huésped. Consulta la guía **Procesar Cobros de Reservas a través de un Procesador de Pagos**.
 </Note>
 
-Usa un link de pago cuando el huésped no dejó una tarjeta o la tarjeta que dejó es inválida. El link se crea desde la reserva y el huésped lo recibe por email o por el canal que prefieras.
+Usa un link de pago cuando el huésped no dejó una tarjeta o la tarjeta que dejó es inválida. También sirve para pedirle una tarjeta en garantía cuando la reserva ya está pagada. El link se crea desde la reserva y el huésped lo recibe por email o por el canal que prefieras.
 
 **1. Abre la reserva y presiona Link de pago**
 
@@ -90,6 +90,22 @@ El huésped abre el link y paga con alguno de los medios de pago que elegiste. E
 
 <Note>
 Si el pago no se puede procesar, el huésped ve un aviso y **no se le cobra nada**. Mientras el link siga vigente, puede volver a abrirlo e intentar con otro medio de pago. Si el aviso dice que el monto no coincide con su reserva, revisa el saldo y la moneda de la reserva antes de crear un link nuevo.
+</Note>
+
+**Pedir una tarjeta en garantía si la reserva ya está pagada**
+
+Si la reserva ya está pagada y todavía no pasó su fecha de egreso (el check-out), **Link de pago** sigue habilitado, también el mismo día del egreso. El link que creas solo le pide al huésped una tarjeta en garantía:
+
+* El monto queda en **0,00** y no se puede cambiar. Los atajos se ven apagados y el recuadro dice **Reserva pagada**.
+* El único medio de pago es **Tarjeta en garantía**.
+* Lo envías con **Enviar por email** o **Copiar link**, como cualquier otro link.
+
+![Ventana Crear link de pago de una reserva pagada, con el monto en 0,00, Reserva pagada y el aviso de tarjeta en garantía resaltados](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/359227538461f8e3175cdb99cc90230968810dda0d.png)
+
+Al abrir el link, el huésped ve el mensaje «Tu reserva ya está pagada. El establecimiento te solicita una tarjeta en garantía para tu estadía. No se realizarán cobros en este momento.» y guarda su tarjeta con **Guardar tarjeta**. La reserva no cambia: conserva su medio de pago y lo que ya se pagó.
+
+<Note>
+Pasada la fecha de egreso, una reserva pagada ya no permite crear links de pago.
 </Note>
 
 <Tip>
