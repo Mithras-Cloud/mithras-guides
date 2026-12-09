@@ -839,6 +839,14 @@
               "motordereservasv10/como_cobro_una_reserva_desde_el_pms",
               "motordereservasv10/presupuesto_personaliza_el_presupuesto_que_reciben_tus_huespedes"
             ]
+          },
+          {
+            "group": "Pxsol IA",
+            "pages": [
+              "pxsol_ia/que_es_pxsol_ia",
+              "pxsol_ia/que_son_los_agentes",
+              "pxsol_ia/que_son_las_rutinas"
+            ]
           }
         ]
       }
