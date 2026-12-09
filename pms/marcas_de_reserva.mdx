@@ -1,0 +1,267 @@
+---
+title: Marcas de reserva
+description: Guía de uso de las marcas de reserva — cómo destacar una reserva con un color y un motivo, para toda la reserva o solo algunas habitaciones; dónde se ve la marca (plano, panel del plano, ficha, Habitaciones y huéspedes y lista de reservas, en Apex y en el PMS), cómo se edita o se quita, cuándo se quita sola y qué permisos hacen falta.
+lang: es
+---
+
+<div style={{borderRadius:'20px',overflow:'hidden',border:'1px solid #e2e8f0',background:'#fff',boxShadow:'0 20px 60px rgba(15,23,42,.12)',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',margin:'0 0 24px'}}>
+  <div style={{background:'linear-gradient(135deg,#7f1d1d,#b91c1c 55%,#f97316)',color:'#fff',padding:'46px 40px'}}>
+    <div style={{fontSize:'12px',letterSpacing:'.18em',textTransform:'uppercase',color:'#fed7aa',fontWeight:700}}>Mithras · Guía de uso</div>
+    <div style={{fontSize:'42px',lineHeight:1.08,fontWeight:800,margin:'12px 0 8px'}}>Marcas de reserva</div>
+    <div style={{fontSize:'16px',color:'#ffedd5',maxWidth:'600px'}}>«Espera transferencia», «llega tarde», «cliente VIP»: marca la reserva con un color y un motivo y tu equipo la ve en el plano, la ficha y la lista sin abrirla. Para toda la reserva o solo algunas habitaciones.</div>
+    <div style={{display:'flex',flexWrap:'wrap',gap:'8px',marginTop:'24px'}}>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>Color y motivo · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>Por habitación · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>En el plano · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>En la lista · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>Apex y PMS</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>Se quita sola</span>
+    </div>
+  </div>
+  <div style={{padding:'20px 40px',color:'#64748b',fontSize:'12.5px'}}>Guía de uso · <b style={{color:'#0f172a'}}>Diciembre 2026</b></div>
+</div>
+
+## Contenido
+
+1. Qué es una marca
+2. Marcar una reserva
+3. El diálogo de la marca
+4. Marcar solo algunas habitaciones
+5. La marca en el plano de ocupación
+6. La marca en la ficha de la reserva
+7. La marca en Habitaciones y huéspedes
+8. La marca en la lista de reservas
+9. Editar o quitar la marca
+10. Cuándo se quita sola
+11. Permisos y actualización
+12. Preguntas frecuentes
+
+---
+
+## 1. Qué es una marca
+
+Una **marca** es un aviso visual sobre una reserva: un **color** y un **motivo** corto. Sirve para las reservas que piden atención, sin inventar un estado nuevo ni escribirlo en las observaciones, donde nadie lo ve.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué tiene</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Detalle</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Motivo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Obligatorio, hasta 120 caracteres. Por ejemplo, <i>Espera transferencia</i>.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Color</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Uno de los siete colores fijos o uno propio, con el selector de tono o su código HEX.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Alcance</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Toda la reserva o solo algunas de sus habitaciones.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Quién y cuándo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Queda registrado quién la puso y quién la editó por última vez, con la fecha.</td></tr>
+  </tbody>
+</table>
+
+<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>Cada reserva tiene una sola marca a la vez.</b> Si necesitas otro motivo, edita la marca que ya tiene. Arma tu propio código de colores con el equipo, por ejemplo <b>rojo = falta pago</b>, <b>amarillo = llega tarde</b>, <b>violeta = VIP</b>.</div>
+
+---
+
+## 2. Marcar una reserva
+
+Se marca desde varios lugares, en Apex y en el PMS. Todos abren el mismo diálogo (sección 3).
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Desde</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Cómo</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Arranca con</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Ficha de la reserva</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>⋯ Más acciones → Marcar reserva</b> (Apex y PMS). Si ya tiene marca, la opción dice <b>Editar marca</b>.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Todas las habitaciones tildadas.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Habitaciones y huéspedes</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Menú de la habitación → <b>Marcar habitación</b> (Apex y PMS).</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Solo esa habitación tildada.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Plano de ocupación</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Clic en la pastilla → en el panel de la reserva, <b>Editar</b> junto a la marca.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Lo que ya tiene marcado.</td></tr>
+  </tbody>
+</table>
+
+1. Escribe el **Motivo**.
+2. Elige el **Color**.
+3. Revisa las **Habitaciones** tildadas.
+4. Toca **Guardar**. Aparece el aviso **Reserva marcada**.
+
+---
+
+## 3. El diálogo de la marca
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
+  <div style={{height:'30px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',gap:'5px',padding:'0 10px'}}><span style={{marginLeft:'4px',fontSize:'11.5px',fontWeight:700,color:'#334155'}}>Marcar reserva</span></div>
+  <div style={{padding:'16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'12.5px',color:'#0f172a'}}>
+    <div style={{fontSize:'10.5px',color:'#64748b',marginBottom:'12px'}}>Destaca la reserva en el plano con un color y un motivo. La marca se quita sola al finalizar, cancelar o pasar a no-show.</div>
+    <div style={{fontSize:'11px',fontWeight:600}}>Motivo<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff'}}>Espera transferencia</div></div>
+    <div style={{fontSize:'11px',fontWeight:600,marginTop:'14px'}}>Color</div>
+    <div style={{display:'flex',alignItems:'center',gap:'6px',marginTop:'4px'}}>
+      <span style={{width:'26px',height:'26px',borderRadius:'4px',border:'1px solid #e2e8f0',background:'conic-gradient(#EF4444, #EAB308, #22C55E, #06B6D4, #3B82F6, #A855F7, #EC4899, #EF4444)'}} />
+      <span style={{width:'1px',height:'24px',background:'#e2e8f0',margin:'0 4px'}} />
+      <span style={{width:'26px',height:'26px',borderRadius:'4px',background:'#DC2626',boxShadow:'0 0 0 2px #fff, 0 0 0 4px #0f172a',color:'#fff',display:'flex',alignItems:'center',justifyContent:'center',fontSize:'13px',fontWeight:800}}>✓</span>
+      <span style={{width:'26px',height:'26px',borderRadius:'4px',background:'#F97316'}} />
+      <span style={{width:'26px',height:'26px',borderRadius:'4px',background:'#EAB308'}} />
+      <span style={{width:'26px',height:'26px',borderRadius:'4px',background:'#16A34A'}} />
+      <span style={{width:'26px',height:'26px',borderRadius:'4px',background:'#2563EB'}} />
+      <span style={{width:'26px',height:'26px',borderRadius:'4px',background:'#4F46E5'}} />
+      <span style={{width:'26px',height:'26px',borderRadius:'4px',background:'#7C3AED'}} />
+    </div>
+    <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginTop:'14px'}}><span style={{fontSize:'11px',fontWeight:600}}>Habitaciones</span><span style={{fontSize:'10.5px',fontWeight:700,padding:'3px 9px',borderRadius:'6px',background:'#0f172a',color:'#fff'}}>Desmarcar todas</span></div>
+    <div style={{border:'1px solid #e2e8f0',borderRadius:'6px',background:'#fff',padding:'6px 8px',marginTop:'4px',lineHeight:'1.9'}}>
+      ☑ Habitación 1 · 101 (DBL) · 12/12–15/12<br/>
+      ☑ Habitación 2 · 102 (DBL) · 12/12–15/12
+    </div>
+    <div style={{fontSize:'10.5px',color:'#64748b',marginTop:'4px'}}>Con todas elegidas se marca la reserva entera, también las habitaciones que se agreguen después.</div>
+    <div style={{display:'flex',justifyContent:'flex-end',marginTop:'14px'}}><span style={{fontSize:'11px',fontWeight:700,padding:'5px 14px',borderRadius:'6px',background:'#0f172a',color:'#fff'}}>Guardar</span></div>
+  </div>
+</div>
+*El diálogo en Apex. En el PMS tiene el mismo diseño.*
+
+### Motivo
+
+Un texto corto, de hasta 120 caracteres, que dice por qué la reserva está marcada. Es lo que se lee al pasar el mouse por la bandera en el plano y en la lista, así que conviene que sea claro: *Espera transferencia*, *Llega 2 a. m.*, *Pidió cuna*, *VIP: aniversario*.
+
+### Color
+
+- **Siete colores fijos**, en el orden del arcoíris: rojo, naranja, amarillo, verde, azul, índigo y violeta. Toca uno y queda elegido (✓).
+- **Color propio**: el primer cuadrado, multicolor y separado de los fijos. Abre un selector donde eliges el tono o escribes el código **HEX** (por ejemplo, `#0EA5E9`). Al elegir un color propio, el cuadrado toma ese color.
+
+### Habitaciones
+
+La lista muestra **todas las habitaciones de la reserva**, con su número en la reserva, la habitación, la categoría y las fechas. Las fechas distinguen dos períodos en la misma habitación. Con dos o más habitaciones aparece **Marcar todas** / **Desmarcar todas**. La sección 4 explica cómo funciona.
+
+---
+
+## 4. Marcar solo algunas habitaciones
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Tildas</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Queda marcada</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Todas</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Toda la reserva</b>, también las habitaciones que se le agreguen después.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Algunas</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Solo esas habitaciones. En el plano, solo sus pastillas llevan la marca.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Ninguna</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No se puede guardar: <i>Elige al menos una habitación.</i></td></tr>
+  </tbody>
+</table>
+
+Ejemplo: en una reserva de tres habitaciones, solo la 102 pidió cuna. Desde **Habitaciones y huéspedes**, en el menú de la 102, **Marcar habitación** abre el diálogo con esa sola tildada. Escribe *Pidió cuna*, elige el color y guarda.
+
+<div style={{border:'1px solid #fde68a',background:'#fffbeb',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#78350f',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>Si quitas de la reserva las habitaciones marcadas</b>, la marca sigue en la reserva, pero la ficha avisa: <i>Las habitaciones marcadas ya no están en la reserva: edita la marca para elegir otras.</i></div>
+
+---
+
+## 5. La marca en el plano de ocupación
+
+La pastilla **conserva el color de su estado** (confirmada, in house, etc.) y suma un **borde** y una **bandera** del color de la marca. Al pasar el mouse por la bandera dice **Marca: motivo**.
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
+  <div style={{padding:'16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'11.5px',display:'grid',gridTemplateColumns:'60px 1fr',gap:'4px',alignItems:'center'}}>
+    <b>101</b><div style={{background:'#dbeafe',border:'2px solid #DC2626',borderRadius:'6px',padding:'3px 8px',display:'flex',gap:'6px',alignItems:'center'}}><span style={{background:'#DC2626',color:'#fff',fontSize:'9.5px',fontWeight:800,padding:'1px 5px',borderRadius:'4px'}}>⚑</span>Gómez Laura <span style={{marginLeft:'auto',fontSize:'10px',color:'#64748b'}}>Marca: Espera transferencia</span></div>
+    <b>102</b><div style={{background:'#dbeafe',border:'2px solid #DC2626',borderRadius:'6px',padding:'3px 8px',display:'flex',gap:'6px',alignItems:'center'}}><span style={{background:'#DC2626',color:'#fff',fontSize:'9.5px',fontWeight:800,padding:'1px 5px',borderRadius:'4px'}}>⚑</span>Gómez Laura</div>
+    <b>103</b><div style={{background:'#dcfce7',border:'2px solid #7C3AED',borderRadius:'6px',padding:'3px 8px',display:'flex',gap:'6px',alignItems:'center'}}><span style={{background:'#7C3AED',color:'#fff',fontSize:'9.5px',fontWeight:800,padding:'1px 5px',borderRadius:'4px'}}>⚑</span>Pérez Martín</div>
+    <b>104</b><div style={{background:'#dbeafe',border:'1px solid #93c5fd',borderRadius:'6px',padding:'4px 8px'}}>Sosa Ana</div>
+  </div>
+</div>
+*101 y 102: una reserva marcada entera en rojo. 103: otra reserva, en violeta. 104: sin marca.*
+
+- Si la marca es solo de algunas habitaciones, **solo esas pastillas** llevan borde y bandera.
+- Las **reservas sin habitación asignada** también muestran la bandera en su tarjeta.
+
+### El panel de la reserva
+
+Al hacer clic en una pastilla, el panel que se abre muestra la marca con su color, el motivo y las habitaciones marcadas. **Editar** abre el diálogo para cambiarla o quitarla **sin salir del plano**.
+
+---
+
+## 6. La marca en la ficha de la reserva
+
+En Apex, la ficha muestra una **franja con la marca**:
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
+  <div style={{padding:'16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'12px',color:'#0f172a'}}>
+    <div style={{borderLeft:'4px solid #DC2626',background:'#fff',border:'1px solid #fecaca',borderRadius:'8px',padding:'10px 12px',display:'flex',gap:'10px',alignItems:'flex-start'}}>
+      <span style={{color:'#DC2626',fontSize:'15px'}}>⚑</span>
+      <div style={{flex:1}}><b>Espera transferencia</b><div style={{fontSize:'10.5px',color:'#64748b',marginTop:'2px'}}>Toda la reserva · Marcada por Laura Díaz el 09/12 · editada por Pablo Ruiz el 10/12</div></div>
+      <span style={{fontSize:'10.5px',fontWeight:700,color:'#334155'}}>Editar</span>
+    </div>
+  </div>
+</div>
+
+- **Motivo** y **color**.
+- **A qué alcanza**: toda la reserva o las habitaciones marcadas.
+- **Quién la marcó** y, si alguien la cambió después, **quién la editó**, con la fecha.
+
+Desde la franja se abre el diálogo para editarla o quitarla.
+
+---
+
+## 7. La marca en Habitaciones y huéspedes
+
+En **Habitaciones y huéspedes** (Apex y PMS), cada habitación marcada muestra una **bandera** del color de la marca junto a sus etiquetas. Al pasar el mouse muestra el motivo, y al tocarla se abre la marca para editarla.
+
+El menú de cada habitación suma **Marcar habitación** (o **Editar marca**, si la reserva ya tiene una).
+
+---
+
+## 8. La marca en la lista de reservas
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
+  <div style={{padding:'12px 16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'11.5px',color:'#0f172a'}}>
+    <div style={{display:'grid',gridTemplateColumns:'110px 1fr 90px',gap:'0',background:'#fff',border:'1px solid #e2e8f0',borderRadius:'6px',overflow:'hidden'}}>
+      <div style={{padding:'6px 8px',borderLeft:'4px solid #DC2626',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',gap:'5px'}}><b>12364691</b><span style={{background:'#DC2626',color:'#fff',fontSize:'9px',padding:'1px 4px',borderRadius:'3px'}}>⚑</span></div>
+      <div style={{padding:'6px 8px',borderBottom:'1px solid #e2e8f0'}}>Gómez Laura</div>
+      <div style={{padding:'6px 8px',borderBottom:'1px solid #e2e8f0'}}>12/12–15/12</div>
+      <div style={{padding:'6px 8px',borderLeft:'4px solid transparent',display:'flex',alignItems:'center'}}><b>12364702</b></div>
+      <div style={{padding:'6px 8px'}}>Sosa Ana</div>
+      <div style={{padding:'6px 8px'}}>13/12–14/12</div>
+    </div>
+  </div>
+</div>
+
+- La fila de una reserva marcada lleva un **borde del color de la marca** en el canto izquierdo.
+- Junto al número de reserva aparece una **bandera**: al pasar el mouse dice **Marca: motivo**.
+- **El orden de la lista no cambia**: la marca destaca la reserva, no la mueve.
+
+---
+
+## 9. Editar o quitar la marca
+
+Abre el diálogo desde cualquiera de los lugares de la sección 2 (la opción ahora dice **Editar marca**), desde la franja de la ficha o desde la bandera de la habitación.
+
+- **Cambiar** el motivo, el color o las habitaciones → **Guardar**. Aviso: **Marca actualizada**.
+- **Quitar**: toca **Quitar marca** y después **Confirmar: quitar marca**. Aviso: **Marca quitada**. La reserva deja de verse marcada en todas partes.
+
+---
+
+## 10. Cuándo se quita sola
+
+La marca es para reservas **vivas**. Se quita sola cuando la reserva:
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Pasa a</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Ejemplos</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Finalizada</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Se hizo el check-out y la reserva se finalizó.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Cancelada</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No venta, caída o fusionada con otra reserva.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>No-show</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El huésped no se presentó.</td></tr>
+  </tbody>
+</table>
+
+Así no quedan marcas viejas en reservas que ya no piden atención. Una reserva finalizada, cancelada o en no-show **no se puede marcar**: la opción no aparece.
+
+---
+
+## 11. Permisos y actualización
+
+- **Para marcar, editar o quitar** hace falta **permiso de edición en Reservas**. Sin ese permiso la marca **se ve** en todas partes, pero las opciones para cambiarla no aparecen.
+- **Al instante**: al guardar o quitar una marca, tu plano, tu ficha y tu lista se actualizan solos. Si otro usuario tiene abierto el plano o la lista, ve la marca al recargar la página.
+- La marca es un **dato interno del hotel**: no llega a los canales, al motor de reservas ni a los mails al huésped.
+
+---
+
+## 12. Preguntas frecuentes
+
+**¿Puedo poner dos marcas en la misma reserva?**
+No. Cada reserva tiene una sola marca. Si cambia el motivo, edítala. Si dos habitaciones necesitan avisos distintos, escribe los dos en el motivo (*102 cuna · 103 llega tarde*).
+
+**Marqué la reserva entera y después le agregué una habitación. ¿La nueva queda marcada?**
+Sí. Con todas las habitaciones tildadas, la marca es de toda la reserva y alcanza a las que se agreguen después. Si marcaste solo algunas, la nueva no queda marcada.
+
+**No veo «Marcar reserva» en Más acciones.**
+Revisa dos cosas: que tu usuario tenga permiso de edición en Reservas y que la reserva no esté finalizada, cancelada ni en no-show.
+
+**La ficha dice que las habitaciones marcadas ya no están en la reserva.**
+Se quitaron o cambiaron las habitaciones que tenían la marca. Abre **Editar marca**, tilda las habitaciones que correspondan y guarda, o quita la marca.
+
+**¿La marca cambia el estado o el orden de la reserva?**
+No. La pastilla conserva el color de su estado y la lista mantiene su orden. La marca solo suma el borde y la bandera.
+
+**¿Dónde veo quién la puso?**
+En la franja de la marca en la ficha: **Marcada por** y, si se cambió, **editada por**, con la fecha.
