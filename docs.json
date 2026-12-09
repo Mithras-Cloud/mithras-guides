@@ -492,7 +492,8 @@
               "pms/informes_nova_quien_puede_ver_cada_informe",
               "pms/editar_reserva",
               "pms/reservas_de_grupo",
-              "pms/importar_reservas"
+              "pms/importar_reservas",
+              "pms/marcas_de_reserva"
             ]
           },
           {
