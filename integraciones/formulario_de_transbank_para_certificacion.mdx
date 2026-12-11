@@ -1,0 +1,108 @@
+---
+title: "Interno: Configuración y Homologación de Integración con WebPay Plus"
+description: "Este documento detalla el procedimiento completo para ejecutar el kit de pruebas de homologación con WebPay Plus. El objetivo es validar que las transacciones de prueba se procesen correctamente antes de activar la funcionalidad para los clientes."
+---
+
+<Steps>
+  <Step title="Instalá la Integración">
+    Para iniciar la configuración, primero el cliente tiene que localizar e instalar la aplicación de WebPay Plus desde la app Integraciones. desde aquí el cliente acepta los términos y condiciones de PxsolPay.
+  </Step>
+
+  <Step title="Configurá las Credenciales">
+    Una vez instalada la integración, el sistema redirige al cliente a la pantalla de configuración, donde tiene que añadir las credenciales. Donde el primer paso que debe hacer es completar un formulario con todos los datos de su cuenta de WebPay para que desde Pxsol se pueda avanzar con la homologación.&#x20;
+  </Step>
+
+  <Step title="Ejecutá el Kit de Homologación">
+    Para iniciar las pruebas de validación, accedé al "Kit de homologación". Para ello, hacé clic en el menú "Acciones" correspondiente a la credencial creada y seleccioná la opción "Kit de homologación".
+
+    <Frame>
+      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/08/screenshot_1791492088_7_6ac7fff8839c6.jpg" alt="Menú desplegable 'Acciones' con la opción 'Kit de homologación' resaltada." />
+    </Frame>
+
+    Luego accede al siguiente link para comenzar con la homologación: [Link al formulario de certificación](https://form.typeform.com/to/ibXdg6Av?typeform-medium=embed-snippet "Link al formulario de certificación")
+
+    A continuación, se detallan las preguntas y la respuesta a brindar en cada una de ellas:
+
+    ***Respuestas para formulario de certificación Transbank (1 a 16)***
+
+    **1 al 5** - se usan los datos del [formulario que completo el cliente](https://nexus.getpxsol.com/f/webpayplus), buscar en el pipeline sus respuestas.&#x20;
+
+    **6 -** ¿Estás realizando esta validación para un PSP de Transbank? Respuesta: No
+
+    **7-** ¿Eres integrador? Este campo es obligatorio\* Respuesta: No
+
+    **8 -** Logo. Respuesta: (poner aceptar no es obligatorio y se usa la imagen del logo subido a la app de webpay)
+
+    **9 -** Tu integración ¿está dentro una aplicación nativa para teléfonos móviles? Respuesta: No
+
+    **10 -** A continuación, necesitamos que revises tu sitio web y confirmes si cumples los siguientes puntos. Respuesta: Sí, cumplo con todos los requisitos. 
+
+    **10 y 11-** Respuesta: Url del motor de reservas.
+
+    **12 -** Moneda. Respuesta: CLP.&#x20;
+
+    **13 -** Tipo de Desarrollo. Respuesta: Usando un SDK Oficial Transbank
+
+    **14 -** ¿En que lenguaje de programación desarrollaron la integración? Respuesta: PHP
+
+    **15 -** ¿Qué producto tienes integrado? Respuesta: Webpay Plus
+
+    **16 en adelante:** Pruebas de certificación.&#x20;
+
+    Tienes todos los datos para avanzar con el kit de homologación.&#x20;
+
+    Dentro del kit, se muestran diferentes casos de prueba. Para el primer caso, "Crédito - sin cuotas - aprobado", copia el número de la tarjeta de prueba proporcionado y hacé clic en el botón "Reservar y abrir pago" para iniciar la simulación.
+
+    <Frame>
+      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/08/screenshot_1791492088_8_6ac7fff8b8889.jpg" alt="Sección del kit de homologación para la prueba de crédito aprobado, con el cursor sobre el botón 'Reservar y abrir pago'." />
+    </Frame>
+
+    Se abrirá una nueva pestaña con la pasarela de pago simulada. En el campo "Número de tarjeta", pegá el número copiado previamente. Ingresa la fecha de expiración (05/28) y el código de seguridad (123) que se indican en el kit de pruebas.
+
+    <Frame>
+      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/08/screenshot_1791492088_9_6ac7fff8ef156.jpg" alt="Formulario de la pasarela de pago con los datos de la tarjeta de crédito de prueba ingresados." />
+    </Frame>
+
+    A continuación, selecciona la opción "Sin Cuotas" y hacé clic en el botón "Pagar". Esto simula el envío de la transacción al banco emisor para su autorización.
+
+    <Frame>
+      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/08/screenshot_1791492089_10_6ac7fff9323d0.jpg" alt="Formulario de pago con la opción 'Sin Cuotas' seleccionada y el cursor sobre el botón 'Pagar'." />
+    </Frame>
+
+    La pasarela redirige a una página de autenticación bancaria simulada. Acá ingresa los datos de prueba solicitados (Rut: 11.111.111-1, Clave: 123) y hacé clic en "Aceptar" para simular la confirmación del titular de la tarjeta.
+
+    <Frame>
+      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/08/screenshot_1791492089_11_6ac7fff95e568.jpg" alt="Página de autenticación bancaria simulada con los campos de Rut y Clave completados." />
+    </Frame>
+
+    Se muestra una pantalla de confirmación final del banco. Selecciona la opción "Aceptar" en el menú desplegable y hacé clic en "Continuar" para finalizar el proceso de pago simulado.
+
+    <Frame>
+      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/08/screenshot_1791492089_12_6ac7fff98f360.jpg" alt="Pantalla de autenticación final con la opción 'Aceptar' seleccionada y el botón 'Continuar'." />
+    </Frame>
+
+    El sistema confirma que el caso de prueba fue registrado exitosamente. De vuelta en el panel del kit de homologación, se mostrará el token de la transacción generada. Este token lo tenés que copiar y pegar en el formulario de validación del procesador de pagos para completar la homologación.
+
+    <Frame>
+      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/08/screenshot_1791492089_13_6ac7fff9aaf28.jpg" alt="El kit de homologación muestra el token de la transacción exitosa, listo para ser copiado." />
+    </Frame>
+
+    <Check>
+      Validá que el token de la transacción haya sido generado y que el caso de prueba aparezca como exitoso.
+    </Check>
+
+    Completar todas las pruebas solicitadas e ir marcando como realizada en el kit de homologación.&#x20;
+
+    **Última pregunta:** *En tu integración ¿implementaste anulaciones (refunds)?* Respuesta: Se debe elegir “Sí”.
+
+    El formulario termina luego de la siguiente pantalla:
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/19767216216626283a9d238f2331f63704db47c6e24.png" alt="Imagen" />
+    </Frame>
+
+    A partir de acá es necesario esperar a que el cliente reciba las credenciales para poder avanzar y finalizar la integración.
+
+    Una vez terminada la integración es necesario solicitar al cliente que efectué un pago real de CLP 50.&#x20;
+  </Step>
+</Steps>
