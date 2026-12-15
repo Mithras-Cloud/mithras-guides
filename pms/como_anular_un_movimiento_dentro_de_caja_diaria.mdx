@@ -1,53 +1,59 @@
 ---
-title: "¿Cómo anular un movimiento dentro de caja diaria?"
-description: "En esta guía explicaremos cómo anular un movimiento dentro de caja diaria"
+title: "¿Cómo anular un movimiento dentro de Caja Diaria?"
+description: "Comprueba el estado del movimiento y los permisos de tu usuario antes de anular un pago."
 ---
 
-
-Para anular un movimiento dentro de la caja diaria, sigue estos pasos:
+Puedes anular un movimiento vigente y sin firma antes de cerrar el turno. Necesitas tu PIN personal y el permiso **Firma de anulaciones**.
 
 <Steps>
 <Step title="Accede a Caja Diaria">
-  1. Navega a **Operaciones** > **Caja Diaria**.
-     <Frame>
-       <img src="https://ayuda.pxsol.com/hs-fs/hubfs/image-png-Apr-01-2021-12-43-35-99-PM.png?width=395&height=52&name=image-png-Apr-01-2021-12-43-35-99-PM.png" alt="Navegación a Caja Diaria" />
-     </Frame>
-     <Frame>
-       <img src="https://ayuda.pxsol.com/hs-fs/hubfs/image-png-May-22-2024-09-50-17-3036-PM.png?width=294&height=508&name=image-png-May-22-2024-09-50-17-3036-PM.png" alt="Interfaz de Caja Diaria" />
-     </Frame>
-  2. Alternativamente, puedes usar el buscador superior, escribir "Caja Diaria" y seleccionar la aplicación.
-     <Frame>
-       <img src="https://ayuda.pxsol.com/hs-fs/hubfs/image-png-May-22-2024-09-51-22-9418-PM.png?width=380&height=166&name=image-png-May-22-2024-09-51-22-9418-PM.png" alt="Búsqueda de Caja Diaria" />
-     </Frame>
+  Abre **Caja Diaria** desde **Operaciones**.
+  <Frame>
+    <img src="https://ayuda.pxsol.com/hs-fs/hubfs/image-png-Apr-01-2021-12-43-35-99-PM.png?width=395&height=52&name=image-png-Apr-01-2021-12-43-35-99-PM.png" alt="Navegación a Caja Diaria" />
+  </Frame>
+  <Frame>
+    <img src="https://ayuda.pxsol.com/hs-fs/hubfs/image-png-May-22-2024-09-50-17-3036-PM.png?width=294&height=508&name=image-png-May-22-2024-09-50-17-3036-PM.png" alt="Interfaz de Caja Diaria" />
+  </Frame>
+  También puedes escribir **Caja Diaria** en el buscador superior y seleccionar la aplicación.
+  <Frame>
+    <img src="https://ayuda.pxsol.com/hs-fs/hubfs/image-png-May-22-2024-09-51-22-9418-PM.png?width=380&height=166&name=image-png-May-22-2024-09-51-22-9418-PM.png" alt="Búsqueda de Caja Diaria" />
+  </Frame>
 </Step>
 
 <Step title="Identifica el movimiento a anular">
-  Dentro de la vista de Caja Diaria, localiza el movimiento específico que deseas anular. Para anularlo, debe estar vigente y sin firma.
+  Busca el movimiento y comprueba el concepto y el importe. En la columna **Control** debe figurar **Pendiente**. Si aparece el nombre de un usuario, el movimiento ya está firmado.
   <Frame>
     <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-03-04-6382-PM.png" alt="Movimientos en Caja Diaria" />
   </Frame>
   <Warning>
-    Si el movimiento ya aparece firmado o anulado, no continúes con esta guía. Si aparece cerrado, revisa el cierre en su informe y no actúes por esta vía. No registres otro ingreso o egreso para compensarlo sin revisar primero el movimiento y los comprobantes relacionados.
+    Detente si el movimiento está firmado o anulado, o si el turno ya cerró. Revisa los movimientos y sus comprobantes con la persona responsable de la caja antes de cargar otra operación.
   </Warning>
 </Step>
 
 <Step title="Selecciona Anular pago">
-  En la vista actual, abre **Acciones** en la fila del movimiento y selecciona **Anular pago**. **Anular movimiento** es el título de la ventana que se abre, no una segunda opción del menú.
+  Abre **Acciones** en la fila del movimiento y selecciona **Anular pago**. Se abre la ventana **Anular movimiento**.
+
+  <Warning>
+    Si el cobro se hizo por una pasarela, anularlo no devuelve el dinero al huésped y después ya no podrás devolverlo desde Pxsol. Para reintegrar el dinero, selecciona **Cancelar**. Abre la reserva y elige **Pagos** → **Acciones** → **Efectuar devolución** en ese pago.
+  </Warning>
+
+  Si aparece el aviso de la pasarela y solo necesitas anular el registro, selecciona **Continuar**. Revisa la segunda advertencia y elige **Sí, anular igual** para pasar al PIN. Si no aparece el aviso, pasa directamente al PIN.
+
   <Note>
     Las capturas siguientes corresponden a la vista anterior. En esa versión, primero se ingresaba el PIN en el campo **Control** de la fila y después se elegía **Anular Pago** desde **Acciones**.
   </Note>
   <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-05-45-0658-PM.png" alt="Seleccionar Anular Pago" />
+    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-05-45-0658-PM.png" alt="Opción Anular Pago en la vista anterior" />
   </Frame>
 </Step>
 
 <Step title="Ingresa tu PIN y confirma">
-  En la ventana **Anular movimiento**, ingresa tu PIN personal, revisa nuevamente el movimiento y confirma con **Anular**. La acción no se puede deshacer y no crea un contramovimiento.
+  Ingresa tu PIN personal, revisa el movimiento y confirma con **Anular**. El movimiento deja de sumar a los totales de la caja. La acción es irreversible.
   <Note>
-    La captura corresponde a la vista anterior y muestra el campo **Control** a la derecha del movimiento. En la vista actual, el PIN se solicita después de seleccionar **Anular pago**.
+    La captura corresponde a la vista anterior y muestra el campo **Control** a la derecha del movimiento. En la vista actual, el PIN se solicita en la ventana de anulación.
   </Note>
   <Note>
-    Tu usuario necesita un PIN o firma virtual habilitado y el permiso **Firma de anulaciones**. Si no tienes un PIN configurado, consulta la guía <a href="https://ayuda.pxsol.com/configuraci%C3%B3n_inicial/como_generar_un_pin_para_un_usuario" target="_blank" rel="noopener">¿Cómo generar un PIN para un Usuario?</a>. Regenerar el PIN no otorga el permiso de anulación.
+    Si necesitas configurar tu PIN, consulta la guía <a href="https://ayuda.pxsol.com/configuraci%C3%B3n_inicial/como_generar_un_pin_para_un_usuario" target="_blank" rel="noopener">¿Cómo generar un PIN para un Usuario?</a>. Regenerar el PIN no otorga el permiso de anulación.
   </Note>
   <Frame>
     <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-03-41-3746-PM.png" alt="Campo de Control para PIN en la vista anterior" />
@@ -62,9 +68,9 @@ Para anular un movimiento dentro de la caja diaria, sigue estos pasos:
 </Step>
 </Steps>
 
-## Si no aparece la opción o el PIN es rechazado
+## Si no puedes anular el pago
 
-- **No aparece Anular pago.** Comprueba que el movimiento esté vigente y sin firma. Consulta a un administrador para que revise el permiso **Firma de anulaciones** y la opción **Restringir anulación de pagos** y decida según la política del establecimiento. No se debe habilitar ni quitar una restricción por defecto.
+- **La opción Anular pago no aparece o está deshabilitada.** Comprueba que el movimiento esté vigente y sin firma. Pide a un administrador que revise **Firma con PIN**, **Firma de anulaciones** y **Restringir anulación de pagos** según la política del establecimiento.
 - **PIN desactivado o incorrecto.** Usa tu PIN personal. Regenerarlo solo corrige el PIN y no modifica los permisos.
-- **El movimiento ya está firmado, cerrado o anulado.** Si aparece cerrado, revisa el cierre en su informe y no actúes por esta vía. No continúes con la anulación ni cargues un movimiento opuesto para compensarlo. Consulta a la persona responsable de la administración de la caja.
+- **El turno ya cerró.** Consulta el informe en **Cierres de turno** y revisa el saldo con la persona responsable de la caja. Cargar un movimiento opuesto puede dejar el saldo incorrecto.
 - **Hay un comprobante relacionado.** No emitas otro comprobante para corregirlo sin revisar primero el registro existente.
