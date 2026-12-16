@@ -113,6 +113,16 @@ Esta guía es parte de [¿Cómo gestionar los medios de pago?](/configuracionini
     <Frame>
       <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/1432078493618f54e973936b4dfd04586c65fb751bb.png" alt="Imagen" />
     </Frame>
+
+    Si eliges **Recargo**, puedes activar **Recargo distinto para crédito y débito** y escribir un porcentaje para cada tipo de tarjeta. El motor reconoce el tipo por los primeros 6 dígitos de la tarjeta y ajusta el total apenas el huésped los escribe. Si dejas un campo vacío, o si no se reconoce el tipo de tarjeta, se cobra el recargo general. Con 0 %, ese tipo de tarjeta no paga recargo.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/25164192088dcd297defce62d738f254566eaa26d2c.png" alt="Recargo con el interruptor «Recargo distinto para crédito y débito» activado: tarjeta de crédito 10 % y tarjeta de débito 5 %." />
+    </Frame>
+
+    <Note>
+      El recargo por tipo de tarjeta se aplica en el checkout del motor y en los links de pago. Las pasarelas, como Mercado Pago Checkout Pro, solo tienen el recargo general.
+    </Note>
   </Step>
 
   <Step title="Define el importe a cobrar">
