@@ -83,6 +83,7 @@ Esta es una versión renovada: **más rápida, más clara y más completa**. Man
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Reservas sin asignar</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Una por una, a mano</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Asignación automática, varias a la vez <span style={{fontSize:'10px',fontWeight:800,padding:'2px 8px',borderRadius:'999px',background:'#e0f2fe',color:'#0369a1',border:'1px solid #bae6fd'}}>NUEVO</span></td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Reservas de varias habitaciones</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Un solo color para todas</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cada habitación con su estado <span style={{fontSize:'10px',fontWeight:800,padding:'2px 8px',borderRadius:'999px',background:'#e0f2fe',color:'#0369a1',border:'1px solid #bae6fd'}}>NUEVO</span></td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Day use</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>—</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Entrar y salir el mismo día, por mañana o tarde <span style={{fontSize:'10px',fontWeight:800,padding:'2px 8px',borderRadius:'999px',background:'#e0f2fe',color:'#0369a1',border:'1px solid #bae6fd'}}>NUEVO</span></td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cambiar de habitación a un huésped alojado</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La habitación nueva tenía que estar libre toda la estadía</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Se puede cambiar desde hoy y conservar las noches pasadas <span style={{fontSize:'10px',fontWeight:800,padding:'2px 8px',borderRadius:'999px',background:'#e0f2fe',color:'#0369a1',border:'1px solid #bae6fd'}}>NUEVO</span></td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cambiar fechas</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Abrir la reserva y editar la habitación</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Arrastrando el borde de la reserva <span style={{fontSize:'10px',fontWeight:800,padding:'2px 8px',borderRadius:'999px',background:'#e0f2fe',color:'#0369a1',border:'1px solid #bae6fd'}}>NUEVO</span></td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Pantalla al ingresar</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Siempre el Inicio</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El Plano, si cada usuario lo elige <span style={{fontSize:'10px',fontWeight:800,padding:'2px 8px',borderRadius:'999px',background:'#e0f2fe',color:'#0369a1',border:'1px solid #bae6fd'}}>NUEVO</span></td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Consultas</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>En otra pantalla</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Listado y detalle sin salir del plano <span style={{fontSize:'10px',fontWeight:800,padding:'2px 8px',borderRadius:'999px',background:'#e0f2fe',color:'#0369a1',border:'1px solid #bae6fd'}}>NUEVO</span></td></tr>
@@ -467,12 +468,54 @@ Reorganizá reservas arrastrándolas: a una habitación libre para moverlas, sob
 *Al soltar una reserva sobre otra se abre esta confirmación, con las dos reservas lado a lado.*
 
 - **Mover**: al arrastrar ves un aviso verde (se puede) o rojo (no se puede). Si la habitación destino es de otra categoría, te avisa antes de confirmar.
+- **Con huéspedes alojados**: al mover se elige si el cambio vale **desde hoy** o para **toda la estadía**. Ver **Cambiar de habitación con huéspedes alojados**, más abajo. · **NUEVO**
 - **Estirar o acortar la estadía**: arrastrá el borde de la reserva para cambiar el check-in o el check-out, de a medio día. Ver **Estirar o acortar la estadía**, más abajo. · **NUEVO**
 - **Intercambiar**: se cambian de habitación las dos a la vez, **siempre con confirmación**. · **NUEVO**
 - **Entre categorías distintas** — ya se puede. Cada reserva pasa a la categoría de su nueva habitación; la tarifa, las fechas y los folios no cambian. · **NUEVO**
 - **Nunca deja solapes** — el intercambio sólo se hace si cada reserva entra en la habitación de la otra sin pisar otra reserva ni un bloqueo. Una reserva sí puede volver a una habitación que ya usa en otras fechas (por ejemplo, el huésped se va unos días y vuelve a la misma), siempre que las fechas no se superpongan. Cada estadía mantiene su folio, sus noches y su código de cerradura.
 - **Mientras se guarda** — al mover, intercambiar, crear o borrar algo, un aviso con indicador de carga te muestra que la acción está en curso.
 - **En el celular**: deslizá el dedo para recorrer el plano, aunque arranques sobre una reserva. Un toque abre el detalle, dos abren la reserva y **mantener el dedo apoyado** la toma para arrastrarla.
+
+### Cambiar de habitación con huéspedes alojados — NUEVO
+
+Cuando los huéspedes ya pasaron al menos una noche y hay que cambiarlos de habitación, el sistema pregunta **desde cuándo se cambian**. Así, las noches que ya durmieron quedan en la habitación original y la nueva solo tiene que estar libre desde hoy.
+
+1. Arrastrar la reserva, desde el centro, hasta la habitación nueva.
+2. Elegir **Desde hoy** o **Toda la estadía** en el cuadro que se abre.
+3. Confirmar con **Mover**.
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
+  <div style={{height:'26px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',gap:'5px',padding:'0 10px'}}><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}} /><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}} /><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}} /></div>
+  <div style={{padding:'16px',background:'#fbfdff',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+    <div style={{maxWidth:'400px',width:'100%',margin:'0 auto',border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',fontSize:'12px',boxShadow:'0 12px 30px rgba(0,0,0,.10)'}}><div style={{padding:'13px 14px 4px'}}><div style={{fontSize:'15px',fontWeight:'700',color:'#0f172a'}}>Cambiar a la habitación 204</div><div style={{color:'#64748b',fontSize:'11.5px',marginTop:'3px'}}>García, Lucía ya está en la habitación 101.</div></div><div style={{padding:'8px 14px 12px'}}><div style={{fontWeight:'600',color:'#0f172a'}}>¿Desde cuándo se cambian?</div><div style={{display:'flex',gap:'10px',alignItems:'flex-start',border:'1px solid #e2e8f0',borderRadius:'9px',padding:'10px',marginTop:'8px'}}><span style={{width:'14px',height:'14px',borderRadius:'50%',border:'4px solid #0f172a',background:'#fff',flex:'none',marginTop:'1px',display:'inline-block',boxSizing:'border-box'}} /><div><div style={{fontWeight:'600',color:'#0f172a'}}>Desde hoy</div><div style={{color:'#64748b',fontSize:'11px',marginTop:'2px',lineHeight:'1.45'}}>101 queda del 5 mar al 7 mar y la habitación nueva del 7 mar al 10 mar.</div></div></div><div style={{display:'flex',gap:'10px',alignItems:'flex-start',border:'1px solid #e2e8f0',borderRadius:'9px',padding:'10px',marginTop:'8px',opacity:'.6'}}><span style={{width:'14px',height:'14px',borderRadius:'50%',border:'1px solid #94a3b8',background:'#fff',flex:'none',marginTop:'1px',display:'inline-block',boxSizing:'border-box'}} /><div><div style={{fontWeight:'600',color:'#0f172a'}}>Toda la estadía</div><div style={{color:'#64748b',fontSize:'11px',marginTop:'2px',lineHeight:'1.45'}}>No disponible: la habitación nueva no está libre en las noches que ya pasaron.</div></div></div><div style={{color:'#64748b',marginTop:'10px',lineHeight:'1.45'}}>El folio sigue con los huéspedes y la tarifa no cambia.</div></div><div style={{display:'flex',justifyContent:'flex-end',gap:'8px',padding:'10px 14px',borderTop:'1px solid #e2e8f0'}}><span style={{padding:'6px 12px',border:'1px solid #e2e8f0',borderRadius:'8px',color:'#0f172a'}}>Cancelar</span><span style={{padding:'6px 12px',borderRadius:'8px',background:'#dc2626',color:'#fff',fontWeight:'600'}}>Mover</span></div></div>
+  </div>
+</div>
+
+*La 204 estuvo ocupada hasta hoy: se puede mover desde hoy, pero no toda la estadía.*
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Opción</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué pasa</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Cuándo se puede</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Desde hoy</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La estadía se divide: la habitación original termina hoy y la nueva sigue hasta la salida. Viene marcada.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La habitación nueva está libre desde hoy hasta la salida.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Toda la estadía</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Figura como si siempre hubieran estado en la habitación nueva.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La habitación nueva estuvo libre también en las noches que ya pasaron.</td></tr>
+  </tbody>
+</table>
+
+#### Qué pasa al elegir «Desde hoy»
+
+- **Huéspedes**: pasan a la habitación nueva con su check-in original. No hay que volver a hacerlo.
+- **Folio**: sigue siendo uno solo y va con los huéspedes. La tarifa no cambia, aunque la habitación nueva sea de otra categoría.
+- **Early check-in y late check-out**: el early check-in queda en la habitación original y el late check-out pasa a la nueva.
+- **Limpieza**: la habitación que dejan queda **libre** y **sucia**.
+- **Cantidad de habitaciones y huéspedes**: la reserva muestra una habitación más, y sus huéspedes se suman en el total. Es por la división: no se cobra nada de más.
+
+#### Cuándo no pregunta
+
+- **La reserva no está en In House**, o los huéspedes llegaron hoy: se mueve como siempre, con todas sus noches.
+- **La habitación ya se dividió hoy.** Se puede volver a dividir a partir de mañana.
+- **La habitación tiene el movimiento bloqueado** (candado): primero hay que desbloquearla desde la reserva.
+
+<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>También desde la reserva.</b> En <b>Habitaciones y Huéspedes</b>, el botón <b>Mover habitación</b> ofrece las mismas dos opciones. Con «Desde hoy», la lista muestra como libres las habitaciones disponibles desde hoy hasta la salida.</div>
 
 ### Estirar o acortar la estadía — NUEVO
 
@@ -505,7 +548,7 @@ Cambiá las fechas de una reserva sin abrirla: tomá el borde de la pastilla y a
 
 #### Qué pasa en el folio
 
-- **Noches que se agregan**: copian la tarifa de la última noche.
+- **Noches que se agregan**: copian la tarifa de la última noche. Si la habitación tenía una penalidad por **No Show** o **salida anticipada**, sus noches originales recuperan su importe.
 - **Noches que se quitan**: se eliminan del folio.
 - **Early check-in o late check-out**: se cobran con el porcentaje que configuró el establecimiento, o con el valor que ya tenían. Si se apagan, salen del folio. Es lo mismo que hace **Editar habitación**.
 - Si no se pueden leer las tarifas de la habitación, **no se guarda nada**: la reserva vuelve a como estaba y un aviso te sugiere hacerlo desde **Editar habitación**.
