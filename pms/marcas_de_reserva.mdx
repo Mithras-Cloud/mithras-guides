@@ -1,6 +1,6 @@
 ---
 title: Marcas de reserva
-description: Guía de uso de las marcas de reserva — cómo destacar una reserva con un color y un motivo, para toda la reserva o solo algunas habitaciones; dónde se ve la marca (plano, panel del plano, ficha, Habitaciones y huéspedes y lista de reservas, en Apex y en el PMS), cómo se edita o se quita, cuándo se quita sola y qué permisos hacen falta.
+description: Guía de uso de las marcas de reserva — cómo destacar una reserva con un color y un motivo, para toda la reserva ox solo algunas habitaciones; dónde se ve la marca (plano, panel del plano, ficha, Habitaciones y huéspedes y lista de reservas, en Apex y en el PMS), cómo se edita o se quita, cuándo se quita sola y qué permisos hacen falta.
 lang: es
 ---
 
@@ -15,7 +15,7 @@ lang: es
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>En el plano · NUEVO</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>En la lista · NUEVO</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>Apex y PMS</span>
-      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>Se quita sola</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ffedd5'}}>Se conserva al finalizar</span>
     </div>
   </div>
   <div style={{padding:'20px 40px',color:'#64748b',fontSize:'12.5px'}}>Guía de uso · <b style={{color:'#0f172a'}}>Diciembre 2026</b></div>
@@ -32,7 +32,7 @@ lang: es
 7. La marca en Habitaciones y huéspedes
 8. La marca en la lista de reservas
 9. Editar o quitar la marca
-10. Cuándo se quita sola
+10. Al finalizar, cancelar o pasar a no-show
 11. Permisos y actualización
 12. Preguntas frecuentes
 
@@ -81,7 +81,7 @@ Se marca desde varios lugares, en Apex y en el PMS. Todos abren el mismo diálog
 <div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
   <div style={{height:'30px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',gap:'5px',padding:'0 10px'}}><span style={{marginLeft:'4px',fontSize:'11.5px',fontWeight:700,color:'#334155'}}>Marcar reserva</span></div>
   <div style={{padding:'16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'12.5px',color:'#0f172a'}}>
-    <div style={{fontSize:'10.5px',color:'#64748b',marginBottom:'12px'}}>Destaca la reserva en el plano con un color y un motivo. La marca se quita sola al finalizar, cancelar o pasar a no-show.</div>
+    <div style={{fontSize:'10.5px',color:'#64748b',marginBottom:'12px'}}>Destaca la reserva en el plano con un color y un motivo. La marca se quita sola al cancelar o pasar a no-show.</div>
     <div style={{fontSize:'11px',fontWeight:600}}>Motivo<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff'}}>Espera transferencia</div></div>
     <div style={{fontSize:'11px',fontWeight:600,marginTop:'14px'}}>Color</div>
     <div style={{display:'flex',alignItems:'center',gap:'6px',marginTop:'4px'}}>
@@ -221,20 +221,24 @@ Abre el diálogo desde cualquiera de los lugares de la sección 2 (la opción ah
 
 ---
 
-## 10. Cuándo se quita sola
+## 10. Al finalizar, cancelar o pasar a no-show
 
-La marca es para reservas **vivas**. Se quita sola cuando la reserva:
+**Al finalizar, la marca se conserva.** Si la reserva tiene marca, el diálogo de **Mover a Finalizadas** (Apex y PMS) muestra el interruptor **Quitar la marca de la reserva**, apagado:
+
+- **Apagado**: la reserva se finaliza con su marca. Sirve para lo que queda pendiente después de la salida, por ejemplo *Falta factura*. En la reserva finalizada la marca se puede editar o quitar en cualquier momento.
+- **Encendido**: la reserva se finaliza y la marca se quita.
+
+En cambio, la marca **se quita sola** cuando la reserva:
 
 <table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
   <tbody>
     <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Pasa a</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Ejemplos</th></tr>
-    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Finalizada</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Se hizo el check-out y la reserva se finalizó.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Cancelada</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No venta, caída o fusionada con otra reserva.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>No-show</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El huésped no se presentó.</td></tr>
   </tbody>
 </table>
 
-Así no quedan marcas viejas en reservas que ya no piden atención. Una reserva finalizada, cancelada o en no-show **no se puede marcar**: la opción no aparece.
+Así no quedan marcas viejas en reservas que ya no piden atención. Una reserva cancelada o en no-show **no se puede marcar**: la opción no aparece.
 
 ---
 
@@ -255,7 +259,7 @@ No. Cada reserva tiene una sola marca. Si cambia el motivo, edítala. Si dos hab
 Sí. Con todas las habitaciones tildadas, la marca es de toda la reserva y alcanza a las que se agreguen después. Si marcaste solo algunas, la nueva no queda marcada.
 
 **No veo «Marcar reserva» en Más acciones.**
-Revisa dos cosas: que tu usuario tenga permiso de edición en Reservas y que la reserva no esté finalizada, cancelada ni en no-show.
+Revisa dos cosas: que tu usuario tenga permiso de edición en Reservas y que la reserva no esté cancelada ni en no-show.
 
 **La ficha dice que las habitaciones marcadas ya no están en la reserva.**
 Se quitaron o cambiaron las habitaciones que tenían la marca. Abre **Editar marca**, tilda las habitaciones que correspondan y guarda, o quita la marca.
