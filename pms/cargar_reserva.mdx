@@ -194,7 +194,7 @@ Si el buscador dice *"No encontramos contactos. Completá los datos para crear u
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Facturar a</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Por defecto, el <b>titular</b>. Para facturar a otra persona, a una empresa o a una agencia, quita al titular y búscala: el buscador muestra el tipo de cada contacto con su color. El enlace <b>Facturar al huésped titular</b> lo vuelve atrás. Si el mutador elegido tiene configurado a quién facturar, se usa ese contacto; si ese contacto ya no existe, se factura al titular.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Reserva de grupo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Un interruptor para marcarla como grupal. Al prenderlo aparece <b>Nombre del grupo</b> (opcional, hasta 150 caracteres): la reserva sale de grupo y con su nombre, que se ve en el plano, la ficha y la lista de reservas. Con un titular empresa o agencia, <b>Usar «razón social»</b> lo completa. Arranca siempre apagado. Todo sobre grupos: guía <b>Reservas de grupo</b>.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Código externo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El código de la reserva en otro sistema (una agencia, un channel manager).</td></tr>
-    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Fecha de cancelación automática</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si la reserva no se paga ni se garantiza hasta esta fecha, el sistema la cancela sola (pasa a Caídas) y libera la habitación. Va de hoy hasta el ingreso; tiene un botón <b>Quitar</b>. Si se deja vacía, la reserva no se cancela sola.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Plazo de pago</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Hasta cuándo puede pagar el huésped: elige la fecha y, si quieres, la hora, o usa <b>24 horas</b> o <b>48 horas</b>. Va de hoy hasta el ingreso; tiene un botón <b>Quitar</b>. En <b>Al vencer</b> eliges si la reserva se cancela y libera la habitación, o si se avisa al hotel y la habitación se mantiene. Con un pago o una garantía registrados no pasa nada al vencer.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Notas de la reserva</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Comentarios internos para tu equipo. El huésped no los ve.</td></tr>
   </tbody>
 </table>
@@ -250,6 +250,15 @@ Así se eligen:
 </table>
 
 <div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>Si no aparece ninguna habitación: <i>"No se encontraron habitaciones libres para el rango seleccionado."</i> Prueba otras fechas, o divide la estadía en períodos con habitaciones distintas (sección 11).</div>
+
+### Camas para todas las habitaciones
+
+Con **dos o más habitaciones** aparece **Camas para todas las habitaciones**: elige **Doble** (una cama grande), **Twin** (dos camas pequeñas) o la cantidad de cada tipo, y se aplica a todas de una vez. Sirve para los grupos, que casi siempre llevan el mismo armado.
+
+- Vale para las habitaciones ya elegidas **y para las que agregues después**, también en **Por categoría** y en los períodos que sumes a continuación.
+- Después puedes cambiar cualquiera en sus **Detalles**. Si alguna queda distinta, la cantidad que no coincide se ve como **–**.
+- Si vuelves a elegir ahí, se aplica otra vez a todas y reemplaza lo que hayas cambiado en alguna.
+- Las cocheras y los salones no llevan camas: no se tocan.
 
 ### Si cambias las fechas
 
@@ -495,6 +504,7 @@ La reserva no se carga: aparece un aviso con lo primero que falta y el campo que
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><i>Completá nombre y apellido del huésped.</i></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Completa los dos.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><i>Completa los campos obligatorios: …</i></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Completa los campos que lista: son los que tu hotel marcó como obligatorios.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><i>La fecha de cancelación automática no puede ser posterior al ingreso.</i></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Elige una fecha de cancelación automática hasta el día de ingreso, o quítala.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><i>El plazo de pago ya pasó. Elige otra fecha u hora.</i></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Elige una hora posterior a la actual, usa <b>24 horas</b> o <b>48 horas</b>, o quita el plazo.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><i>El email no tiene un formato válido.</i></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Revisa el email.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><i>El check-in no puede ser de más de 8 días atrás.</i></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cambia el ingreso.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><i>Para vender el mismo día, marcá early check-in o late check-out…</i></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Es un day use: prende al menos uno (sección 7).</td></tr>
@@ -615,6 +625,9 @@ En Habitaciones elige **Por categoría**: ves el cupo libre de cada categoría p
 
 **Cargo grupos por categoría y no me importa qué habitación le toca a cada uno.**
 En **Por categoría**, prende **Asignar las habitaciones al guardar**: al cargar la reserva, el sistema asigna cada habitación a una libre de su categoría, como **Auto asignar** (sección 8).
+
+**Cargo un grupo y todas las habitaciones son twin. ¿Tengo que cambiarlas una por una?**
+No. Con dos o más habitaciones, elige **Twin** en **Camas para todas las habitaciones** y después cambia solo las que sean distintas (sección 8).
 
 **¿Puedo cargar una reserva de días pasados?**
 Sí, con el ingreso hasta 8 días atrás.
