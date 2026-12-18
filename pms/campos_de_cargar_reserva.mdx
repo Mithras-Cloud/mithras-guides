@@ -1,6 +1,6 @@
 ---
 title: Campos de Cargar Reserva
-description: Guía de uso de Campos de Cargar Reserva - elige qué datos pide el formulario de Cargar reserva y cuáles son obligatorios. Qué controla cada campo, quién puede usarla, cómo impacta al cargar una reserva y qué necesita el establecimiento. Incluye con qué arranca «Sumar impuestos a la tarifa», si se aplican las promociones automáticas y los cargos del producto, y si el mail de confirmación sale de fábrica.
+description: Guía de uso de Campos de Cargar Reserva - elige qué datos pide el formulario de Cargar reserva y cuáles son obligatorios. Qué controla cada campo, quién puede usarla, cómo impacta al cargar una reserva y qué necesita el establecimiento. Incluye con qué arranca «Sumar impuestos a la tarifa», si se aplican las promociones automáticas y los cargos del producto, si el mail de confirmación sale de fábrica, y si se piden mascotas (perros, gatos o ambos).
 lang: es
 ---
 
@@ -19,6 +19,7 @@ lang: es
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>Impuestos: según el plan, prendido o apagado</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>Promociones y cargos · NUEVO</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>Mail de confirmación · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>Mascotas: perros y gatos · NUEVO</span>
     </div>
   </div>
 
@@ -231,7 +232,7 @@ Cada campo configurable está en uno de estos tres estados. El color es el mismo
   </div>
 </div>
 
-Cuatro campos no tienen la opción **Obligatorio**, porque nunca quedan vacíos: **Facturar a**, **Reserva de grupo**, **Niños** y **Bebés** (estos dos arrancan en 0). En ellos el selector muestra solo **No pedir** y **Pedir**.
+Cinco campos no tienen la opción **Obligatorio**, porque nunca quedan vacíos: **Facturar a**, **Reserva de grupo**, **Niños**, **Bebés** y **Mascotas** (estos tres arrancan en 0). En ellos el selector muestra solo **No pedir** y **Pedir**.
 
 Al revés, **Tarifa** y **Al menos una cama** se piden siempre (la tarifa y las camas son parte de cada habitación), así que no tienen **No pedir**: el selector muestra solo **Opcional** y **Obligatorio**.
 
@@ -263,7 +264,9 @@ Al revés, **Tarifa** y **Al menos una cama** se piden siempre (la tarifa y las 
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top',color:'#64748b'}}>🔒 <b>Fechas de la estadía</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Ingreso y egreso: sin ellas no hay reserva.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Siempre obligatorias</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Origen de la reserva</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La etiqueta con la que se mide de dónde vino la reserva (teléfono, mostrador, agencia…). En el formulario se llama <b>Mutadores</b>. En <b>Arranca en</b> se elige la etiqueta que aparece preseleccionada en Cargar reserva; recepción la puede cambiar en cada reserva. Si la etiqueta tiene ajuste de precio, impuestos o plantilla de correo, también se aplican. Si no se elige ninguna, la reserva queda <b>Directo</b>. Exigirla mejora tus reportes de canales.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No pedir · Opcional · Obligatorio</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Código externo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El código de la reserva en otro sistema (una agencia, un sistema central).</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No pedir · Opcional · Obligatorio</td></tr>
-    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Fecha de cancelación automática</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si la reserva no se paga ni se garantiza hasta esta fecha, el sistema la cancela sola (pasa a Caídas) y libera la habitación. No puede ser posterior al ingreso.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No pedir · Opcional · Obligatorio</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Plazo de pago</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Hasta cuándo puede pagar el huésped, con fecha y, si quieres, hora. No puede ser posterior al ingreso. Con un pago o una garantía registrados, el plazo deja de aplicarse.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No pedir · Opcional · Obligatorio</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Plazo inicial</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Con qué plazo arranca cada reserva nueva. Se puede cambiar o quitar en cada una, y nunca pasa del día de ingreso.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Sin plazo · 24 horas · 48 horas</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Al vencer el plazo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Cancelar y liberar</b>: la reserva pasa a Caídas y libera la habitación. <b>Avisar y mantener</b>: la reserva sigue activa, llega una notificación y se muestra como <b>Pago vencido</b>.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cancelar y liberar · Avisar y mantener</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Reserva de grupo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Marca la reserva como grupal. Es un sí/no, así que nunca queda vacío.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No pedir · Pedir</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Observaciones</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Notas internas de la reserva.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No pedir · Opcional · Obligatorio</td></tr>
   </tbody>
@@ -277,12 +280,15 @@ Al revés, **Tarifa** y **Al menos una cama** se piden siempre (la tarifa y las 
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top',color:'#64748b'}}>🔒 <b>Huéspedes</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cuántas personas ocupan cada habitación. Sin niños ni bebés es la cantidad de huéspedes; con alguno de los dos prendido pasa a llamarse <b>Adultos</b>.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Siempre obligatorio</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Niños</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Separa a los niños de los adultos en cada habitación. Arranca en 0. <b>Viene apagado.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No pedir · Pedir</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Bebés</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Separa a los bebés de los adultos en cada habitación. Arranca en 0. <b>Viene apagado.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No pedir · Pedir</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Mascotas</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cuántos perros y gatos vienen en cada habitación. Es <b>solo informativo</b>: no suma huéspedes ni cambia la tarifa. Al prenderlo aparece <b>Cuáles</b>, con <b>Perros</b> y <b>Gatos</b>: deja tildadas solo las mascotas que aceptas y el formulario pide solo esas. Al menos una queda tildada. <b>Viene apagado.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No pedir · Pedir · Cuáles: Perros, Gatos</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Tarifa</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Con qué arranca la tarifa de cada habitación: <b>Plan tarifario</b> (de fábrica: se precarga la tarifa de cada noche del tarifario, convertida a la moneda de la reserva) o <b>Manual</b> (la escribe recepción). Los impuestos salen siempre de la cascada plan tarifario → punto de venta → establecimiento → empresa; con <b>Sumar impuestos a la tarifa</b>, recepción puede elegir en cada reserva si se suman a la tarifa o ya están incluidos. En <b>Obligatorio</b> no deja cargar una habitación con tarifa en 0; <b>arranca opcional</b>: déjala así si cargas cortesías, staff o canjes con tarifa 0.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Opcional · Obligatorio · Arranca en Plan tarifario o Manual</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Al menos una cama</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cada habitación debe tener al menos una cama, grande o chica (no se puede dejar en 0 grandes y 0 chicas). <b>Arranca obligatorio.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Opcional · Obligatorio</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Sumar impuestos a la tarifa</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Con qué arranca el switch <b>Sumar impuestos a la tarifa</b> en Cargar reserva. Ejemplo con IVA 21 % y una tarifa de 140:<br/>· <b>Prendido: se suman</b> → se carga 140 + 29,40 de IVA = <b>169,40</b>.<br/>· <b>Apagado: ya incluidos</b> → se carga <b>140</b>, con el IVA adentro (115,70 + 24,30).<br/>· <b>Según el plan</b> (de fábrica) → con un plan NET se suman y con uno FINAL ya están incluidos.<br/>No se oculta ni es obligatorio, y recepción lo puede cambiar en cada reserva.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Según el plan · Prendido: se suman · Apagado: ya incluidos</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Promociones automáticas</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si Cargar reserva aplica las promociones automáticas del hotel, como el motor de reservas. <b>Con la tarifa del plan</b>: se aplican solas con la tarifa del plan tarifario y, con tarifa manual, solo si recepción prende <b>Aplicar promoción</b>. <b>No aplicar</b>: no se muestran ni se aplican. <b>Viene apagado.</b> Las promociones optativas se ofrecen siempre que alguna aplique.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No aplicar · Con la tarifa del plan</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Cargos del producto</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si Cargar reserva suma los cargos del producto (limpieza, tasa municipal y los demás configurados en <b>Cargos y extras</b>), como el motor, con cualquier tarifa. <b>Viene apagado.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No aplicar · Aplicar</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Mail de confirmación al cliente</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Con qué arranca <b>Enviar mail de confirmación al cliente</b> en la confirmación de Cargar reserva. Usa la plantilla del mutador elegido o, si no tiene, la del punto de venta. Recepción lo puede cambiar en cada reserva. <b>Viene apagado.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Apagado · Prendido</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Huéspedes al empezar</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Con qué arranca <b>Huéspedes</b> en cada habitación: <b>2</b> o <b>Vacío</b>. Con <b>Vacío</b>, recepción tiene que escribir la cantidad antes de cargar la reserva. Sirve si el hotel tiene tarifas distintas según la ocupación. <b>Viene en 2.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>2 · Vacío</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Respetar la capacidad de la categoría</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No deja cargar en una habitación más personas (adultos y niños) ni más bebés que los que admite su categoría, según las ocupaciones configuradas en <b>Categorías</b>. Los bebés se cuentan aparte. <b>Viene en No.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No · Sí</td></tr>
   </tbody>
 </table>
 
@@ -368,6 +374,19 @@ Con **Niños**, **Bebés** o los dos en "Pedir", en cada habitación el campo **
 
 La reserva se crea con esa distribución, así no hay que editar la habitación después para pasar a alguien a niño. La tarifa no cambia: es por habitación y por noche.
 
+### Mascotas: solo las que aceptas
+
+Con **Mascotas** en **Pedir**, cada habitación de Cargar reserva suma un contador por cada mascota tildada en **Cuáles**, que arranca en 0:
+
+- **Perros y Gatos tildados** (de fábrica): se piden los dos.
+- **Solo Perros** o **solo Gatos**: el formulario pide solo esa. Sirve si tu hotel acepta, por ejemplo, perros pero no gatos.
+
+Lo mismo pasa al presupuestar, al agregar, asignar o editar una habitación, tanto en Apex como en el PMS. Las mascotas son **solo informativas**: no cuentan como huéspedes, no cambian la tarifa ni la capacidad de la habitación.
+
+Si después destildas un tipo, las reservas que ya lo tenían cargado lo conservan: se sigue viendo en la reserva y no se borra al editar o mover la habitación.
+
+Las mascotas cargadas se ven en la cabecera de la reserva y, si lo prendes, en el plano de ocupación (ícono **Mascotas**) y en el link de confirmación. Detalle en las guías **Plano de ocupación** y **Configuración del link de confirmación**.
+
 ### Camas y tarifa: se controlan al cargar cada habitación
 
 **Al menos una cama** viene obligatorio: si una habitación queda con 0 camas grandes y 0 chicas, la reserva no se carga y aparece el aviso *"Cada habitación debe tener al menos 1 cama (grande o chica)."* Pásalo a **Opcional** si cargas habitaciones sin camas, por ejemplo una sala o una cochera.
@@ -414,6 +433,14 @@ Cómo se ven en el formulario: guía **Cargar reserva**, secciones 10 y 12.
 
 Al agregar una habitación, llega con **2 huéspedes** y **1 cama grande**, así que la regla de las camas ya se cumple sin tocar nada. Se puede cambiar en sus detalles.
 
+### Huéspedes vacío y capacidad de la categoría
+
+Con **Huéspedes al empezar** en **Vacío**, cada habitación arranca sin cantidad de huéspedes. La tarifa del plan se ve como para 1 persona hasta que recepción escribe la cantidad, y la reserva no se carga mientras alguna habitación tenga el campo vacío: aparece el aviso *"Cada habitación debe tener al menos 1 huésped."*
+
+Con **Respetar la capacidad de la categoría** en **Sí**, el campo **Huéspedes** (o **Adultos** y **Niños**, si los pides) no deja escribir más personas que las que admite la categoría de la habitación, y **Bebés** tampoco pasa de los bebés que admite. Si se cambia la categoría de una habitación y queda de más, la reserva no se carga y el aviso dice cuántas personas admite esa categoría.
+
+La capacidad sale de las ocupaciones de cada categoría (**Configuración → Categorías**): por ejemplo, una doble con las ocupaciones *2 adultos* y *2 adultos + 1 bebé* admite 2 personas y además 1 bebé. Para registrar a un menor que no ocupa cama como bebé, pon **Bebés** en **Pedir**.
+
 ### "Facturar a" sin pedir: se factura al huésped
 
 Con **Facturar a** en "No pedir", la reserva se factura siempre al huésped, sea un contacto existente o uno nuevo.
@@ -441,7 +468,7 @@ Los cambios **no se aplican hasta que guardas**. Al pie de la pantalla hay una b
 * **Si algo falla al guardar**, aparece el aviso **"No pudimos guardar los cambios. Inténtalo de nuevo."** y la ventana queda abierta con lo que habías elegido, para que vuelvas a intentarlo.
 * **Descartar** vuelve los campos a lo último que guardaste.
 
-Para volver al formulario de siempre, deja todos los campos en **Opcional**, salvo **Niños** y **Bebés** en **No pedir** y **Al menos una cama** en **Obligatorio**, y guarda.
+Para volver al formulario de siempre, deja todos los campos en **Opcional**, salvo **Niños**, **Bebés** y **Mascotas** en **No pedir** y **Al menos una cama** en **Obligatorio**, y guarda.
 
 ***
 
@@ -487,6 +514,12 @@ Porque con el país se calculan los impuestos y el Tax Free de la reserva. Por e
 **¿Cómo hago para que se carguen niños y bebés?**
 Pon **Niños**, **Bebés** o los dos en **Pedir**, en la tarjeta Habitaciones, y guarda. Desde ese momento cada habitación de Cargar reserva separa adultos, niños y bebés (ver la sección 8).
 
+**¿Cómo pido las mascotas?**
+Pon **Mascotas** en **Pedir**, en la tarjeta Habitaciones. En **Cuáles**, deja tildadas las que aceptas (Perros, Gatos o las dos) y guarda.
+
+**Solo aceptamos perros. ¿Puedo dejar de pedir gatos?**
+Sí. En **Mascotas → Cuáles**, destilda **Gatos** y guarda: Cargar reserva, Presupuestar y las ventanas de habitación piden solo perros. Al menos una mascota queda tildada; si no aceptas ninguna, pon **Mascotas** en **No pedir**.
+
 **No me deja cargar una habitación con 0 camas.**
 **Al menos una cama** viene obligatorio. Agrega una cama grande o chica, o pásalo a **Opcional** en la tarjeta Habitaciones si cargas habitaciones sin camas.
 
@@ -507,6 +540,12 @@ Pon **Tarifa** en **Obligatorio**, en la tarjeta Habitaciones, y guarda. Si carg
 
 **Quiero que la confirmación le llegue siempre al huésped.**
 Pon **Mail de confirmación al cliente** en **Prendido**. Recepción lo puede apagar para una reserva en particular.
+
+**Tenemos tarifas por ocupación y recepción deja los 2 huéspedes sin mirar.**
+Pon **Huéspedes al empezar** en **Vacío** y guarda: cada habitación arranca sin cantidad y hay que escribirla antes de cargar la reserva.
+
+**Se pudo cargar más gente que la que entra en la habitación.**
+Pon **Respetar la capacidad de la categoría** en **Sí** y guarda. Revisa que las ocupaciones de cada categoría (**Configuración → Categorías**) sean las correctas: de ahí sale el límite.
 
 **Un usuario no ve la app en Configuración.**
 Necesita el permiso **Ver** de **Campos de Cargar Reserva** en su usuario (ver la sección 4). Los administradores del hotel la ven siempre.
