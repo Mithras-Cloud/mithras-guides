@@ -172,7 +172,8 @@
               "motor/cargo_fijo_adicional",
               "motor/registro_de_cambio_de_moneda",
               "motor/guia_de_tipos_de_cambio_utilizados_por_pxsol",
-              "motor/recuperar_compras_abandonadas"
+              "motor/recuperar_compras_abandonadas",
+              "motor/promocionar_tu_motor_en_redes_sociales"
             ]
           },
           {
