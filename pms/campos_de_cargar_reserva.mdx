@@ -443,7 +443,7 @@ Con **Huéspedes al empezar** en **Vacío**, cada habitación arranca sin cantid
 
 Con **Respetar la capacidad de la categoría** en **Sí**, el campo **Huéspedes** (o **Adultos** y **Niños**, si los pides) no deja escribir más personas que las que admite la categoría de la habitación, y **Bebés** tampoco pasa de los bebés que admite. Si se cambia la categoría de una habitación y queda de más, la reserva no se carga y el aviso dice cuántas personas admite esa categoría.
 
-La capacidad sale de las ocupaciones de cada categoría (**Configuración → Categorías**): por ejemplo, una doble con las ocupaciones *2 adultos* y *2 adultos + 1 bebé* admite 2 personas y además 1 bebé. Para registrar a un menor que no ocupa cama como bebé, pon **Bebés** en **Pedir**.
+La capacidad sale de las ocupaciones de cada categoría (**Configuración → Categorías**): por ejemplo, una doble con las ocupaciones *2 adultos* y *2 adultos + 1 bebé* admite 2 personas y además 1 bebé. Si la categoría no tiene ocupaciones configuradas, el límite es la suma de los adultos y los menores de su capacidad, y los bebés no tienen tope. Para registrar a un menor que no ocupa cama como bebé, pon **Bebés** en **Pedir**.
 
 ### "Facturar a" sin pedir: se factura al huésped
 
@@ -549,7 +549,7 @@ Pon **Mail de confirmación al cliente** en **Prendido**. Recepción lo puede ap
 Pon **Huéspedes al empezar** en **Vacío** y guarda: cada habitación arranca sin cantidad y hay que escribirla antes de cargar la reserva.
 
 **Se pudo cargar más gente que la que entra en la habitación.**
-Pon **Respetar la capacidad de la categoría** en **Sí** y guarda. Revisa que las ocupaciones de cada categoría (**Configuración → Categorías**) sean las correctas: de ahí sale el límite.
+Pon **Respetar la capacidad de la categoría** en **Sí** y guarda. Revisa que las ocupaciones de cada categoría (**Configuración → Categorías**) sean las correctas: de ahí sale el límite. Limita la cantidad de huéspedes, no la de camas.
 
 **Un usuario no ve la app en Configuración.**
 Necesita el permiso **Ver** de **Campos de Cargar Reserva** en su usuario (ver la sección 4). Los administradores del hotel la ven siempre.
