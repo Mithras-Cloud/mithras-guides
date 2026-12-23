@@ -19,7 +19,7 @@ lang: es
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#dcfce7'}}>Código externo</span>
     </div>
   </div>
-  <div style={{padding:'20px 40px',color:'#64748b',fontSize:'12.5px'}}>Guía de uso · <b style={{color:'#0f172a'}}>Noviembre 2026</b></div>
+  <div style={{padding:'20px 40px',color:'#64748b',fontSize:'12.5px'}}>Guía de uso · <b style={{color:'#0f172a'}}>Diciembre 2026</b></div>
 </div>
 
 ## Contenido
@@ -192,7 +192,7 @@ Si el titular que sale **ya hizo check-in**, antes de cambiarlo aparece el aviso
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Mutadores</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El origen de la reserva.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Punto de venta</b> y <b>Establecimiento</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Dónde se vendió y en qué establecimiento está. <b>Cambiar el establecimiento recalcula los importes</b>: el resumen lo avisa antes de guardar.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Plazo de pago</b> <span style={{color:'#64748b'}}>(?)</span></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Hasta cuándo puede pagar el huésped, con fecha y hora. Si vence sin pago ni garantía, según lo elegido en <b>Al vencer</b>, la reserva se cancela sola (pasa a Caídas) y libera las habitaciones, o conserva la habitación y se muestra como <b>Pago vencido</b>. Para dar más tiempo, cambia la fecha o usa <b>24 horas</b> o <b>48 horas</b>; en la ficha, el aviso <b>Pago vencido</b> también trae <b>Extender 24 horas</b> y <b>Extender 48 horas</b>. No se puede guardar una fecha u hora que ya pasó. Con <b>Quitar</b>, la reserva queda sin plazo.</td></tr>
-    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Late check-out</b> y <b>Tax Free</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Interruptores. Late check-out se ve sin habitaciones asignadas; con habitaciones, va en cada habitación. Tax Free muestra el desglose en Pagos y Facturación.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Late check-out</b> y <b>Tax Free</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Interruptores. Late check-out se ve sin habitaciones asignadas; con habitaciones, se activa con un botón en cada habitación (sección 12). Tax Free muestra el desglose en Pagos y Facturación.</td></tr>
   </tbody>
 </table>
 
@@ -278,6 +278,24 @@ Cuando una reserva tiene saldo sin cobrar, el check-out lo avisa en rojo antes d
   </tbody>
 </table>
 
+### Early check-in y late check-out de una habitación — NUEVO
+
+En **Habitaciones y huéspedes**, cada habitación asignada tiene dos botones: **Early check-in** y **Late check-out** (**ECI** y **LCO** en la vista anterior del PMS). Se ven en verde cuando están activos.
+
+1. **Toca el botón.** Una ventana dice cuánto se suma al folio y qué día queda ocupada la habitación: la noche anterior a la entrada con early check-in, o el día de salida con late check-out.
+2. **Confirma con Activar.** Para quitarlo, toca el mismo botón y confirma con **Quitar**: la ventana dice cuánto sale del folio y qué día se libera.
+
+- **El importe** es el porcentaje que configuró el establecimiento sobre el promedio por noche de esa habitación. Sin porcentaje configurado, se activa sin sumar ningún cargo, y la ventana lo avisa.
+- **Las noches no cambian**: conservan su precio, también si se acordó a mano o ya están facturadas.
+- **Solo cambia esa habitación.** Para varias a la vez, usa **Editar varias**.
+
+La ventana dice el motivo y no deja confirmar si:
+
+- la habitación está ocupada o bloqueada ese día;
+- el folio de la habitación ya está cerrado, o el cargo que quieres quitar ya está facturado (se resuelve con una nota de crédito);
+- la habitación está en **No Show**;
+- la entrada y la salida son el mismo día y es el único de los dos que queda activo.
+
 ---
 
 ## 13. Preguntas frecuentes
@@ -302,6 +320,9 @@ Es a propósito: quien entra no hereda el check-in ni los datos del viaje del qu
 
 **No puedo cambiar las fechas.**
 La reserva tiene habitaciones asignadas: las fechas se cambian desde **Habitaciones y huéspedes** o estirando la reserva en el plano.
+
+**No veo los botones de early check-in y late check-out.**
+Aparecen en las habitaciones ya asignadas, mientras la reserva se puede editar. Sin habitación asignada, o en una reserva finalizada, no están.
 
 **¿El aviso de saldo me impide hacer el check-out?**
 No. Solo avisa. Finalizar con saldo sigue pidiendo el PIN.
