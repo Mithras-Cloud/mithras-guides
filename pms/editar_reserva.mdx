@@ -296,6 +296,34 @@ La ventana dice el motivo y no deja confirmar si:
 - la habitación está en **No Show**;
 - la entrada y la salida son el mismo día y es el único de los dos que queda activo.
 
+### Régimen de comidas de una habitación — NUEVO
+
+La reserva muestra qué comidas le corresponden a cada habitación, también cuando salen del plan tarifario. Se lee en **Régimen**, en los datos de la reserva, y en la etiqueta con cubiertos de cada habitación, en **Habitaciones y huéspedes**. Si las habitaciones tienen regímenes distintos, **Régimen** dice cuántos hay y **Detalles** los muestra uno por uno.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué dice</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué significa</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Desayuno, Todo incluido, etc.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Lo que corresponde servir en esa habitación, elegido a mano o tomado del plan tarifario.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Solo alojamiento</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La estadía no incluye comidas. Aparece cuando se elige en la habitación, o cuando el plan lo tiene cargado así.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Sin comidas en el plan</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La habitación sigue a su plan tarifario y ese plan no tiene ningún régimen cargado.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Según plan tarifario</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La habitación no tiene régimen propio ni plan tarifario del que tomarlo.</td></tr>
+  </tbody>
+</table>
+
+**Para cambiarlo:**
+
+1. En **Habitaciones y huéspedes**, abre las acciones de la habitación y elige **Editar habitación**. Para varias a la vez, selecciónalas y usa **Editar varias**.
+2. En **Régimen de comidas**, elige el que corresponda. **Solo alojamiento** deja marcado que esa estadía no incluye desayuno, aunque su plan lo tenga.
+3. Guarda los cambios.
+
+- **Según plan tarifario** aclara qué trae el plan, por ejemplo *Según plan tarifario: Desayuno*. Elígelo para que la habitación vuelva a seguir a su plan.
+- **Los precios no cambian.** El régimen informa qué servir; si además cambia lo que se cobra, ajusta la tarifa de la habitación.
+- **En la vista anterior del PMS** están las mismas opciones, en la edición de la habitación y en la de varias.
+
+El régimen también se ve en el **Plano**, al pasar el mouse sobre el nombre del huésped y en el detalle de la reserva, y en el **Informe de Arribos**, en la columna **Plan de comidas**. Si no ves la columna, actívala desde **Columnas**. El **Informe de Desayunos** cuenta como sin desayuno a las habitaciones con **Solo alojamiento**.
+
+<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>¿Dice «Sin comidas en el plan» y sirves desayuno?</b> Falta cargar el régimen en el plan tarifario. Se hace en la edición del plan y está explicado en la guía <a href="https://ayuda.pxsol.com/motor/como_anadir_comidas_y_sus_correspondientes_tarifas_a_un_plan_tarifario_v8">Cómo añadir comidas a un plan tarifario</a>. Revisa ahí el precio por persona: se suma a la tarifa en el motor de reservas.</div>
+
 ---
 
 ## 13. Preguntas frecuentes
@@ -323,6 +351,9 @@ La reserva tiene habitaciones asignadas: las fechas se cambian desde **Habitacio
 
 **No veo los botones de early check-in y late check-out.**
 Aparecen en las habitaciones ya asignadas, mientras la reserva se puede editar. Sin habitación asignada, o en una reserva finalizada, no están.
+
+**¿Cómo marco que una estadía no incluye desayuno?**
+Edita la habitación y elige **Solo alojamiento** en **Régimen de comidas**. El precio no cambia.
 
 **¿El aviso de saldo me impide hacer el check-out?**
 No. Solo avisa. Finalizar con saldo sigue pidiendo el PIN.
