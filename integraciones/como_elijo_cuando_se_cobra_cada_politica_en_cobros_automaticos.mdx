@@ -36,7 +36,7 @@ Sin plan guardado no se programa ningún cobro para las reservas de esa polític
 
   <Step title="Abre la política y revisa su texto">
 
-    Cada fila muestra en una línea el plan propuesto o guardado. Selecciona la fila de la política, o **Revisar y guardar** en una política **Lista**. Arriba aparece lo que Pay concluyó y **Ver el texto de la política**: ábrelo y comprueba que el plan coincida con lo que dice el texto. En las políticas **Lista**, el texto ya aparece abierto y el modelo que Pay propone ya está elegido.
+    Cada fila muestra en una línea el plan propuesto o guardado. Selecciona la fila de la política, o **Revisar y guardar** en una política **Lista**. Arriba aparece lo que Pay concluyó y **Ver el texto de la política**: ábrelo y comprueba que el plan coincida con lo que dice el texto. Si Pay no pudo deducir el plan, ahí mismo te dice por qué. En las políticas **Lista**, el texto ya aparece abierto y el modelo que Pay propone ya está elegido.
 
     <Frame>
       <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/17950983120b7c9776cde4bf15bec357345d2889569.png" alt="Política Lista abierta, con el texto de la política y los seis modelos de cobro" />
@@ -84,15 +84,44 @@ Sin plan guardado no se programa ningún cobro para las reservas de esa polític
     </Warning>
   </Step>
 
-  <Step title="Corrige la política si el texto y la configuración no coinciden">
+  <Step title="Corrige la política si Pay te lo pide">
 
-    Cuando el texto de una política dice una cosa y su configuración otra, la fila muestra la diferencia, por ejemplo «El texto permite cancelar sin cargo hasta 72 horas antes, pero la configuración lo permite hasta 4 días antes.», y el botón **Corregir la política**. Al presionarlo se abre esa política en **Políticas**. Después de guardarla, al cerrar el editor vuelves a **Planes por política** y Pay la lee de nuevo. Si cierras el editor sin guardar, te quedas en **Políticas**: para volver, ingresa otra vez a **PXSOL Pay** > **Cobros automáticos** > **Planes por política**.
+    Puedes corregirla directamente desde aquí. El botón **Corregir la política** aparece en dos casos:
 
-    En una política **No disponible**, el botón se llama **Ir a la política**.
+    - **El texto dice una cosa y la configuración otra.** La fila muestra la diferencia y, cuando se trata del plazo para cancelar, también el número que hay que cargar. Por ejemplo: «El texto permite cancelar sin cargo hasta 72 horas antes, pero la configuración lo permite hasta 4 días antes. Si el texto es el correcto, configure el cargo por cancelar hasta 2 días antes.»
+    - **Pay no pudo deducir cuándo cobrar.** Al abrir la fila ves el motivo, por ejemplo «La política no tiene texto para leer.»
 
     <Frame>
-      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/89754915703f211e599c2aba28708e1e4dd0d69969.png" alt="Política Para revisar con la diferencia entre el texto y la configuración y el botón Corregir la política" />
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/269718788102a958df408f4f13fd13d2752053a5524.png" alt="Política Para revisar con la diferencia entre el texto y la configuración, el número que hay que cargar y el botón Corregir la política" />
     </Frame>
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/1618312729509afcb733f6de8adcb902e9351c09270.png" alt="Política sin plan abierta, con el motivo por el que Pay no pudo deducir cuándo cobrar y el botón Corregir la política" />
+    </Frame>
+
+    Presiona **Corregir la política**: se abre el editor de esa política en el paso **Revisión**. Antes de cambiar algo, decide cuál de los dos es el correcto, el texto o la configuración.
+
+    **Si el texto es el correcto**, corrige la configuración. Ve al paso **¿Cuánto se cobra si cancela?** y, en **Desde el día de llegada hasta … días antes**, escribe el número que te indica el aviso. Ese número es hasta cuándo se cobra, no hasta cuándo es gratis: para «sin cargo hasta 72 horas antes», el cargo va hasta **2** días antes, y quien cancela con 3 días o más no paga. Si el aviso dice **0** días antes, el cargo es solo para quien cancela el día de llegada.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/21577503072097bb319236f91b0fd329f4409c170b3.png" alt="Paso ¿Cuánto se cobra si cancela? del editor, con los días del primer tramo" />
+    </Frame>
+
+    **Si la configuración es la correcta**, corrige el texto. Ve al paso **¿Cómo se mostrará?** y presiona **Usar el sugerido** en el texto en español: se arma solo a partir de las reglas configuradas, y así Pay lo puede leer. Reemplaza lo que estaba escrito, así que, si tu texto decía algo más (desayuno, documentos), vuelve a agregarlo. Si la política no tenía texto, el editor ya trae el sugerido.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/7192501028e367990f922e877ac5707ed42ca44a5b.png" alt="Paso ¿Cómo se mostrará? del editor, con el texto para el huésped y la opción Usar el sugerido" />
+    </Frame>
+
+    Cuando termines, presiona **Finalizar y guardar**. Vuelves a **Planes por política** y Pay lee la política de nuevo. Corregir la política no guarda el plan: revísalo y presiona **Guardar plan**. Si prefieres no cambiar nada, presiona **Volver a Cobros automáticos**, arriba a la derecha.
+
+    <Warning>
+    Al guardar la política también cambia lo que lee el huésped. Revisa el texto antes de guardar.
+    </Warning>
+
+    Hay textos de los que Pay no puede deducir un plan aunque estén bien escritos, por ejemplo si cambian según la temporada, si dicen que se paga en el hotel o si cobran el mayor entre dos montos. En esos casos no hace falta corregir nada: elige tú cuándo cobrar con uno de los seis modelos y guarda el plan.
+
+    En una política **No disponible**, el botón se llama **Ir a la política**.
   </Step>
 
   <Step title="Quita un plan cuando ya no lo necesites">
