@@ -1,0 +1,299 @@
+---
+title: Posible reserva
+description: Guía de uso de la posible reserva — cómo guardar habitaciones para una persona, empresa o agencia que todavía no confirma, con un número para todo el grupo; cómo se ve en el plano y en la lista de bloqueos, cómo se convierte en reserva completa o en parte, cómo se elimina, qué pasa cuando vence y qué permisos hacen falta, en Apex y en el PMS.
+lang: es
+---
+
+<div style={{borderRadius:'20px',overflow:'hidden',border:'1px solid #e2e8f0',background:'#fff',boxShadow:'0 20px 60px rgba(15,23,42,.12)',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',margin:'0 0 24px'}}>
+  <div style={{background:'linear-gradient(135deg,#2e1065,#6d28d9 55%,#a78bfa)',color:'#fff',padding:'46px 40px'}}>
+    <div style={{fontSize:'12px',letterSpacing:'.18em',textTransform:'uppercase',color:'#ddd6fe',fontWeight:700}}>Mithras · Guía de uso</div>
+    <div style={{fontSize:'42px',lineHeight:1.08,fontWeight:800,margin:'12px 0 8px'}}>Posible reserva</div>
+    <div style={{fontSize:'16px',color:'#ede9fe',maxWidth:'600px'}}>Una agencia te pide diez habitaciones y todavía no confirma. Guárdalas con un bloqueo, dale su número y, cuando te diga que sí, conviértelo en reserva sin volver a cargar los datos.</div>
+    <div style={{display:'flex',flexWrap:'wrap',gap:'8px',marginTop:'24px'}}>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ede9fe'}}>Un número por grupo · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ede9fe'}}>Convertir en reserva · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ede9fe'}}>Vencimiento automático · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ede9fe'}}>Persona, empresa o agencia</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#ede9fe'}}>Apex y PMS</span>
+    </div>
+  </div>
+  <div style={{padding:'20px 40px',color:'#64748b',fontSize:'12.5px'}}>Guía de uso · <b style={{color:'#0f172a'}}>Diciembre 2026</b></div>
+</div>
+
+## Contenido
+
+1. Qué es una posible reserva
+2. Crear una posible reserva
+3. Los datos que puedes cargar
+4. El número para la agencia
+5. Dónde se ve
+6. Convertirla en reserva
+7. Si confirman menos habitaciones
+8. Editarla o eliminarla
+9. El vencimiento
+10. Desde el PMS
+11. Permisos
+12. Preguntas frecuentes
+
+---
+
+## 1. Qué es una posible reserva
+
+Es un **estado del bloqueo** para guardar habitaciones de alguien que todavía no confirma: el grupo de una agencia que espera los vuelos, un evento sin cerrar, una familia que te contesta mañana.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Estado del bloqueo</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Para qué</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Color en el plano</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Reservada</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Guardar la habitación por un motivo interno.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Amarillo</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Fuera de servicio</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La habitación no se puede usar.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Rojo</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Posible reserva</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Guardar el espacio de alguien que puede confirmar.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Violeta</td></tr>
+  </tbody>
+</table>
+
+Bloquea las habitaciones como cualquier otro bloqueo: **no se venden por ningún canal** mientras esté activa. La diferencia es que tiene un número, guarda los datos del interesado y **se convierte en reserva**.
+
+<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>Todavía no es una reserva.</b> No tiene folio ni pagos y no se le envía nada al titular. Si después no confirman, la eliminas y no queda como reserva cancelada.</div>
+
+---
+
+## 2. Crear una posible reserva
+
+1. En el **Plano de ocupación**, toca **＋ → Nuevo bloqueo**, o selecciona las fechas en la grilla y elige **Nuevo bloqueo**. También puedes hacerlo desde **Operaciones → Bloqueos → Crear bloqueo**.
+2. Elige las **fechas**.
+3. En **Estado de la habitación**, elige **Posible reserva**.
+4. Completa los datos que tengas. Todos son opcionales.
+5. Tilda las **habitaciones**: una o todas las que necesite el grupo.
+6. Toca **Crear bloqueo**. Aparece el aviso **Posible reserva #128 creada**, con su número.
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px',maxWidth:'520px'}}>
+  <div style={{height:'30px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',padding:'0 14px'}}><span style={{fontSize:'11.5px',fontWeight:700,color:'#334155'}}>Crear bloqueo</span></div>
+  <div style={{padding:'16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'12.5px',color:'#0f172a'}}>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Fechas<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>10/03/2027 → 14/03/2027</div></div>
+    <div style={{fontSize:'11px',fontWeight:600,marginTop:'12px'}}>Estado de la habitación</div>
+    <div style={{display:'flex',gap:'4px',background:'#e2e8f0',borderRadius:'8px',padding:'3px',marginTop:'4px',fontSize:'11px',textAlign:'center'}}><span style={{flex:1,padding:'5px 4px'}}><span style={{color:'#eab308'}}>●</span> Reservada</span><span style={{flex:1,padding:'5px 4px'}}><span style={{color:'#ef4444'}}>●</span> Fuera de servicio</span><span style={{flex:1,padding:'5px 4px',background:'#fff',borderRadius:'6px',fontWeight:700}}><span style={{color:'#7C3AED'}}>●</span> Posible reserva</span></div>
+    <div style={{fontSize:'10.5px',color:'#64748b',marginTop:'4px'}}>Guarda el espacio sin crear la reserva. Puedes dejar todo vacío y completarlo después: lo que cargues se usa al convertirla.</div>
+    <div style={{display:'flex',gap:'10px',marginTop:'12px'}}>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0,maxWidth:'120px'}}>Tipo de titular<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>Agencia</div></div>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Titular<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>Andes Travel</div></div>
+    </div>
+    <div style={{fontSize:'11px',marginTop:'8px'}}>☐ Guardar en Contactos</div>
+    <div style={{display:'flex',gap:'10px',marginTop:'12px'}}>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Mail<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>grupos@ejemplo.com</div></div>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Vence el<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>20/01/2027</div></div>
+    </div>
+    <div style={{fontSize:'10.5px',color:'#64748b',marginTop:'4px'}}>Al terminar ese día, el bloqueo se libera solo.</div>
+    <div style={{fontSize:'11px',fontWeight:700,marginTop:'12px'}}>⌄ Agregar tarifa</div>
+    <div style={{display:'flex',gap:'10px',marginTop:'12px'}}>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Plan tarifario<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>Grupos con desayuno</div></div>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Tarifa por habitación y noche<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>USD 90,00</div></div>
+    </div>
+    <div style={{marginTop:'12px'}}>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Motivo del bloqueo<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#94a3b8'}}>Opcional</div></div>
+    </div>
+    <div style={{fontSize:'11px',fontWeight:600,marginTop:'12px'}}>¿Qué habitaciones desea bloquear?<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',background:'#fff',padding:'6px 8px',marginTop:'4px',lineHeight:'1.9',fontWeight:400}}>☑ 101 (DOBLE)<br/>☑ 102 (DOBLE)<br/>☑ 103 (DOBLE)<br/>☐ 104 (TRIPLE)</div></div>
+    <div style={{display:'flex',justifyContent:'flex-end',gap:'8px',marginTop:'14px'}}><span style={{fontSize:'11px',fontWeight:700,padding:'5px 12px',borderRadius:'6px',background:'#fff',color:'#0f172a',border:'1px solid #e2e8f0',whiteSpace:'nowrap'}}>Cancelar</span><span style={{fontSize:'11px',fontWeight:700,padding:'5px 12px',borderRadius:'6px',background:'#b91c1c',color:'#fff',border:'1px solid #b91c1c',whiteSpace:'nowrap'}}>Crear bloqueo</span></div>
+  </div>
+</div>
+*El formulario en Apex, con la tarifa desplegada.*
+
+---
+
+## 3. Los datos que puedes cargar
+
+**Ninguno es obligatorio**, ni siquiera el motivo del bloqueo. Puedes crearla vacía para no perder el espacio y completarla cuando sepas más. Lo que cargues aparece ya puesto al convertirla en reserva.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Dato</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Detalle</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Titular</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Una <b>persona</b>, <b>empresa</b> o <b>agencia</b>. Búscalo entre tus contactos o escribe el nombre.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Guardar en Contactos</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si el titular es nuevo, lo crea como contacto al guardar el bloqueo. Para una persona pide nombre y apellido; para una empresa o agencia, razón social y documento. Si ya está en Contactos, se usa el mismo.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Mail</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El del interesado. Es un dato de referencia: no se le envía ningún correo.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Vence el</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Hasta qué día guardas el espacio (sección 9).</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Agregar tarifa</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Despliega el <b>plan tarifario</b> y la <b>tarifa por habitación y noche</b>, con su moneda. Si dejas la tarifa vacía, se calcula con el plan al convertir.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Motivo del bloqueo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Una nota para tu equipo.</td></tr>
+  </tbody>
+</table>
+
+Los datos son **los mismos para todas las habitaciones** de la posible reserva: si los cambias desde una, cambian en todas.
+
+---
+
+## 4. El número para la agencia
+
+Cada posible reserva tiene **un solo número**, por ejemplo **#128**, aunque incluya diez habitaciones. Es el que le pasas a la agencia para que lo mencione cuando te escriba.
+
+Lo encuentras en el aviso al crearla, en la barra del plano, en el detalle del bloqueo y en la lista de bloqueos.
+
+<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>El número <b>es de la posible reserva, no de la reserva</b>. Al convertirla, la reserva recibe su propio número, como siempre.</div>
+
+---
+
+## 5. Dónde se ve
+
+### En el plano de ocupación
+
+Cada habitación muestra una barra **violeta** con el número y el titular. Con un clic se abre el detalle, con todos los datos y los botones **Convertir en reserva**, **Editar** y **Eliminar**.
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
+  <div style={{padding:'16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'11.5px',display:'grid',gridTemplateColumns:'60px 1fr',gap:'4px',alignItems:'center'}}>
+    <b>101</b><div style={{background:'#7C3AED',color:'#fff',borderRadius:'6px',padding:'4px 9px',fontWeight:600}}>◷ #128 · Andes Travel</div>
+    <b>102</b><div style={{background:'#7C3AED',color:'#fff',borderRadius:'6px',padding:'4px 9px',fontWeight:600}}>◷ #128 · Andes Travel</div>
+    <b>103</b><div style={{background:'#7C3AED',color:'#fff',borderRadius:'6px',padding:'4px 9px',fontWeight:600}}>◷ #128 · Andes Travel</div>
+    <b>104</b><div style={{background:'#dbeafe',border:'1px solid #93c5fd',borderRadius:'6px',padding:'4px 9px'}}>Sosa Ana</div>
+  </div>
+</div>
+*Las tres habitaciones de la posible reserva #128 y, debajo, una reserva confirmada.*
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px',maxWidth:'460px'}}>
+  <div style={{height:'30px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',padding:'0 14px'}}><span style={{fontSize:'11.5px',fontWeight:700,color:'#334155'}}>Información del bloqueo</span></div>
+  <div style={{padding:'16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'12.5px',color:'#0f172a'}}>
+    <div style={{lineHeight:'1.9'}}><b>Habitación:</b> <span style={{color:'#475569'}}>101 (DOBLE)</span></div>
+    <div style={{lineHeight:'1.9'}}><b>Fechas:</b> <span style={{color:'#475569'}}>10/03/2027 → 14/03/2027</span></div>
+    <div style={{borderTop:'1px solid #e2e8f0',margin:'8px 0',paddingTop:'8px',fontWeight:700}}>Posible reserva #128</div>
+    <div style={{lineHeight:'1.9'}}><b>Titular:</b> <span style={{color:'#475569'}}>Andes Travel (Agencia)</span></div>
+    <div style={{lineHeight:'1.9'}}><b>Mail:</b> <span style={{color:'#475569'}}>grupos@ejemplo.com</span></div>
+    <div style={{lineHeight:'1.9'}}><b>Plan tarifario:</b> <span style={{color:'#475569'}}>Grupos con desayuno</span></div>
+    <div style={{lineHeight:'1.9'}}><b>Tarifa por habitación y noche:</b> <span style={{color:'#475569'}}>USD 90,00</span></div>
+    <div style={{lineHeight:'1.9'}}><b>Vence el:</b> <span style={{color:'#475569'}}>20/01/2027</span></div>
+    <div style={{lineHeight:'1.9'}}><b>Habitaciones:</b> <span style={{color:'#475569'}}>3</span></div>
+    <div style={{display:'flex',flexWrap:'wrap',justifyContent:'flex-end',gap:'8px',marginTop:'14px'}}><span style={{fontSize:'11px',fontWeight:700,padding:'5px 12px',borderRadius:'6px',background:'#fff',color:'#0f172a',border:'1px solid #e2e8f0',whiteSpace:'nowrap'}}>Eliminar</span><span style={{fontSize:'11px',fontWeight:700,padding:'5px 12px',borderRadius:'6px',background:'#fff',color:'#0f172a',border:'1px solid #e2e8f0',whiteSpace:'nowrap'}}>Editar</span><span style={{fontSize:'11px',fontWeight:700,padding:'5px 12px',borderRadius:'6px',background:'#b91c1c',color:'#fff',border:'1px solid #b91c1c',whiteSpace:'nowrap'}}>Convertir en reserva</span></div>
+  </div>
+</div>
+*El detalle que se abre al tocar la barra.*
+
+### En las listas de bloqueos
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Lista</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué puedes hacer</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Operaciones → Bloqueos</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Ver el número en la columna <b>Estado</b>, filtrar por <b>Posible reserva</b>, convertirla, editarla, eliminarla o verla en el plano.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Plano → ＋ → Ver bloqueos</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Buscarla por número, titular o habitación. Al tocarla se abre para editar.</td></tr>
+  </tbody>
+</table>
+
+---
+
+## 6. Convertirla en reserva
+
+Cuando te confirmen:
+
+1. Toca la barra violeta en el plano y elige **Convertir en reserva**. En **Operaciones → Bloqueos**, usa el botón de la fila.
+2. Se abre **Cargar reserva** con las fechas, las habitaciones, el titular, el mail, el plan y la tarifa ya puestos.
+3. Revisa, completa lo que falte (por ejemplo, los huéspedes) y guarda.
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px',maxWidth:'520px'}}>
+  <div style={{height:'30px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',padding:'0 14px'}}><span style={{fontSize:'11.5px',fontWeight:700,color:'#334155'}}>Cargar reserva</span></div>
+  <div style={{padding:'16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'12.5px',color:'#0f172a'}}>
+    <div style={{border:'1px solid #bfdbfe',background:'#eff6ff',color:'#1e3a8a',borderRadius:'8px',padding:'9px 11px',fontSize:'11.5px'}}>Estás convirtiendo la posible reserva #128. Al guardar se liberan las habitaciones que elijas; las que no elijas siguen bloqueadas.</div>
+    <div style={{display:'flex',gap:'10px',marginTop:'12px'}}>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Titular<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>Andes Travel</div></div>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Mail<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>grupos@ejemplo.com</div></div>
+    </div>
+    <div style={{display:'flex',gap:'10px',marginTop:'12px'}}>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Fechas<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>10/03/2027 → 14/03/2027</div></div>
+    <div style={{fontSize:'11px',fontWeight:600,flex:1,minWidth:0}}>Plan tarifario<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',marginTop:'3px',padding:'5px 8px',fontWeight:400,background:'#fff',color:'#0f172a'}}>Grupos con desayuno</div></div>
+    </div>
+    <div style={{fontSize:'11px',fontWeight:600,marginTop:'12px'}}>Habitaciones<div style={{border:'1px solid #e2e8f0',borderRadius:'6px',background:'#fff',padding:'6px 8px',marginTop:'4px',lineHeight:'1.9',fontWeight:400}}>☑ 101 (DOBLE) · USD 90,00 por noche<br/>☑ 102 (DOBLE) · USD 90,00 por noche<br/>☐ 103 (DOBLE)</div></div>
+  </div>
+</div>
+*Un aviso recuerda qué posible reserva estás convirtiendo.*
+
+<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>El bloqueo se libera recién al guardar la reserva.</b> Si cierras la ventana sin guardar, todo queda como estaba y el espacio sigue guardado.</div>
+
+La reserva incluye las habitaciones que tienen **las mismas fechas** que la que elegiste. Si alguna tiene otras fechas, el aviso te lo dice y esa habitación sigue bloqueada.
+
+---
+
+## 7. Si confirman menos habitaciones
+
+Guardaste diez y confirman ocho: al convertir, **destilda las dos que no van** en Cargar reserva y guarda.
+
+- Las ocho pasan a la reserva.
+- Las otras dos **siguen bloqueadas con el mismo número**. Puedes convertirlas después, si también confirman, o eliminarlas para volver a venderlas.
+
+---
+
+## 8. Editarla o eliminarla
+
+**Editar**: toca la barra en el plano y elige **Editar**, o usa el lápiz en **Operaciones → Bloqueos**. El titular, el mail, la tarifa y el vencimiento cambian para todas las habitaciones del número. Las fechas cambian solo para la habitación que estás editando.
+
+**Eliminar**: si tiene varias habitaciones, eliges qué hacer.
+
+<div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px',maxWidth:'460px'}}>
+  <div style={{height:'30px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',padding:'0 14px'}}><span style={{fontSize:'11.5px',fontWeight:700,color:'#334155'}}>Eliminar bloqueo</span></div>
+  <div style={{padding:'16px',background:'#f8fafc',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',fontSize:'12.5px',color:'#0f172a'}}>
+    <div>La posible reserva #128 tiene 3 habitaciones. Puedes eliminarla completa o liberar solo esta habitación.</div>
+    <div style={{display:'flex',flexWrap:'wrap',justifyContent:'flex-end',gap:'8px',marginTop:'14px'}}><span style={{fontSize:'11px',fontWeight:700,padding:'5px 12px',borderRadius:'6px',background:'#fff',color:'#0f172a',border:'1px solid #e2e8f0',whiteSpace:'nowrap'}}>Cancelar</span><span style={{fontSize:'11px',fontWeight:700,padding:'5px 12px',borderRadius:'6px',background:'#fff',color:'#0f172a',border:'1px solid #e2e8f0',whiteSpace:'nowrap'}}>Solo esta habitación</span><span style={{fontSize:'11px',fontWeight:700,padding:'5px 12px',borderRadius:'6px',background:'#b91c1c',color:'#fff',border:'1px solid #b91c1c',whiteSpace:'nowrap'}}>Eliminar las 3</span></div>
+  </div>
+</div>
+
+- **Eliminar las 3** — libera todo el grupo en un paso.
+- **Solo esta habitación** — libera una y las demás siguen guardadas.
+
+---
+
+## 9. El vencimiento
+
+En **Vence el** pones hasta qué día guardas el espacio. **Al terminar ese día**, en la hora de tu hotel, el bloqueo se libera solo y las habitaciones vuelven a la venta.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Si…</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Pasa esto</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Tiene fecha</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Se libera sola al terminar ese día. Si vence el 20/01, el 20 todavía está guardada y el 21 ya no.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>No tiene fecha</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Queda hasta que la conviertas o la elimines.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Piden más tiempo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Edítala y cambia la fecha antes de que venza.</td></tr>
+  </tbody>
+</table>
+
+<div style={{border:'1px solid #fde68a',background:'#fffbeb',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#78350f',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>El sistema no avisa antes de que venza.</b> Si quieres llamar a la agencia antes de soltar el espacio, revisa la fecha en el detalle del bloqueo.</div>
+
+---
+
+## 10. Desde el PMS
+
+La posible reserva funciona igual en el PMS, desde **Bloqueos**:
+
+- **Crear**: **Crear Bloqueo** → en **Estado de la habitación**, elige **Posible reserva**. La tarifa se despliega con **Agregar tarifa**.
+- **Convertir, editar o eliminar**: menú **Acciones** de la fila, o abre el bloqueo y usa sus botones. **Eliminar las 3 habitaciones** quita el grupo completo; **Eliminar Bloqueo**, solo esa habitación.
+
+Lo que creas en el PMS se ve en Apex, y al revés: es la misma información.
+
+---
+
+## 11. Permisos
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Para</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Hace falta</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Crear o editar</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Permiso para gestionar bloqueos.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Convertir en reserva</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Permiso para gestionar bloqueos y para cargar reservas.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Eliminar</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Permiso para eliminar bloqueos.</td></tr>
+  </tbody>
+</table>
+
+En la lista de bloqueos se ve quién creó cada una.
+
+---
+
+## 12. Preguntas frecuentes
+
+**Ya tengo bloqueos cargados para una agencia. ¿Los puedo usar?**
+Sí. Edita el bloqueo y cámbiale el estado a **Posible reserva**. Ten en cuenta que cada bloqueo que cambias recibe su propio número: si quieres uno solo para todo el grupo, crea la posible reserva con todas las habitaciones juntas.
+
+**No sé el nombre ni la tarifa. ¿La puedo crear igual?**
+Sí. Elige las fechas y las habitaciones, y guarda. Completas el resto después.
+
+**¿Puedo guardar «diez dobles» sin elegir cuáles?**
+No. Se eligen habitaciones concretas, como en cualquier bloqueo. Al convertirla puedes elegir otra que esté libre; la que dejes sin usar sigue bloqueada hasta que la elimines.
+
+**¿Puedo cobrar una seña?**
+No mientras sea una posible reserva, porque no tiene folio. Conviértela en reserva y registra el pago ahí.
+
+**Cambié la tarifa del plan después de guardarla. ¿Cuál se usa?**
+Si cargaste una tarifa por noche, se usa esa. Si solo elegiste el plan, se calcula con los precios que tenga al momento de convertir.
+
+**Al convertir me dice que la posible reserva ya no existe.**
+Otra persona la convirtió, la editó o la eliminó mientras la tenías en pantalla. Actualiza el plano y revisa cómo quedó.
+
+**Venció y se liberó, pero ahora confirmaron.**
+Si las habitaciones siguen libres, carga la reserva directamente. Los datos de la posible reserva no se recuperan.
