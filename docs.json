@@ -741,7 +741,8 @@
               "integraciones/integracion_con_flexxus",
               "integraciones/formulario_de_transbank_para_certificacion",
               "integraciones/como_hacer_una_devolucion_con_pxsol_pay",
-              "integraciones/como_integrar_mercado_pago_qr_access_token"
+              "integraciones/como_integrar_mercado_pago_qr_access_token",
+              "integraciones/como_integrar_mercado_pago_point_access_token"
             ]
           },
           {
