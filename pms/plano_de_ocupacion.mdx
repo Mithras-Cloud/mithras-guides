@@ -29,6 +29,7 @@ lang: es
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>Estirar la estadía</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>El Plano al ingresar</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>Imprimir el Plano</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>Posible reserva</span>
     </div>
   </div>
   <div style={{padding:'20px 40px',color:'#64748b',fontSize:'12.5px'}}>Guía de uso y novedades · <b style={{color:'#0f172a'}}>Diciembre 2026</b></div>
@@ -427,6 +428,8 @@ Un click sobre la pastilla abre un panel lateral con el resumen completo, sin sa
 - **«Ir a la reserva» arriba** — el botón y el atajo quedan fijos arriba, como en el plano anterior: no hay que bajar para encontrarlos. · **NUEVO**
 - **Las notas, fijas abajo** — «Notas de la reserva» queda al pie del panel y se ve apenas se abre, aunque el resto sea largo; si la nota es larga, se desplaza sola dentro de su recuadro. · **NUEVO**
 - **Pagos de la reserva** — cada pago y devolución con su fecha, hora, cuenta, medio de pago y concepto, junto al total, lo pagado y el saldo. Un movimiento anulado queda tachado.
+- **Cancelar reserva** — cancela desde el panel, sin abrir la ficha. Pide la misma confirmación de siempre, con o sin penalidad, y muestra un aviso hasta que termina. Solo aparece si tienes permiso y la reserva se puede cancelar. · **NUEVO**
+- **No Show** o **Salida anticipada** — la habitación lleva este aviso cuando se liberó antes de lo previsto. En el plano, las noches que quedaron libres se pueden volver a vender. · **NUEVO**
 - **Day use** — en una reserva de un día el panel dice **Day use · mañana**, **tarde** o **día completo**, y no muestra el early check-in ni el late check-out como un extra. · **NUEVO**
 - **Nombre completo** — el nombre del titular no se corta: si es largo, baja de línea.
 - **Régimen de comidas** — debajo de **Distribución**, lo que incluye la habitación: **Desayuno**, **Solo alojamiento**, etc. **Sin comidas en el plan** quiere decir que su plan tarifario no tiene ningún régimen cargado. Se cambia desde **Editar habitación** (guía **Editar reserva**). · **NUEVO**
@@ -445,11 +448,29 @@ Habitaciones bloqueadas por mantenimiento u otros motivos.
   </div>
 </div>
 
-*Amarillo para bloqueo común, rojo para fuera de servicio. Un click abre el detalle, con Editar y Eliminar.*
+*Amarillo para bloqueo común, rojo para fuera de servicio, violeta para posible reserva. Un click abre el detalle, con Editar y Eliminar.*
 
 - **Bloqueo de medio día** — para medias jornadas (mañana o tarde).
 - **Bloquear varias habitaciones** a la vez — elegís el rango y marcás todas las que quieras.
 - **Corregir hacia atrás** — si bloqueaste desde el 15 y era desde el 12, al editarlo ya podés mover el inicio para atrás. · **NUEVO**
+
+### Posible reserva: guardar el espacio de alguien que todavía no confirma
+
+Para el grupo de una agencia o un evento que aún no está cerrado: al crear el bloqueo, elige el estado **Posible reserva**. Guarda las habitaciones como cualquier bloqueo —no se venden por ningún canal— y, cuando confirman, se convierte en reserva sin borrar nada ni volver a cargar los datos. · **NUEVO**
+
+- **Un número para todo el grupo** — al guardar aparece, por ejemplo, **#128**. Es el dato que le pasas a la agencia, y mantiene juntas todas las habitaciones que bloqueaste a la vez.
+- **Lo básico a la vista** — titular (persona, empresa o agencia), mail y «Vence el». Busca un contacto o escribe el nombre. En **Agregar tarifa** cargas el plan tarifario y la tarifa por habitación y noche.
+- **Todo es opcional** — también el motivo del bloqueo. Puedes guardarla vacía y completarla después: los datos son los mismos para todas las habitaciones del número.
+- **Guardar en Contactos** — si el titular es nuevo, actívalo y queda creado como contacto al guardar el bloqueo. Para una persona pide nombre y apellido; para una empresa o agencia, razón social y documento.
+- **Convertir en reserva** — en el detalle del bloqueo (un click sobre él en el plano), en **Ver bloqueos** y en **Operaciones → Bloqueos**. Abre Cargar reserva con las fechas, las habitaciones y los datos ya puestos: revisas, completas lo que falte y guardas. El bloqueo se libera recién en ese momento; si cierras sin guardar, todo queda como estaba.
+- **¿Confirman menos habitaciones?** — quita las que no van antes de guardar. Las demás siguen bloqueadas, con el mismo número.
+- **La tarifa** — si cargaste una, se usa esa; si no, se calcula con el plan elegido.
+- **Eliminar** — la posible reserva completa en un paso, o solo una habitación.
+- **Vencimiento** — con fecha en «Vence el», el bloqueo se libera solo al terminar ese día y las habitaciones vuelven a la venta. Si necesitas más tiempo, edítala y cambia la fecha antes. Sin fecha, queda hasta que la conviertas o la elimines.
+
+Un bloqueo «Reservada» que ya tengas también sirve: edítalo y cámbiale el estado a Posible reserva.
+
+El paso a paso completo está en la guía **Posible reserva**.
 
 ### Ver bloqueos: listarlos y borrar varios de una
 
@@ -466,6 +487,7 @@ Desde el botón **＋ → Ver bloqueos** se abre la lista de todos los bloqueos 
 
 - **Buscador** por habitación o motivo.
 - **Seleccionar todos** los que se ven, o uno por uno; el botón Eliminar queda apagado hasta que elijas algo.
+- Las **posibles reservas** muestran su número y el titular, se buscan por ellos y se convierten en reserva desde ahí, con el botón de la fila. · **NUEVO**
 - Un click en la fila abre el editor del bloqueo, como en la grilla.
 - Si cambiás el período del plano, la lista se actualiza sola.
 - Quien no tiene permiso para borrar la ve igual, pero sin casillas.
@@ -633,6 +655,8 @@ Arriba de la grilla, una fila por indicador y una columna por día. Ahora con mu
 </div>
 
 *Sin asignar, libres, ingresos, salidas, huéspedes, ocupación y disponibilidad por categoría.*
+
+- **Fuera de servicio** — cuántas habitaciones no se pueden usar cada día: las que tienen un bloqueo **Fuera de servicio** y, en la columna de hoy, también las que Housekeeping marcó así. Se activa en **Configuración → Datos → Habitaciones fuera de servicio** y sale al imprimir. · **NUEVO**
 
 ### Columnas con reservas sin asignar — NUEVO
 
