@@ -1,0 +1,104 @@
+---
+title: "¿Cómo integrar Mercado Pago Point? – Brasil, Chile y México"
+description: "Este procedimiento detalla cómo conectar el equipo Mercado Pago Point de tu establecimiento con PXSOL con el Access Token de tu cuenta, para cobrar reservas con tarjeta desde Cobrar reserva. El pago queda registrado en la reserva."
+---
+
+<Note>
+Esta funcionalidad está disponible para establecimientos de Brasil, Chile y México, en la moneda de cada país. En Argentina, Mercado Pago Point se conecta por OAuth: consulta [esta guía](https://ayuda.pxsol.com/integraciones/como_integrar_mercado_pago_point_oauth). Mercado Pago Point se usa solo en **Cobrar reserva**: no se ofrece a los huéspedes en el motor de reservas ni en los links de pago.
+</Note>
+
+Antes de comenzar, ten a mano el acceso a la cuenta de Mercado Pago del establecimiento. El equipo Point debe estar encendido, con conexión a internet y vinculado a una sucursal y una caja de esa cuenta.
+
+<Steps>
+  <Step title="Copia el Access Token de producción en Mercado Pago">
+    Ingresa a la cuenta de Mercado Pago que va a recibir los pagos. En **Tus integraciones**, crea una aplicación: como tipo de pago elige **Pagos presenciales** y como producto, **Point**. Luego activa las credenciales de producción y copia el **Access Token**, que comienza con `APP_USR`.
+
+    El paso a paso, con imágenes, está en [cómo obtener las credenciales de Mercado Pago](https://ayuda.pxsol.com/integraciones/mercado_pago_como_obtener_las_credenciales_para_integrar_con_pxsol). La única diferencia es el tipo de pago: para Mercado Pago Point, elige **Pagos presenciales**.
+
+    <Warning>
+    Copia el Access Token de las **credenciales de producción**. El de las credenciales de prueba también comienza con `APP_USR`, pero no permite cobrar.
+    </Warning>
+  </Step>
+
+  <Step title="Abre la configuración de Mercado Pago">
+    Desde el buscador, ingresa a **Integraciones**. Busca la integración **Mercado Pago (RECOMENDADA)** y selecciona **Configurar**. Se abre el listado de credenciales. Presiona **Añadir credencial**.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/28769949840c6fadb410891916672a826031a05a520.png" alt="Página Mercado Pago con el botón Añadir credencial resaltado" />
+    </Frame>
+  </Step>
+
+  <Step title="Elige Mercado Pago Point y pega el Access Token">
+    En la ventana **Añadir credencial de Mercado Pago**, en **Tipo de integración**, selecciona **Mercado Pago Point**.
+
+    * **Punto de venta**: selecciona el punto de venta al que se asocia la credencial.
+    * **Nombre de credencial**: ingresa un nombre que te permita reconocerla después, por ejemplo "Point Recepción".
+    * **Access Token**: pega el que copiaste en el paso 1.
+
+    Presiona **Añadir**.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/21577462404f0ec21195076a711d2a5b8d84b740035.png" alt="Formulario con Mercado Pago Point seleccionado, el campo Access Token y el botón Añadir resaltados" />
+    </Frame>
+
+    <Note>
+    PXSOL consulta la cuenta en Mercado Pago antes de guardar. Si aparece un aviso, revisa que el Access Token esté completo, que sea el de producción y que la cuenta sea del mismo país que tu establecimiento.
+    </Note>
+  </Step>
+
+  <Step title="Elige el equipo Point">
+    Se abre la ventana **Elija el Point para cobrar**, con los equipos de la cuenta de Mercado Pago. Cada uno muestra su modelo, su número de serie y si está en **Modo integrado** o en **Modo normal**. Si la cuenta tiene un solo equipo, ya aparece seleccionado. Si no ves tu equipo, presiona **Actualizar lista**.
+
+    Selecciona el equipo y presiona **Usar este Point**.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/71803694209c229dbb70d379f740b8ac41e881d1bc.png" alt="Ventana Elija el Point para cobrar con el equipo seleccionado, el aviso Reinicie el Point para aplicar el cambio y el botón Usar este Point resaltado" />
+    </Frame>
+
+    <Note>
+    Al elegir el equipo, PXSOL lo pasa a **modo integrado**: los cobros se envían desde PXSOL y el botón **Cobrar** del equipo Point queda bloqueado. En esta versión se usa un equipo Point por establecimiento.
+    </Note>
+  </Step>
+
+  <Step title="Revisa el medio de pago creado">
+    La ventana confirma **¡Felicitaciones! Ya puedes cobrar con Mercado Pago Point**. PXSOL crea el medio de pago **Mercado Pago Point** en la categoría **Presencial**, activo y con la configuración recomendada: todos los puntos de venta y solo en **Cobrar reserva**. Presiona **Entendido** para cerrar la ventana, o **Editar el medio de pago** si quieres cambiar algo.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/26926385340e14f18343d81e63cd312fd035c67d206.png" alt="Ventana Felicitaciones con el medio de pago Mercado Pago Point creado, la configuración recomendada y el aviso para reiniciar el Point" />
+    </Frame>
+
+    <Warning>
+    Reinicia el equipo Point antes del primer cobro. El cambio a modo integrado se aplica recién después de reiniciarlo.
+    </Warning>
+  </Step>
+
+  <Step title="Cobra una reserva con el Point">
+    Abre la reserva y presiona **Cobrar reserva**. En **Cuenta**, presiona **Cambiar** y elige **Mercado Pago Point**. Revisa el monto en **A cobrar** y presiona **Enviar al Point**.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/215411082726f87e97eb84d14698b443d5afbba0209.png" alt="Cobrar Reserva con la cuenta Mercado Pago Point y el botón Enviar al Point" />
+    </Frame>
+
+    PXSOL muestra **Esperando el pago**. Pídele al huésped que acerque o inserte la tarjeta en el equipo Point. Cuando el huésped paga, la pantalla muestra **Pago aprobado** y el pago queda registrado en la reserva.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/10770554142ed6f9212a4a438ec1103789132efa51c.png" alt="Pantalla Esperando el pago del cobro con el Point" />
+    </Frame>
+
+    Si el pago se rechaza, la pantalla muestra **Rechazado** y el **Motivo**, por ejemplo **Fondos insuficientes**. Presiona **Enviar de nuevo** para que el huésped intente con otra tarjeta.
+
+    <Note>
+    Para cancelar un cobro que todavía no se pagó, presiona **Cancelar cobro**. Si Mercado Pago no permite cancelarlo desde PXSOL, la pantalla te pide que lo canceles tocando la **X** en el equipo Point.
+
+    Si Mercado Pago no puede confirmar el resultado, la pantalla muestra **Falta confirmar**. Mira la pantalla del equipo Point: si muestra el comprobante, el pago se aprobó. Presiona **El Point lo aprobó** o **El Point lo rechazó** según lo que muestre.
+    </Note>
+  </Step>
+</Steps>
+
+<Warning>
+Si tienes que devolver un pago, hazlo desde la reserva en PXSOL. Una devolución hecha desde la cuenta de Mercado Pago no se registra en la reserva.
+</Warning>
+
+<Tip>
+¡Listo! Tu equipo Mercado Pago Point ya está conectado con PXSOL. Para cobrar, abre la reserva, entra en **Cobrar reserva** y elige **Mercado Pago Point**.
+</Tip>
