@@ -153,7 +153,7 @@ El buscador del plano encuentra las reservas **por el nombre del grupo**, con so
 
 ## 5. El grupo en la ficha de la reserva
 
-- La fila **Reserva de grupo** muestra el nombre del grupo, y su globo **Grupo** también.
+- La etiqueta de grupo, arriba de la ficha, lleva **el nombre del grupo** (sin nombre, dice **Grupo**). La fila **Reserva de grupo** también lo muestra.
 - La cabecera del PMS muestra el nombre del grupo junto al titular (si coincide con la razón social del titular, no se repite).
 - Si el titular es una empresa o agencia, se ve su razón social con su ícono y color: azul empresa, verde agencia.
 - En **Huéspedes**, el titular de un grupo que no ocupa habitación no cuenta para el aviso de huéspedes cargados de más.
@@ -165,8 +165,10 @@ El buscador del plano encuentra las reservas **por el nombre del grupo**, con so
 <table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
   <tbody>
     <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Cómo</th></tr>
-    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Columna Nombre del grupo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Súmala desde el selector de columnas. Tiene su filtro.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Columna Nombre</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Una reserva de grupo con nombre muestra <b>el grupo arriba y el titular debajo</b> (la agencia, por ejemplo), sin configurar nada. En el celular también.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Columna Nombre del grupo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si prefieres el grupo en su propia columna, súmala desde el selector de columnas: entonces la columna Nombre muestra solo al titular. Tiene su filtro.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Buscador</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Escribe el nombre del grupo, o una parte, y trae todas sus reservas.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Buscador general</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El de arriba de todo, en cualquier pantalla, también encuentra la reserva <b>por el nombre del grupo</b>, o una parte, y lo muestra con el titular debajo.</td></tr>
   </tbody>
 </table>
 
@@ -177,6 +179,7 @@ El buscador del plano encuentra las reservas **por el nombre del grupo**, con so
 <table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
   <tbody>
     <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Herramienta</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Para qué</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Camas para todas las habitaciones</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Al cargar, con dos o más habitaciones, elige <b>Doble</b>, <b>Twin</b> o las cantidades y se aplica a todas de una vez. Después cambias solo las que sean distintas.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Reservar por categoría</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>En Cargar reserva → Habitaciones → <b>Por categoría</b>: reserva, por ejemplo, 12 dobles y 3 triples sin elegir cuáles. Ocupan cupo desde que se cargan y se asignan más cerca del ingreso desde el plano, con <b>Asignar habitación</b> o <b>Auto asignar</b>.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Períodos por habitación</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Parte del grupo llega antes o se queda más: cada período con sus fechas y sus habitaciones, en la misma reserva.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Titular empresa o agencia</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La reserva queda a nombre de la empresa o agencia, se le factura y no cuenta como huésped. Los huéspedes se cargan después.</td></tr>
@@ -223,6 +226,9 @@ Revisa que la reserva tenga **Nombre del grupo** cargado y, en **Editar reserva 
 
 **¿Que el titular sea una empresa marca la reserva como de grupo?**
 No. Prende **Reserva de grupo** cuando corresponda.
+
+**El titular es la agencia. ¿Cómo encuentro la reserva por el grupo?**
+Escribe el **Nombre del grupo** al cargarla y búscala por ese nombre, o por una parte, en el buscador general, en la lista o en el plano. No hace falta crear un contacto con el nombre del grupo.
 
 **¿El nombre del grupo llega a los canales o al motor?**
 No. Es un dato interno del hotel.
