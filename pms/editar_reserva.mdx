@@ -324,6 +324,49 @@ El régimen también se ve en el **Plano**, al pasar el mouse sobre el nombre de
 
 <div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>¿Dice «Sin comidas en el plan» y sirves desayuno?</b> Falta cargar el régimen en el plan tarifario. Se hace en la edición del plan y está explicado en la guía <a href="https://ayuda.pxsol.com/motor/como_anadir_comidas_y_sus_correspondientes_tarifas_a_un_plan_tarifario_v8">Cómo añadir comidas a un plan tarifario</a>. Revisa ahí el precio por persona: se suma a la tarifa en el motor de reservas.</div>
 
+### Mover a In House: fecha y hora del ingreso — NUEVO
+
+Al mover una reserva a **In House**, la ventana registra también el check-in de los huéspedes. La fecha y la hora ya vienen propuestas:
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué registra</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Cuándo usarlo</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>La fecha y hora actuales</b> (viene así)</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El huésped está entrando en este momento. Si hace falta, cambia la fecha o la hora antes de confirmar.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Usar la entrada prevista</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cargas tarde un ingreso que ya ocurrió. Pone el día de entrada de la reserva con el horario de check-in de tu establecimiento.</td></tr>
+  </tbody>
+</table>
+
+1. En la reserva, abre **Mover reserva a** y elige **In House**.
+2. Deja activadas las habitaciones que ingresan. Los huéspedes de las demás quedan pendientes de check-in.
+3. Revisa la fecha y la hora, o activa **Usar la entrada prevista**. Al apagarlo vuelven las actuales.
+4. Confirma con **Mover reserva**.
+
+- **Con early check-in**, la entrada prevista usa el horario de early check-in de esa habitación.
+- **Si la reserva todavía no llegó**, la ventana propone el día de entrada en lugar de hoy y avisa que la fecha es posterior.
+- **En la vista anterior del PMS** funciona igual.
+
+### Agregar y quitar habitaciones sin editar tarifas — NUEVO
+
+Un usuario con la edición de tarifas desactivada no puede agregar ni quitar habitaciones. Con este permiso, sí: recepción resuelve el cambio sin tocar los precios.
+
+**Para activarlo**, un administrador abre **Usuarios**, edita el usuario y entra en **Seguridad**:
+
+1. Desactiva **Edición manual de tasas**.
+2. Debajo, en **Aunque no edite tasas, puede**, activa **Agregar y quitar habitaciones**. Viene apagado.
+3. Guarda los cambios.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Cómo funciona con este permiso</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Agregar</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La tarifa es la del plan de la reserva y no se puede escribir. Si el plan no tiene tarifa para esa habitación, tiene que agregarla un usuario que edite tarifas.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Quitar</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Se borra el alojamiento de esa habitación y la reserva se recalcula. Los consumos quedan en un folio de consumos y los huéspedes, sin habitación.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Hasta cuándo</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Solo antes del ingreso: hasta que la reserva pasa a <b>In House</b> o el primer huésped hace el check-in. Después, los botones quedan deshabilitados y dicen el motivo.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Registro</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cada cambio queda registrado con el usuario que lo hizo.</td></tr>
+  </tbody>
+</table>
+
+Quien tiene activa la **Edición manual de tasas** no necesita este permiso ni tiene ese límite.
+
 ---
 
 ## 13. Preguntas frecuentes
@@ -354,6 +397,15 @@ Aparecen en las habitaciones ya asignadas, mientras la reserva se puede editar. 
 
 **¿Cómo marco que una estadía no incluye desayuno?**
 Edita la habitación y elige **Solo alojamiento** en **Régimen de comidas**. El precio no cambia.
+
+**Cargué tarde un check-in y quedó con la hora de ahora.**
+Al mover a **In House**, activa **Usar la entrada prevista** o cambia la fecha y la hora antes de confirmar.
+
+**Tengo el permiso y no puedo quitar una habitación.**
+Con **Agregar y quitar habitaciones** se puede solo antes del ingreso. Si la reserva ya está en In House o un huésped ya hizo el check-in, pídeselo a un usuario que edite tarifas.
+
+**¿Cómo encuentro las reservas que ya salieron y deben?**
+En la lista de reservas, elige **Vistas → Salidas con saldo**. Está en la guía **Vistas rápidas de reservas**.
 
 **¿El aviso de saldo me impide hacer el check-out?**
 No. Solo avisa. Finalizar con saldo sigue pidiendo el PIN.
