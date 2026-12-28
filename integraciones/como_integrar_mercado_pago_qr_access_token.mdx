@@ -1,0 +1,100 @@
+---
+title: "¿Cómo integrar Mercado Pago QR? – Brasil, Chile y Uruguay"
+description: "Este procedimiento detalla cómo conectar Mercado Pago QR con PXSOL con el Access Token de tu cuenta, para cobrar reservas desde Cobrar reserva con un código QR que el huésped escanea. El pago queda registrado en la reserva."
+---
+
+<Note>
+Esta funcionalidad está disponible para establecimientos de Brasil, Chile y Uruguay, en la moneda de cada país. En Argentina, Mercado Pago QR se conecta por OAuth: consulta [esta guía](https://ayuda.pxsol.com/integraciones/como_integrar_mercado_pago_qr_oauth). Mercado Pago QR se usa solo en **Cobrar reserva**: no se ofrece a los huéspedes en el motor de reservas ni en los links de pago.
+</Note>
+
+Antes de comenzar, ten a mano el acceso a la cuenta de Mercado Pago del establecimiento. PXSOL crea en esa cuenta una sucursal y una caja con su código QR, que puedes imprimir y dejar en el mostrador.
+
+<Steps>
+  <Step title="Copia el Access Token de producción en Mercado Pago">
+    Ingresa a la cuenta de Mercado Pago que va a recibir los pagos. En **Tus integraciones**, crea una aplicación: como tipo de pago elige **Pagos presenciales** y como producto, **Código QR**. Luego activa las credenciales de producción y copia el **Access Token**, que comienza con `APP_USR`.
+
+    El paso a paso, con imágenes, está en [cómo obtener las credenciales de Mercado Pago](https://ayuda.pxsol.com/integraciones/mercado_pago_como_obtener_las_credenciales_para_integrar_con_pxsol). La única diferencia es el tipo de pago: para Mercado Pago QR, elige **Pagos presenciales**.
+
+    <Warning>
+    Copia el Access Token de las **credenciales de producción**. El de las credenciales de prueba también comienza con `APP_USR`, pero no permite cobrar.
+    </Warning>
+  </Step>
+
+  <Step title="Abre la configuración de Mercado Pago">
+    Desde el buscador, ingresa a **Integraciones**. Busca la integración **Mercado Pago (RECOMENDADA)** y selecciona **Configurar**. Se abre el listado de credenciales. Presiona **Añadir credencial**.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/28769949840c6fadb410891916672a826031a05a520.png" alt="Página Mercado Pago con el botón Añadir credencial resaltado" />
+    </Frame>
+  </Step>
+
+  <Step title="Elige Mercado Pago QR y pega el Access Token">
+    En la ventana **Añadir credencial de Mercado Pago**, en **Tipo de integración**, selecciona **Mercado Pago QR**.
+
+    * **Punto de venta**: selecciona el punto de venta al que se asocia la credencial.
+    * **Nombre de credencial**: ingresa un nombre que te permita reconocerla después, por ejemplo "QR Recepción".
+    * **Access Token**: pega el que copiaste en el paso 1.
+
+    Presiona **Añadir**.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/10788731190a2cbe132b16d1afc02d9aed119e4ef2a.png" alt="Formulario con Mercado Pago QR seleccionado, el campo Access Token y el botón Añadir resaltados" />
+    </Frame>
+
+    <Note>
+    PXSOL consulta la cuenta en Mercado Pago antes de guardar. Si aparece un aviso, revisa que el Access Token esté completo, que sea el de producción y que la cuenta sea del mismo país que tu establecimiento.
+    </Note>
+  </Step>
+
+  <Step title="Carga los datos de la sucursal">
+    Se abre la ventana **Configure el QR para cobrar**. En **Datos de la sucursal**, PXSOL completa los datos con la información de tu establecimiento: **Nombre de la sucursal**, **Caja**, **Calle**, **Número**, **Estado, región o departamento** y **Ciudad o comuna**. Revísalos, corrige lo que haga falta y presiona **Guardar sucursal**.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/2517370612442c8e7064dfe0783bfe0b7d53bdbbcd2.png" alt="Ventana Configure el QR para cobrar con los datos de la sucursal completos y el botón Guardar sucursal resaltado" />
+    </Frame>
+
+    <Note>
+    Mercado Pago usa sus propios nombres de estados y ciudades. Si no reconoce el que ingresaste, el campo se convierte en una lista: elige el que corresponda y presiona **Guardar sucursal** otra vez.
+
+    Si la cuenta de Mercado Pago ya tiene un código QR, la ventana pregunta **¿Qué QR va a usar?**. Elige el que quieras usar y presiona **Usar este QR**, o elige **Crear uno nuevo** para cargar los datos de la sucursal. Ese QR solo podrá cobrar montos generados desde PXSOL.
+    </Note>
+  </Step>
+
+  <Step title="Revisa el medio de pago creado y descarga el QR">
+    La ventana confirma **¡Felicitaciones! Ya puedes cobrar con Mercado Pago QR**. PXSOL crea el medio de pago **Mercado Pago QR** en la categoría **Presencial**, activo y con la configuración recomendada: todos los puntos de venta y solo en **Cobrar reserva**.
+
+    En **QR del mostrador** está el código de tu caja. Presiona **Descargar para imprimir** y déjalo impreso en el mostrador. Presiona **Entendido** para cerrar la ventana, o **Editar el medio de pago** si quieres cambiar algo.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/1974601596077dda8bdba204f528fa906e24e5493b4.png" alt="Ventana Felicitaciones con el medio de pago Mercado Pago QR creado y el QR del mostrador con el enlace Descargar para imprimir" />
+    </Frame>
+  </Step>
+
+  <Step title="Cobra una reserva con el QR">
+    Abre la reserva y presiona **Cobrar reserva**. En **Cuenta**, presiona **Cambiar** y elige **Mercado Pago QR**. Revisa el monto en **A cobrar** y presiona **Generar QR**.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/71803694443d0d351ad3bae6c1487a19d2d64d7297.png" alt="Cobrar Reserva con la cuenta Mercado Pago QR y el botón Generar QR" />
+    </Frame>
+
+    PXSOL muestra **Esperando el pago** con un código QR en pantalla. El huésped puede escanear el QR del mostrador o el código de la pantalla con la app de Mercado Pago, y paga el monto exacto del cobro. Cuando paga, la pantalla muestra **Pago aprobado** y el pago queda registrado en la reserva.
+
+    <Frame>
+      <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/8975461805abe7a99baac2b9b829891c60d8a31202.png" alt="Pantalla Esperando el pago con el código QR, el monto y el comprobante del cobro" />
+    </Frame>
+
+    <Note>
+    Si el huésped no paga, presiona **Cancelar QR**: no se cobra nada y el código deja de servir para ese cobro. Si la tarjeta del huésped se rechaza en la app de Mercado Pago, PXSOL sigue en **Esperando el pago**: el huésped puede intentar con otro medio en la app, o puedes cancelar el cobro.
+
+    Cada QR del mostrador tiene un solo cobro a la vez. Si ya tiene otro cobro cargado, PXSOL te lo avisa y te ofrece **Cancelar ese cobro y generar este**.
+    </Note>
+  </Step>
+</Steps>
+
+<Warning>
+Si tienes que devolver un pago, hazlo desde la reserva en PXSOL. Una devolución hecha desde la cuenta de Mercado Pago no se registra en la reserva.
+</Warning>
+
+<Tip>
+¡Listo! Mercado Pago QR ya está conectado con PXSOL. Para cobrar, abre la reserva, entra en **Cobrar reserva** y elige **Mercado Pago QR**.
+</Tip>
