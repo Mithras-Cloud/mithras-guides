@@ -496,7 +496,8 @@
               "pms/marcas_de_reserva",
               "pms/salida_anticipada",
               "pms/agregar_un_folio",
-              "pms/posible_reserva"
+              "pms/posible_reserva",
+              "pms/vistas_rapidas_de_reservas"
             ]
           },
           {
