@@ -374,6 +374,38 @@ Al mover una reserva a **In House**, la ventana registra también el check-in de
 - **Si la reserva todavía no llegó**, la ventana propone el día de entrada en lugar de hoy y avisa que la fecha es posterior.
 - **En la vista anterior del PMS** funciona igual.
 
+### Pasar un pago a otra reserva — NUEVO
+
+El huésped canceló y quiere usar su seña en otra fecha, o el pago se cargó en la reserva equivocada: pásalo sin anularlo ni registrarlo de nuevo.
+
+1. Abre la reserva que tiene el pago, también si está **cancelada**, y entra en **Pagos**.
+2. En las acciones del pago, elige **Pasar a otra reserva**.
+3. Elige la reserva de destino. La ventana ya muestra las otras reservas del mismo huésped; si no está ahí, búscala por número o por nombre.
+4. Confirma.
+
+El pago deja de figurar en la primera reserva y aparece en la otra, con la misma fecha y el mismo medio de pago. El saldo de las dos se recalcula, y en el **Registro** de ambas queda quién lo hizo y cuándo.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Cómo funciona</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Importe</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Se pasa el pago completo. No se puede pasar una parte.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Reserva de destino</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Del mismo hotel, en la misma moneda y vigente. A una reserva cancelada no se le pueden pasar pagos.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Folio</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si la otra reserva tiene un solo folio abierto en la moneda del pago, queda en ese folio. Si no, queda sin folio y lo eliges en los pagos de esa reserva.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Pago firmado o conciliado</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Solo lo puede pasar un administrador.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Pago con tarjeta por PXSOL Pay</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Se puede pasar. Si después lo devuelves, la devolución se registra en la reserva donde está el pago.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Vista anterior del PMS</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Está la misma opción, en <b>Acciones</b> de cada pago.</td></tr>
+  </tbody>
+</table>
+
+**No se puede pasar** un pago que:
+
+- ya tiene un comprobante emitido, o está en un folio facturado;
+- ya tiene una devolución, un recargo por cuotas o un descuento al cobrar;
+- registró una integración o el canal de venta, o se cobró con QR;
+- es una deuda en cuenta corriente.
+
+En esos casos la ventana dice el motivo. La opción no aparece para los usuarios con **Restringir anulación de pagos**.
+
 ### Agregar y quitar habitaciones sin editar tarifas — NUEVO
 
 Un usuario con la edición de tarifas desactivada no puede agregar ni quitar habitaciones. Con este permiso, sí: recepción resuelve el cambio sin tocar los precios.
@@ -432,6 +464,9 @@ Al mover a **In House**, activa **Usar la entrada prevista** o cambia la fecha y
 
 **Tengo el permiso y no puedo quitar una habitación.**
 Con **Agregar y quitar habitaciones** se puede solo antes del ingreso. Si la reserva ya está en In House o un huésped ya hizo el check-in, pídeselo a un usuario que edite tarifas.
+
+**El huésped canceló y quiere usar la seña en otra reserva.**
+En **Pagos** de la reserva cancelada, elige **Pasar a otra reserva** en las acciones del pago.
 
 **¿Cómo encuentro las reservas que ya salieron y deben?**
 En la lista de reservas, elige **Vistas → Salidas con saldo**. Está en la guía **Vistas rápidas de reservas**.
