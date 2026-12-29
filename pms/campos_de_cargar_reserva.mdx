@@ -1,6 +1,6 @@
 ---
 title: Campos de Cargar Reserva
-description: Guía de uso de Campos de Cargar Reserva - elige qué datos pide el formulario de Cargar reserva y cuáles son obligatorios. Qué controla cada campo, quién puede usarla, cómo impacta al cargar una reserva y qué necesita el establecimiento. Incluye con qué arranca «Sumar impuestos a la tarifa», si se aplican las promociones automáticas y los cargos del producto, si el mail de confirmación sale de fábrica, y si se piden mascotas (perros, gatos o ambos).
+description: Guía de uso de Campos de Cargar Reserva - elige qué datos pide el formulario de Cargar reserva y cuáles son obligatorios. Qué controla cada campo, quién puede usarla, cómo impacta al cargar una reserva y qué necesita el establecimiento. Incluye con qué arranca «Sumar impuestos a la tarifa», si se aplican las promociones automáticas y los cargos del producto, si el mail de confirmación sale de fábrica, si se piden mascotas (perros, gatos o ambos), y hasta cuántos días atrás se pueden cargar reservas y bloqueos.
 lang: es
 ---
 
@@ -11,7 +11,7 @@ lang: es
     <div style={{fontSize:'16px',color:'#cbd5e1',maxWidth:'580px'}}>Elige qué datos pide tu equipo cuando carga una reserva y cuáles no se pueden dejar vacíos. Lo que no cambies queda como siempre.</div>
 
     <div style={{display:'flex',flexWrap:'wrap',gap:'8px',marginTop:'24px'}}>
-      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>15 campos configurables</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>16 campos configurables</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>Niños, bebés, camas y tarifa</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>No pedir · Opcional · Obligatorio</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.18)',color:'#e2e8f0'}}>Vista previa del formulario</span>
@@ -287,6 +287,7 @@ Al revés, **Tarifa** y **Al menos una cama** se piden siempre (la tarifa y las 
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Promociones automáticas</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si Cargar reserva aplica las promociones automáticas del hotel, como el motor de reservas. <b>Con la tarifa del plan</b>: se aplican solas con la tarifa del plan tarifario y, con tarifa manual, solo si recepción prende <b>Aplicar promoción</b>. <b>No aplicar</b>: no se muestran ni se aplican. <b>Viene apagado.</b> Las promociones optativas se ofrecen siempre que alguna aplique.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No aplicar · Con la tarifa del plan</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Cargos del producto</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si Cargar reserva suma los cargos del producto (limpieza, tasa municipal y los demás configurados en <b>Cargos y extras</b>), como el motor, con cualquier tarifa. <b>Viene apagado.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No aplicar · Aplicar</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Mail de confirmación al cliente</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Con qué arranca <b>Enviar mail de confirmación al cliente</b> en la confirmación de Cargar reserva. Usa la plantilla del mutador elegido o, si no tiene, la del punto de venta. Recepción lo puede cambiar en cada reserva. <b>Viene apagado.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Apagado · Prendido</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Días hacia atrás</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Hasta cuántos días atrás se puede cargar una reserva, mover su ingreso o crear un bloqueo. Vale para todos los usuarios del establecimiento, en Cargar reserva, Editar habitación, el Plano y los bloqueos. Los administradores de la cuenta no tienen límite, y son los únicos que pueden cambiar esta opción. <b>Viene en 8 días.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>8 · 15 · 30 · 60 · 90 días</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Huéspedes al empezar</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Con qué arranca <b>Huéspedes</b> en cada habitación: <b>2</b> o <b>Vacío</b>. Con <b>Vacío</b>, recepción tiene que escribir la cantidad antes de cargar la reserva. Sirve si el hotel tiene tarifas distintas según la ocupación. <b>Viene en 2.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>2 · Vacío</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Respetar la capacidad de la categoría</b> — NUEVO</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No deja cargar en una habitación más personas (adultos y niños) ni más bebés que los que admite su categoría, según las ocupaciones configuradas en <b>Categorías</b>. Los bebés se cuentan aparte. <b>Viene en No.</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No · Sí</td></tr>
   </tbody>
@@ -445,6 +446,16 @@ Con **Respetar la capacidad de la categoría** en **Sí**, el campo **Huéspedes
 
 La capacidad sale de las ocupaciones de cada categoría (**Configuración → Categorías**): por ejemplo, una doble con las ocupaciones *2 adultos* y *2 adultos + 1 bebé* admite 2 personas y además 1 bebé. Si la categoría no tiene ocupaciones configuradas, el límite es la suma de los adultos y los menores de su capacidad, y los bebés no tienen tope. Para registrar a un menor que no ocupa cama como bebé, pon **Bebés** en **Pedir**.
 
+### Días hacia atrás
+
+Con **Días hacia atrás** eliges hasta qué fecha pasada puede ir tu equipo. Por ejemplo, con **30 días**, el 31 de enero se puede cargar una estadía que ingresó el 1 de enero.
+
+El límite es el mismo al cargar una reserva, al cambiar el ingreso de una habitación, al estirar una reserva en el Plano y al crear o mover un bloqueo. Más atrás, solo puede ir un **administrador de la cuenta**. Una reserva con un ingreso más viejo se puede seguir editando mientras no cambies esa fecha.
+
+Esta opción la cambia **solo un administrador de la cuenta**. Los demás usuarios con permiso **Editar** la ven bloqueada, con el aviso *"Solo lo cambia un administrador de la cuenta."*, y pueden cambiar el resto de los campos. Cada cambio queda registrado: quién fue, cuándo y de cuántos días a cuántos.
+
+<div style={{border:'1px solid #fde68a',background:'#fffbeb',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#78350f',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>Amplía el límite solo mientras lo necesites.</b> Una reserva cargada con fecha pasada cambia la ocupación y los informes de días que quizá ya cerraste. Si es para ponerte al día, vuelve a <b>8 días</b> al terminar.</div>
+
 ### "Facturar a" sin pedir: se factura al huésped
 
 Con **Facturar a** en "No pedir", la reserva se factura siempre al huésped, sea un contacto existente o uno nuevo.
@@ -550,6 +561,9 @@ Pon **Huéspedes al empezar** en **Vacío** y guarda: cada habitación arranca s
 
 **Se pudo cargar más gente que la que entra en la habitación.**
 Pon **Respetar la capacidad de la categoría** en **Sí** y guarda. Revisa que las ocupaciones de cada categoría (**Configuración → Categorías**) sean las correctas: de ahí sale el límite. Limita la cantidad de huéspedes, no la de camas.
+
+**Tenemos que cargar estadías de hace más de 8 días.**
+Un administrador de la cuenta puede poner **Días hacia atrás** en **15**, **30**, **60** o **90 días** y guardar. Si es un caso aislado, la puede cargar él mismo sin cambiar nada.
 
 **Un usuario no ve la app en Configuración.**
 Necesita el permiso **Ver** de **Campos de Cargar Reserva** en su usuario (ver la sección 4). Los administradores del hotel la ven siempre.
