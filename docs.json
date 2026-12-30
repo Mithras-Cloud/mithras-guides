@@ -498,7 +498,8 @@
               "pms/agregar_un_folio",
               "pms/posible_reserva",
               "pms/vistas_rapidas_de_reservas",
-              "pms/roster_de_personal"
+              "pms/roster_de_personal",
+              "pms/vender_cocheras_y_espacios"
             ]
           },
           {
