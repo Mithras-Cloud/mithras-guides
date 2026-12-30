@@ -24,9 +24,10 @@ lang: es
 6. Cambiar el día de una persona
 7. Pedidos de día libre
 8. Cuántas mucamas hacen falta
-9. En el celular
-10. Quién lo ve y quién puede cambiarlo
-11. Preguntas frecuentes
+9. Repartir las habitaciones
+10. En el celular
+11. Quién lo ve y quién puede cambiarlo
+12. Preguntas frecuentes
 
 ---
 
@@ -73,7 +74,7 @@ La primera vez, haz clic en **Agregar personas**. Después, todo se cambia desde
 
 ### Puestos y horarios
 
-Un puesto es un nombre, un área y un horario, por ejemplo "Mucama mañana", de 8 a 16. Ya vienen seis cargados para que no empieces de cero: mucama mañana y tarde, recepción mañana, tarde y noche, y mantenimiento.
+Un puesto es un nombre, un área y un horario, por ejemplo «Mucama mañana», de 8 a 16. Ya vienen seis cargados para que no empieces de cero: mucama mañana y tarde, recepción mañana, tarde y noche, y mantenimiento.
 
 <div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
   <div style={{height:'26px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',gap:'5px',padding:'0 10px'}}><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span></div>
@@ -85,13 +86,16 @@ Un puesto es un nombre, un área y un horario, por ejemplo "Mucama mañana", de 
 - **Ajusta los nombres y horarios** a los de tu hotel, o suma los que falten con **Agregar puesto**.
 - **Elige bien el área.** Solo los puestos del área **Limpieza** cuentan como mucamas.
 - **Un puesto en uso no se puede quitar.** Primero pasa a esas personas a otro puesto.
+- **Elige un color** para cada puesto, si quieres distinguirlo a simple vista.
+- **Indica el mínimo de gente** que necesitas cada día de la semana en ese puesto. Si un día hay menos, el calendario avisa. Nunca te impide guardar.
 
 ### Quiénes están en el roster
 
-1. **Marca a cada persona.** Al principio se muestra el personal de limpieza; para sumar a alguien de otra área, búscalo por su nombre.
+1. **Marca a cada persona.** Al principio se muestra el personal de limpieza, recepción y mantenimiento; para sumar a alguien más, búscalo por su nombre.
 2. **Elige su puesto habitual**, el que hace la mayoría de los días.
-3. **Marca sus francos fijos** con las letras de la semana: L, M, X, J, V, S y D (la X es miércoles).
-4. Haz clic en **Guardar**. El calendario ya queda armado.
+3. **Elige otros puestos que puede cubrir**, si los tiene. Sirve para saber a quién llamar cuando falta gente.
+4. **Marca sus francos fijos** con las letras de la semana: L, M, X, J, V, S y D (la X es miércoles).
+5. Haz clic en **Guardar**. El calendario ya queda armado.
 
 <div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
   <div style={{height:'26px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',gap:'5px',padding:'0 10px'}}><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span></div>
@@ -102,7 +106,7 @@ Un puesto es un nombre, un área y un horario, por ejemplo "Mucama mañana", de 
 
 *Ana tiene franco los sábados y domingos; Berta, los miércoles y jueves.*
 
-<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>¿Los francos de tu equipo van rotando?</b> No marques ningún franco fijo y cárgalos día por día en el calendario, como se explica en la sección 6.</div>
+<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>¿Los francos de tu equipo van rotando?</b> Elige «Franco: cada X días» e indica cuántos días trabaja, cuántos descansa y qué día empieza. Si no siguen un orden, no marques ninguno y cárgalos día por día en el calendario, como se explica en la sección 6.</div>
 
 ---
 
@@ -133,7 +137,8 @@ Un puesto es un nombre, un área y un horario, por ejemplo "Mucama mañana", de 
 - **Mes o Semana.** El mes muestra letras, para ver todo junto. La semana muestra el nombre del puesto y el horario.
 - **Hoy** vuelve al día actual. Las flechas pasan al mes o a la semana anterior o siguiente.
 - **Los grupos** (Limpieza, Recepción…) se abren y se cierran con un clic en su nombre.
-- **Al pasar el mouse** por un día ves el puesto, el horario y el motivo, si lo tiene.
+- **Al pasar el mouse** por un día ves el puesto, el horario y el comentario, si lo tiene.
+- **Filtrar por puesto.** Con la lista de arriba a la izquierda ves una sola área o un solo puesto. Los números del hotel no cambian.
 
 Las filas de arriba salen de tus reservas:
 
@@ -141,11 +146,21 @@ Las filas de arriba salen de tus reservas:
   <tbody>
     <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Fila</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué muestra</th></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Ocupación %</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El porcentaje de ocupación de ese día.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Ocupadas</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Habitaciones ocupadas esa noche.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Llegadas</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Habitaciones con huéspedes que llegan ese día.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Salidas</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Habitaciones que se desocupan: la limpieza más larga.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Continúan</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Habitaciones con huéspedes que siguen alojados.</td></tr>
-    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Mucamas: hay / hacen falta</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>"2/3" quiere decir que trabajan 2 y hacen falta 3. Si faltan, se marca en color y aparece un aviso arriba con las fechas.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Mucamas: hay / hacen falta</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>«2/3» quiere decir que trabajan 2 y hacen falta 3. Si faltan, se marca en color y aparece un aviso arriba con las fechas.</td></tr>
   </tbody>
 </table>
+
+### Ver un día en detalle
+
+Haz clic en la fecha, arriba de la columna. Se abre una ventana con:
+
+- **La nota del día**, por ejemplo «Llega un grupo de 40». La ven quienes organizan los turnos y no sale en la hoja impresa.
+- **Los números de ese día**: ocupación, llegadas, salidas y carga de trabajo por mucama.
+- **A quién llamar si falta gente**: las personas de franco que pueden cubrir ese puesto. Toca un nombre para cargarle el turno.
 
 ### Imprimir o compartir el calendario
 
@@ -154,13 +169,13 @@ Haz clic en **Imprimir**, arriba a la derecha. Se abre una hoja con lo que está
 - **En Mes**, todas las personas con sus letras y, abajo, qué significa cada una.
 - **En Semana**, el puesto y el horario de cada día, ideal para la cartelera.
 
-Para mandarla por WhatsApp o por correo, elige **Guardar como PDF** al imprimir. La hoja no incluye los motivos, los pedidos sin responder ni la ocupación, porque la lee todo el equipo.
+Para mandarla por WhatsApp o por correo, elige **Guardar como PDF** al imprimir. Si filtraste por puesto, se imprime solo ese grupo. La hoja no incluye los comentarios, las notas, los pedidos sin responder ni la ocupación, porque la lee todo el equipo.
 
 ---
 
 ## 5. Qué significa cada letra
 
-En la vista del mes, cada turno muestra las iniciales del puesto: "Mucama mañana" es **MM**. Si no recuerdas alguna, haz clic en **Letras**, junto a "Persona".
+En la vista del mes, cada turno muestra las iniciales del puesto: «Mucama mañana» es **MM**. Si no recuerdas alguna, haz clic en **Letras**, junto a «Persona».
 
 <div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
   <div style={{height:'26px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',gap:'5px',padding:'0 10px'}}><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span></div>
@@ -171,7 +186,7 @@ En la vista del mes, cada turno muestra las iniciales del puesto: "Mucama mañan
 
 *Si creas un puesto propio, sus iniciales aparecen solas en esta lista.*
 
-El **color** de un turno indica a qué hora empieza: **azul** a la mañana, **amarillo** a la tarde y **violeta** a la noche.
+El **color** de un turno indica a qué hora empieza: **azul** a la mañana, **amarillo** a la tarde y **violeta** a la noche. Si le elegiste un color al puesto en **Configuración**, se usa ese. Un **+** junto a las letras indica que ese día tiene más de un turno.
 
 ---
 
@@ -180,7 +195,8 @@ El **color** de un turno indica a qué hora empieza: **azul** a la mañana, **am
 1. Haz clic en el día de esa persona.
 2. Elige **qué hace ese día**: Turno, Franco, Vacaciones, Día libre o Ausencia. Si es un turno, elige también el puesto.
 3. Si son varios días seguidos, indica **Hasta** qué fecha. Puedes cargar hasta 60 días de una vez.
-4. Si quieres, escribe un motivo y haz clic en **Guardar**.
+4. Si quieres, escribe un comentario, que se ve en el calendario, o el motivo del cambio, que queda en el historial.
+5. Haz clic en **Guardar**.
 
 <div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
   <div style={{height:'26px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',gap:'5px',padding:'0 10px'}}><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span><span style={{width:'9px',height:'9px',borderRadius:'50%',background:'#cbd5e1',display:'inline-block'}}></span></div>
@@ -191,11 +207,30 @@ El **color** de un turno indica a qué hora empieza: **azul** a la mañana, **am
 
 *Las vacaciones de Carla, del 8 al 11 de enero, cargadas en un solo paso.*
 
-- **Al usar "Hasta", cambian todos los días de ese período**, también los que eran franco fijo.
+- **Si ese día entra o sale a otra hora**, cambia el horario ahí mismo. El del puesto no se modifica.
+- **Si tiene turno cortado**, haz clic en **Agregar otro turno**. Puedes cargar hasta cuatro por día.
+- **Para cargar lo mismo a varias personas**, usa **Aplicar también a otras personas** y márcalas.
+- **Al usar «Hasta», cambian todos los días de ese período**, también los que eran franco fijo.
 - **Para deshacer un cambio**, abre el día y haz clic en **Volver a lo habitual**: vuelve a su puesto y a sus francos de siempre.
 - **Si alguien cubre otro puesto**, elígelo ese día. Una persona de recepción que cubre limpieza cuenta como mucama ese día.
 
-<div style={{border:'1px solid #fde68a',background:'#fffbeb',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#92400e',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>Cuida los datos personales.</b> El motivo lo ven todas las personas con acceso al Roster: no escribas razones de salud.</div>
+<div style={{border:'1px solid #fde68a',background:'#fffbeb',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#92400e',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>Cuida los datos personales.</b> El comentario y el motivo los ven todas las personas con acceso al Roster: no escribas razones de salud.</div>
+
+### Copiar una semana
+
+En **Acciones**, elige **Copiar semana** e indica qué semana quieres repetir y en cuál. Antes de guardar ves cuántos días cambian. Se copian los turnos y los francos; las vacaciones, los días libres y las ausencias quedan como están.
+
+### Proponer turnos
+
+En **Acciones**, elige **Proponer turnos**. El Roster arma una propuesta para el mes o la semana que estás viendo, de hoy en adelante: cubre los mínimos de cada puesto y las mucamas que hacen falta según tus reservas, y reparte los turnos de forma pareja.
+
+- **No se guarda nada hasta que confirmas.** Primero ves cómo queda cada persona y qué lugares no se pudieron cubrir.
+- **Respeta lo que ya cargaste**: tus cambios a mano, las vacaciones, los días libres y los francos fijos.
+- **«Dar franco a quien sobra»** viene sin marcar. Márcalo cuando ya tengas cargadas casi todas las reservas de esas fechas; si no, quedarían demasiados francos.
+
+### Ver el historial
+
+En **Acciones**, elige **Historial** para ver quién cambió cada turno o pedido, cuándo, qué había antes y el motivo. Puedes elegir una sola persona.
 
 ---
 
@@ -215,7 +250,7 @@ Tu equipo te pide el día como siempre, en persona o por mensaje, y lo anota en 
   </div>
 </div>
 
-*El número junto a "Pedidos" indica cuántos faltan responder.*
+*El número junto a «Pedidos» indica cuántos faltan responder.*
 
 <table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
   <tbody>
@@ -242,7 +277,7 @@ La cuenta usa tus reservas y cuánto trabajo da cada habitación. Una que **sale
 
 *Un día con 12 salidas y 20 que continúan: hacen falta 4 mucamas.*
 
-Puedes cambiar estos valores en **Configuración**, en "Cuánto trabajo es cada habitación":
+Puedes cambiar estos valores en **Configuración**, en «Cuánto trabajo es cada habitación»:
 
 <table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
   <tbody>
@@ -250,7 +285,7 @@ Puedes cambiar estos valores en **Configuración**, en "Cuánto trabajo es cada 
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Habitación que sale</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>2,5</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cuánto trabajo da frente a una que sigue.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Habitación que sigue</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>1</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La limpieza de estadía.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Carga normal por mucama</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>16</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cuánto trabajo hace una persona en su turno. Si la subes, hacen falta menos mucamas.</td></tr>
-    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Carga máxima</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>18</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Por ahora no cambia el calendario. No puede ser menor que la carga normal.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Carga máxima</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>18</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Si cada mucama la supera, el aviso pasa a rojo. No puede ser menor que la carga normal.</td></tr>
   </tbody>
 </table>
 
@@ -260,17 +295,39 @@ Puedes cambiar estos valores en **Configuración**, en "Cuánto trabajo es cada 
 
 ---
 
-## 9. En el celular
+## 9. Repartir las habitaciones
 
-El Roster funciona igual, con la pantalla acomodada:
+En la pestaña **Reparto de habitaciones**, el Roster propone qué habitaciones limpia cada persona que trabaja ese día en limpieza.
 
-- **Pedidos**, **Configuración** e **Imprimir** se ven solo con su ícono, arriba.
-- **Desliza el calendario** hacia los costados para ver más días. Los nombres quedan siempre a la vista.
-- La ayuda de letras es el ícono **?**, junto a "Persona".
+1. Abre la pestaña: se muestra el reparto de **hoy**.
+2. Revisa la propuesta. Primero se reparten parejas las habitaciones que **salen** y después se completa con las que **siguen**.
+3. Para pasar una habitación a otra persona, haz clic en ella y elige el nombre. En la computadora también puedes arrastrarla.
+4. Haz clic en **Confirmar reparto**, arriba a la derecha.
+
+<div style={{border:'1px solid #fde68a',background:'#fffbeb',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#92400e',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>Antes de confirmar, revisa que estén todas las mucamas que trabajan ese día.</b> El reparto solo usa a las personas cargadas en el Roster con turno de limpieza ese día. Si falta alguna, las habitaciones que tenía asignadas pueden pasar a otra persona.</div>
+
+Al confirmar, cada persona queda asignada en **Estado de habitaciones** y, si tu hotel usa la app del personal, ve ahí sus habitaciones. Mientras no confirmes, nada cambia.
+
+- **Los otros días son una vista previa.** Puedes ver e imprimir el reparto, pero se confirma en el día.
+- **Procura no dejar habitaciones en «Sin repartir».** No las tendrá nadie asignadas.
+- **Las habitaciones que no salen ni siguen ese día no cambian.** Si hay una sucia sin reserva, asígnala desde Estado de habitaciones.
+- **Si un huésped se queda más días, extiende su reserva.** Si la fecha de salida ya pasó, su habitación no aparece en el reparto, aunque la reserva siga In House.
+- **Ver lo asignado hoy** muestra lo que ya figura en Estado de habitaciones, por si otra persona lo cambió.
+- **Imprimir hojas** prepara una hoja por persona con sus habitaciones.
 
 ---
 
-## 10. Quién lo ve y quién puede cambiarlo
+## 10. En el celular
+
+El Roster funciona igual, con la pantalla acomodada:
+
+- **Pedidos** se ve solo con su ícono, arriba. **Configuración** e **Imprimir** están en el menú de los tres puntos, junto con las demás acciones. En el reparto, **Confirmar reparto** queda arriba de las habitaciones.
+- **Desliza el calendario** hacia los costados para ver más días. Los nombres quedan siempre a la vista.
+- La ayuda de letras es el ícono **?**, junto a «Persona».
+
+---
+
+## 11. Quién lo ve y quién puede cambiarlo
 
 Entran los usuarios que pueden **ver y editar** en **Estado de habitaciones**. Los administradores del hotel entran siempre. Quien entra ve los turnos de todo el equipo y también puede cambiarlos.
 
@@ -280,13 +337,13 @@ Lo que guardas lo ven los demás usuarios con acceso. Si dos personas cambian lo
 
 ---
 
-## 11. Preguntas frecuentes
+## 12. Preguntas frecuentes
 
 **No encuentro el Roster de personal en el buscador.**
 Primero limpia la caché y vuelve a buscar. Si sigue sin aparecer, puede que tu hotel no tenga el plan PMS Enterprise o que a tu usuario le falte el permiso para ver y modificar Estado de habitaciones. Consulta con el administrador de tu hotel.
 
 **Una persona no aparece en la lista.**
-Búscala por su nombre: al principio solo se muestra el personal de limpieza. Si tampoco aparece, revisa que tenga un usuario activo en tu hotel.
+Búscala por su nombre: al principio solo se muestra el personal de limpieza, recepción y mantenimiento. Si tampoco aparece, revisa que tenga un usuario activo en tu hotel.
 
 **¿El equipo recibe un aviso cuando cambio un turno?**
 Por ahora no. Comunica los cambios como lo haces siempre.
@@ -307,7 +364,7 @@ Abre ese día en el calendario y haz clic en **Volver a lo habitual**.
 Recházalo y carga uno nuevo.
 
 **¿El Roster asigna las habitaciones a cada mucama?**
-No. Las habitaciones se asignan como siempre, desde **Estado de habitaciones**.
+Sí, cuando confirmas el reparto del día. Lo explicamos en la sección 9. También puedes seguir asignándolas desde **Estado de habitaciones**.
 
 **¿Puedo imprimir el calendario?**
 Sí, con el botón **Imprimir**. Lo explicamos en la sección 4.
