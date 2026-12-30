@@ -1,6 +1,6 @@
 ---
 title: Reservas de grupo
-description: Guía de uso de las reservas de grupo — cómo se carga una reserva de grupo con su nombre, cómo se identifica en el plano (nombre, badge GRP con color propio, búsqueda), en la ficha, en la lista de reservas y en los informes, y las herramientas para grupos grandes (reservar por categoría, asignar después, períodos por habitación, titular empresa o agencia, política de grupos).
+description: Guía de uso de las reservas de grupo — cómo se carga una reserva de grupo con su nombre, cómo se identifica en el plano (nombre, badge GRP con color propio, búsqueda), en la ficha, en la lista de reservas y en los informes, el voucher de grupo con o sin tarifas, y las herramientas para grupos grandes (reservar por categoría, asignar después, períodos por habitación, titular empresa o agencia, política de grupos).
 lang: es
 ---
 
@@ -14,11 +14,12 @@ lang: es
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#f3e8ff'}}>Color por grupo · NUEVO</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#f3e8ff'}}>Nombre en el plano · NUEVO</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#f3e8ff'}}>Búsqueda por grupo · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#f3e8ff'}}>Voucher de grupo · NUEVO</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#f3e8ff'}}>Reservar por categoría</span>
       <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#f3e8ff'}}>Titular empresa o agencia</span>
     </div>
   </div>
-  <div style={{padding:'20px 40px',color:'#64748b',fontSize:'12.5px'}}>Guía de uso · <b style={{color:'#0f172a'}}>Noviembre 2026</b></div>
+  <div style={{padding:'20px 40px',color:'#64748b',fontSize:'12.5px'}}>Guía de uso · <b style={{color:'#0f172a'}}>Diciembre 2026</b></div>
 </div>
 
 ## Contenido
@@ -29,10 +30,11 @@ lang: es
 4. El grupo en el plano de ocupación
 5. El grupo en la ficha de la reserva
 6. El grupo en la lista de reservas
-7. Herramientas para grupos grandes
-8. El grupo en los informes
-9. Configuración del hotel
-10. Preguntas frecuentes
+7. El voucher de grupo
+8. Herramientas para grupos grandes
+9. El grupo en los informes
+10. Configuración del hotel
+11. Preguntas frecuentes
 
 ---
 
@@ -56,6 +58,7 @@ Una **reserva de grupo** es una reserva marcada como grupal: un contingente, un 
       • La pastilla muestra sola el <b>nombre del grupo</b>; sin nombre, lo que diga la configuración del plano.<br/>
       • <b>Búsqueda por nombre del grupo</b> en el plano y en la lista.<br/>
       • Columna y filtro <b>Nombre del grupo</b> en la lista de reservas.<br/>
+      • <b>Voucher de grupo</b>: un documento con todas las reservas del grupo, con o sin tarifas.<br/>
       • <b>Titular empresa o agencia</b>, sin cargar a una persona.
     </td></tr>
   </tbody>
@@ -72,7 +75,7 @@ En **Cargar reserva** (desde el plano, la lista de reservas, el menú o el PMS),
 1. Prende **Reserva de grupo**.
 2. Escribe el **Nombre del grupo** (opcional, hasta 150 caracteres). Por ejemplo, *Contingente Colegio San José*. Puedes dejarlo vacío y completarlo después.
 3. Si el titular es una **empresa o agencia**, aparece **Usar «razón social»**: completa el nombre con un clic.
-4. Elige las habitaciones (o resérvalas **por categoría**, ver la sección 7) y carga la reserva.
+4. Elige las habitaciones (o resérvalas **por categoría**, ver la sección 8) y carga la reserva.
 
 <div style={{border:'1px solid #e2e8f0',borderRadius:'12px',overflow:'hidden',background:'#fff',margin:'14px 0 4px'}}>
   <div style={{height:'30px',background:'#f1f5f9',borderBottom:'1px solid #e2e8f0',display:'flex',alignItems:'center',gap:'5px',padding:'0 10px'}}><span style={{marginLeft:'4px',fontSize:'11.5px',fontWeight:700,color:'#334155'}}>Cargar reserva · Datos de la reserva</span></div>
@@ -87,7 +90,7 @@ En **Cargar reserva** (desde el plano, la lista de reservas, el menú o el PMS),
 
 <div style={{border:'1px solid #fde68a',background:'#fffbeb',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#78350f',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>Reserva de grupo arranca siempre apagada.</b> Que el titular sea una empresa o agencia no convierte a la reserva en grupal: lo decides tú.</div>
 
-Si tu hotel no ve **Reserva de grupo** en el formulario, está en **No pedir** en **Campos de Cargar Reserva** (sección 9).
+Si tu hotel no ve **Reserva de grupo** en el formulario, está en **No pedir** en **Campos de Cargar Reserva** (sección 10).
 
 ---
 
@@ -174,7 +177,44 @@ El buscador del plano encuentra las reservas **por el nombre del grupo**, con so
 
 ---
 
-## 7. Herramientas para grupos grandes
+## 7. El voucher de grupo
+
+Un solo documento con **todas las reservas del grupo**, aunque tengan fechas distintas: para enviárselo a la empresa o agencia, o para dejarlo en recepción. No une ni modifica las reservas.
+
+### Desde una reserva del grupo
+
+1. Abre una reserva del grupo y elige **Imprimir**.
+2. En **Qué quieres imprimir**, elige **Todo el grupo**.
+3. Revisa **Reservas del grupo**. Aparecen las que tienen el mismo **Nombre del grupo**, y vienen marcadas las de fechas cercanas. Marca o quita las que quieras.
+4. Si falta una que no tiene el nombre cargado, escribe su número y elige **Agregar**.
+5. Elige **Imprimir**, o el botón del mail para enviarlo.
+
+### Desde la lista de reservas
+
+Selecciona las reservas, abre **Acciones** y elige **Voucher de grupo**. Sirve aunque no tengan nombre de grupo. Tienen que ser del mismo establecimiento.
+
+### Qué muestra
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Parte</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué lleva</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Habitaciones</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Número de reserva, habitación y categoría, huéspedes cargados, entrada, salida, noches e importe. Si la tarifa cambia durante la estadía, se ve cuánto vale cada noche.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Adicionales</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Los consumos y cargos de todas las reservas.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Pagos recibidos</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Las señas y pagos de todas las reservas, con su fecha.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Totales</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Total del grupo, pagado y saldo. Si las reservas están en monedas distintas, hay un total por cada moneda.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Políticas y notas</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La política de cancelación, las políticas del hotel si las activas y las notas que escribas.</td></tr>
+  </tbody>
+</table>
+
+<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>La seña de todo el grupo puede estar cargada en una sola reserva.</b> Esa reserva sola muestra saldo a favor y las demás, saldo pendiente. El voucher de grupo las suma y muestra el saldo real.</div>
+
+### Con o sin tarifas
+
+Con **Con tarifas** apagado, el documento sale **sin ningún importe**: ni tarifas, ni pagos, ni totales. Tampoco lleva la política de cancelación, porque su texto puede incluir importes. Es la versión para recepción. La misma opción está en **Imprimir** de una sola reserva, donde también puedes sumar los **Huéspedes de cada habitación**.
+
+---
+
+## 8. Herramientas para grupos grandes
 
 <table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
   <tbody>
@@ -190,7 +230,7 @@ El buscador del plano encuentra las reservas **por el nombre del grupo**, con so
 
 ---
 
-## 8. El grupo en los informes
+## 9. El grupo en los informes
 
 <table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
   <tbody>
@@ -203,14 +243,14 @@ El buscador del plano encuentra las reservas **por el nombre del grupo**, con so
 
 ---
 
-## 9. Configuración del hotel
+## 10. Configuración del hotel
 
 - **Campos de Cargar Reserva → Reserva → Reserva de grupo**: **Pedir** (de fábrica) o **No pedir**. Con No pedir, el formulario no la muestra.
 - **Configuración del plano → Nombre en la pastilla**: **Huésped de la habitación** o **Titular de la reserva**. Vale para las reservas sin nombre de grupo (o que eligieron «Según la configuración del plano»).
 
 ---
 
-## 10. Preguntas frecuentes
+## 11. Preguntas frecuentes
 
 **Cargué la reserva de grupo sin nombre. ¿Cómo se lo agrego?**
 Desde **Editar reserva → Nombre del grupo**. Al guardar, el plano, la ficha y la lista se actualizan solos.
@@ -219,7 +259,13 @@ Desde **Editar reserva → Nombre del grupo**. Al guardar, el plano, la ficha y 
 Con **Automático**, los grupos que coinciden en fechas toman colores distintos; dos grupos con el **mismo nombre** comparten color a propósito. Si quieres otro, elígelo en **Editar reserva → Color del grupo en el plano**.
 
 **Tengo el grupo dividido en varias reservas, ¿cómo las relaciono?**
-Ponles el mismo **Nombre del grupo**: comparten color en el plano y el buscador las trae juntas.
+Ponles el mismo **Nombre del grupo**: comparten color en el plano, el buscador las trae juntas y el **voucher de grupo** las reúne en un solo documento (sección 7).
+
+**La empresa tiene otro grupo con el mismo nombre en otra fecha. ¿Se mezclan en el voucher?**
+No. Vienen marcadas solo las reservas de fechas cercanas a la que abriste. Las demás aparecen en la lista, sin marcar.
+
+**No veo «Todo el grupo» en Imprimir.**
+La reserva no está marcada como de grupo. Márcala en **Editar reserva**, o usa **Voucher de grupo** desde la lista de reservas.
 
 **El plano sigue mostrando el huésped y no el grupo.**
 Revisa que la reserva tenga **Nombre del grupo** cargado y, en **Editar reserva → Nombre en el plano**, **Automático: nombre del grupo**. Si eligió **Según la configuración del plano**, **Titular** o **Huésped de la habitación**, esa elección gana.
