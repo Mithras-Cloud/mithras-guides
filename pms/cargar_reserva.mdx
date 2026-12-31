@@ -185,7 +185,7 @@ Si el buscador dice *"No encontramos contactos. Completá los datos para crear u
     <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Campo</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué es</th></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Establecimiento</b> {'*'}</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Sólo aparece si tu punto de venta vende más de un establecimiento: en cuál se carga la reserva. Viene elegido el tuyo. Al cambiarlo se cargan sus tarifarios y sus habitaciones, que hay que volver a elegir.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Ingreso y salida</b> {'*'}</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Un solo calendario: el primer clic marca el ingreso y el segundo la salida. Al lado se ve cuántas noches son. El ingreso puede ser como mucho <b>8 días atrás</b>, o los que el establecimiento eligió en <b>Días hacia atrás</b> de <b>Campos de Cargar Reserva</b>; un <b>administrador</b> de la cuenta puede elegir cualquier fecha anterior. Si eliges el mismo día dos veces, es un <b>day use</b> (sección 7).</td></tr>
-    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Tarifario</b> {'*'}</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El plan tarifario de la reserva. Cada opción muestra su moneda y si es NET (sin impuestos) o FINAL (con impuestos). Viene elegido el <b>tarifario maestro</b> de tu establecimiento, el que se configura en <b>Establecimientos</b>; si no tiene, el primero de la lista.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Tarifario</b> {'*'}</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El plan tarifario de la reserva. Cada opción muestra su moneda y si es NET (sin impuestos) o FINAL (con impuestos). Viene elegido el <b>tarifario maestro</b> de tu establecimiento, el que se configura en <b>Establecimientos</b>; si no tiene, el primero de la lista. Si el titular o el contacto de <b>Facturar a</b> tiene un <b>convenio</b> vinculado, queda elegido el tarifario del convenio y debajo dice <b>Tarifario del convenio</b>. Puedes elegir otro: con <b>Usar el tarifario del convenio</b> vuelves al del convenio.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Mutadores</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El origen de la reserva: de dónde vino (teléfono, mostrador, una agencia…). Si tu hotel configuró uno predeterminado en <b>Campos de Cargar Reserva</b>, aparece elegido y lo puedes cambiar. Si no eliges ninguno, queda <b>Directo</b>.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Moneda</b> {'*'}</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La moneda de la reserva. Viene la <b>moneda por defecto</b> de tu punto de venta, aunque el tarifario esté en otra, y ofrece las <b>monedas disponibles</b> que tiene habilitadas. Si el tarifario está en otra moneda, aparece la cotización (por ejemplo, <i>1 USD = 1570 ARS</i>): con Tarifa <b>Plan tarifario</b>, la tarifa del plan se convierte con esa cotización. Si cambias la moneda, se vuelve a convertir.</td></tr>
     <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Idioma</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El idioma de la reserva, para los mails y la confirmación del huésped. Viene el de tu punto de venta.</td></tr>
@@ -282,16 +282,29 @@ Cuando el huésped reserva un tipo de habitación y todavía no sabes cuál le v
 </div>
 *Modo **Por categoría**: se reservan 2 Doble Superior sin elegir cuáles. La Suite no tiene cupo en esas fechas.*
 
-1. Con **+** y **−** elige cuántas habitaciones reservas de cada categoría. No deja pasar del cupo libre; una categoría sin cupo dice *"Sin cupo en estas fechas"*.
+1. Con **+** y **−** elige cuántas habitaciones reservas de cada categoría. No deja pasar del cupo libre, salvo que puedas sobrevender (más abajo); una categoría sin cupo dice *"Sin cupo en estas fechas"*.
 2. Cada habitación agregada tiene sus Detalles (huéspedes y camas) y su tarifa diaria, que se precarga del plan tarifario como en cualquier habitación.
 3. Si quieres que el sistema elija las habitaciones por ti, prende **Asignar las habitaciones al guardar** (aparece debajo de las categorías apenas sumas una). Viene apagado.
 4. Carga la reserva. Con el switch apagado, las habitaciones quedan **sin asignar** y ya ocupan cupo de su categoría en el plano, el motor y los canales. Con el switch prendido, cada una recibe una habitación libre de su categoría para toda la estadía, igual que con **Auto asignar**, y el aviso de reserva cargada dice cuántas se asignaron.
 
 - **Se puede combinar** con habitaciones elegidas: elige unas en **Elegir habitación** y suma otras en **Por categoría**.
-- **Si el cupo cambió** (cambiaste las fechas o se ocupó mientras cargabas), el formulario avisa en esa categoría y no deja cargar hasta que quites las que sobran. Si igual se ocupa en el último momento, la reserva no se carga y el aviso dice qué categoría y qué noche.
+- **Si el cupo cambió** (cambiaste las fechas o se ocupó mientras cargabas), el formulario avisa en esa categoría y no deja cargar hasta que quites las que sobran. Si igual se ocupa en el último momento, la reserva no se carga y el aviso dice qué categoría y qué noche. Quien puede sobrevender tiene la opción de confirmarla.
 - **Asignar al guardar — NUEVO.** Sirve para grupos grandes donde no importa qué habitación le toca a cada uno: no hace falta entrar después a la reserva ni asignarlas una por una. Si alguna no se puede asignar porque no hay una misma habitación libre toda la estadía, queda sin asignar y el aviso de reserva cargada te lo dice.
 - **Con el switch apagado, la habitación no se asigna sola.** Asígnala cuando quieras: desde el plano (botón **Sin asignar**), desde la reserva (**Asignar habitación** o **Auto asignar**) o abriendo la reserva desde la lista.
 - Necesita al menos una noche y no admite **early check-in** ni **late check-out**: agrégalos después de asignar la habitación.
+
+### Sobreventa: cargar por encima del cupo — NUEVO
+
+Un **administrador** puede cargar más habitaciones de una categoría que las que le quedan libres. Los demás usuarios necesitan el permiso **Sobreventa**, que viene **apagado para todos**: se prende en **Usuarios**, en la **Seguridad** de cada usuario.
+
+1. En **Por categoría**, suma las habitaciones que necesitas aunque pasen del cupo. La categoría avisa: *"Pediste 4 y quedan 3 libres en estas fechas: al cargar la reserva tendrás que confirmar la sobreventa."*
+2. Al cargar la reserva se abre el aviso **No hay habitaciones libres suficientes**, con cada categoría, cuántas habitaciones faltan y en qué noches.
+3. Toca **Confirmar sobreventa** para cargarla, o **Cancelar** para volver al formulario sin perder lo cargado.
+
+- **La habitación queda sin asignar** y el plano muestra la categoría en **negativo**, hasta que se libere una. Nunca quedan dos reservas en la misma habitación.
+- **Queda registrado** en la reserva quién autorizó la sobreventa.
+- **También se aplica en Presupuestar**, al cerrar el presupuesto como reserva, y **al pasar una consulta a reserva**. Sin el permiso, una consulta sin cupo no pasa a reserva: el aviso dice qué categoría, cuántas habitaciones faltan y en qué noches, y la consulta queda como estaba.
+- **El motor y los canales no cambian**: siguen vendiendo solo lo que hay libre.
 
 ---
 
@@ -623,13 +636,19 @@ Es así a propósito: al elegir otro plan, el switch vuelve a lo que dice el pla
 Pídele a un administrador del hotel que, en **Campos de Cargar Reserva**, ponga **Sumar impuestos a la tarifa** en **Apagado: ya incluidos**. Así el switch arranca apagado en todas las reservas y la tarifa que cargas queda con los impuestos incluidos, sin tocar el plan tarifario ni el motor de reservas.
 
 **¿Por qué viene elegido ese tarifario?**
-Es el tarifario maestro de tu establecimiento, el que se configura en Establecimientos. Puedes elegir otro.
+Es el tarifario maestro de tu establecimiento, el que se configura en Establecimientos, o el del convenio de la empresa, agencia o persona que elegiste. Puedes elegir otro.
+
+**Elegí una empresa con convenio y no cambió el tarifario.**
+Revisa en la ficha del contacto, en **Acuerdos y control**, que el convenio esté activado. Solo aparecen ahí los de tipo **Usuarios registrados (B1)**, que se crean en **Acuerdos de venta**. El convenio también tiene que ser de este establecimiento y tener un tarifario. No hace falta que el contacto tenga usuario. Si ya habías elegido un tarifario a mano, se respeta: toca **Usar el tarifario del convenio**.
 
 **Quiero vender una habitación para usar durante el día, sin noche.**
 Elige el mismo día como ingreso y salida y prende Early check-in, Late check-out o los dos (sección 7).
 
 **El huésped reservó una categoría, pero todavía no sé qué habitación le voy a dar.**
 En Habitaciones elige **Por categoría**: ves el cupo libre de cada categoría para esas fechas y reservas las que necesites; quedan sin asignar hasta que las asignes desde el plano o la reserva (sección 8).
+
+**Necesito cargar una reserva y la categoría no tiene cupo.**
+Si eres administrador o tienes el permiso **Sobreventa**, cárgala en **Por categoría** y confírmala (sección 8). Si no, pídeselo a un administrador.
 
 **Cargo grupos por categoría y no me importa qué habitación le toca a cada uno.**
 En **Por categoría**, prende **Asignar las habitaciones al guardar**: al cargar la reserva, el sistema asigna cada habitación a una libre de su categoría, como **Auto asignar** (sección 8).
