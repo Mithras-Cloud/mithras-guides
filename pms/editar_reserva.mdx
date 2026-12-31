@@ -429,6 +429,39 @@ El pago deja de figurar en la primera reserva y aparece en la otra, con la misma
 
 En esos casos la ventana dice el motivo. La opción no aparece para los usuarios con **Restringir anulación de pagos**.
 
+### Mover consumos a otra reserva — NUEVO
+
+Un consumo se cargó en la reserva equivocada, o el huésped quiere que lo pague otra: muévelo sin borrarlo ni cargarlo de nuevo.
+
+1. En **Habitaciones y huéspedes**, abre el folio, marca los consumos y elige **Mover consumos**. También puedes hacerlo desde la ventana de consumos del folio, con **Mover al folio**.
+2. Elige **Otra reserva**. Para pasarlos a otro folio de la misma reserva, usa **Esta reserva**.
+3. Elige la reserva de destino. La ventana ya muestra las otras reservas del mismo huésped; si no está ahí, búscala por número o por nombre.
+4. Si esa reserva tiene varios folios, elige en cuál quedan.
+5. Revisa el saldo de las dos reservas, antes y después, y confirma.
+
+Los consumos conservan su fecha, su precio y sus impuestos. El saldo de las dos reservas se recalcula, y en el **Registro** de ambas queda quién lo hizo y cuándo.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Cómo funciona</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Reserva de destino</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Del mismo hotel y vigente. A una reserva cancelada no se le pueden mover consumos.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Folio</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Tiene que estar abierto, sin facturar y en la misma moneda. Si la reserva no tiene ninguno así, se crea el folio <b>Consumos</b> al confirmar.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Consumos del restaurante</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El descuento, la propina y el cubierto van con su comanda. Si la comanda los tiene, marca todos sus consumos.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Permisos</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Los mismos que para mover consumos entre folios.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Vista anterior del PMS</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Está la misma opción, en <b>Mover consumos</b> y en la ventana de consumos del folio.</td></tr>
+  </tbody>
+</table>
+
+**No se puede mover a otra reserva:**
+
+- el alojamiento, el early check-in, el late check-out y las cocheras o espacios agregados;
+- un consumo ya facturado, o de un folio cerrado;
+- el descuento de un pago o el recargo por cuotas, que quedan con su pago;
+- un adicional que vino con el presupuesto: quítalo aquí y agrégalo en la otra reserva;
+- un consumo de una mesa que sigue abierta en el restaurante.
+
+En esos casos la ventana dice el motivo de cada uno. Quítalos de la selección para mover el resto. Los pagos se pasan desde **Pagos**, con **Pasar a otra reserva**.
+
 ### Dividir una reserva en dos — NUEVO
 
 Dos familias reservaron juntas y cada una quiere su propia reserva: separa las habitaciones sin cancelar ni volver a cargar nada.
@@ -556,6 +589,9 @@ Con **Agregar y quitar habitaciones** se puede solo antes del ingreso. Si la res
 
 **El huésped canceló y quiere usar la seña en otra reserva.**
 En **Pagos** de la reserva cancelada, elige **Pasar a otra reserva** en las acciones del pago.
+
+**Cargué un consumo en la reserva equivocada.**
+Marca el consumo en su folio, elige **Mover consumos → Otra reserva** y busca la reserva correcta.
 
 **Dos familias están en la misma reserva y quieren pagar por separado.**
 Si solo necesitan facturas separadas, usa un folio por habitación. Si cada una quiere su propia reserva, elige **Dividir reserva** en **Más acciones**.
