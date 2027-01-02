@@ -279,12 +279,30 @@ Cuando una reserva tiene saldo sin cobrar, el check-out lo avisa en rojo antes d
   </tbody>
 </table>
 
+### Habitaciones y huéspedes, más clara — NUEVO
+
+Es la misma vista en el nuevo Pxsol y en el PMS. Arriba eliges qué ver:
+
+- **Habitaciones**: cada una muestra en dos líneas la habitación, las fechas, los huéspedes, la limpieza, el total y el saldo. Despliégala para ver la tarifa de cada noche, los huéspedes y los folios.
+- **Huéspedes**: todos los de la reserva, por habitación.
+- **Folios**: todos los folios, con el total, lo pagado y el saldo de la reserva.
+
+**Qué botón usar:**
+
+- **El botón destacado** de cada habitación es lo que toca hacer en ese momento: **Asignar habitación**, **Check in** o **Check out**.
+- **El menú ⋯** de la habitación reúne el resto: editar, mover, agregar un período, early check-in, late check-out, limpieza, bloquear, marcar, imprimir su ficha y borrar.
+- **Agregar**, arriba, suma una habitación, un espacio, un huésped o un folio.
+
+**Varias habitaciones a la vez:** márcalas y aparecen los botones para hacer el check in, el check out, editarlas o borrarlas juntas. **Ficha de check-in** imprime solo las marcadas; sin marcar ninguna, imprime todas.
+
+Si al hacer el check in otra reserva todavía ocupa la habitación, el aviso tiene el botón **Abrir reserva** para ir a esa reserva.
+
 ### Early check-in y late check-out de una habitación — NUEVO
 
-En **Habitaciones y huéspedes**, cada habitación asignada tiene dos botones: **Early check-in** y **Late check-out** (**ECI** y **LCO** en la vista anterior del PMS). Se ven en verde cuando están activos.
+En **Habitaciones y huéspedes**, abre el menú **⋯** de la habitación y elige **Early check-in** o **Late check-out**. Cuando están activos, se ven en verde en la habitación.
 
-1. **Toca el botón.** Una ventana dice cuánto se suma al folio y qué día queda ocupada la habitación: la noche anterior a la entrada con early check-in, o el día de salida con late check-out.
-2. **Confirma con Activar.** Para quitarlo, toca el mismo botón y confirma con **Quitar**: la ventana dice cuánto sale del folio y qué día se libera.
+1. **Elige la opción.** Una ventana dice cuánto se suma al folio y qué día queda ocupada la habitación: la noche anterior a la entrada con early check-in, o el día de salida con late check-out.
+2. **Confirma con Activar.** Para quitarlo, toca la etiqueta verde de la habitación y confirma con **Quitar**: la ventana dice cuánto sale del folio y qué día se libera.
 
 - **El importe** es el porcentaje que configuró el establecimiento sobre el promedio por noche de esa habitación. Sin porcentaje configurado, se activa sin sumar ningún cargo, y la ventana lo avisa.
 - **Las noches no cambian**: conservan su precio, también si se acordó a mano o ya están facturadas.
@@ -299,32 +317,36 @@ La ventana dice el motivo y no deja confirmar si:
 
 ### Limpieza y consumos sin abrir la habitación — NUEVO
 
-En **Habitaciones y huéspedes**, la cabecera de cada habitación permite hacer dos cosas sin desplegarla:
+En **Habitaciones y huéspedes**, puedes hacer dos cosas sin desplegar la habitación:
 
 - **Cambiar la limpieza.** Haz clic en la etiqueta **Sucia** o **Limpia** y elige el estado. Se guarda en el momento. Al pasar a **Limpia** o **Limpia e inspeccionada**, solo pregunta por las sábanas si el cambio está pendiente. Para dejar una observación, elige la última opción de la lista.
-- **Agregar consumo.** El botón está al lado de **Early check-in** y **Late check-out**, y abre los consumos del folio de esa habitación. Aparece cuando la habitación ya tiene un folio.
+- **Agregar consumo.** El botón está al lado del botón destacado de la habitación, y abre los consumos del folio de esa habitación. Aparece cuando la habitación ya tiene un folio.
 
 Para cambiar la limpieza hace falta el permiso de escritura en **Housekeeping**; sin él, la etiqueta solo informa. Cada cambio queda en el **Registro** de la reserva con el usuario que lo hizo.
 
 ### Fechas y huéspedes desde la habitación — NUEVO
 
-En la cabecera de cada habitación, las etiquetas también sirven para editar:
+Los datos de cada habitación también sirven para editar:
 
 - **Noches, entrada o salida.** Haz clic en cualquiera de las tres para cambiar las fechas, el early check-in, el late check-out y la tarifa de cada noche.
 - **Huéspedes.** Haz clic en la cantidad para cambiar los adultos, los niños y los bebés, y también las mascotas si tu hotel las usa. El precio no cambia.
 
 Se guarda igual que en **Editar habitación**: revisa la disponibilidad, pide confirmación y deja el cambio en el **Registro** con el usuario que lo hizo. Si tu usuario no puede editar tarifas, los importes se ven pero no se modifican.
 
-Las etiquetas se pueden usar cuando la habitación ya está asignada y la reserva se puede editar. En los demás casos, solo informan.
+Se pueden usar cuando la habitación ya está asignada y la reserva se puede editar. En los demás casos, solo informan.
 
 ### Web check-in de la reserva — NUEVO
 
-Arriba de las habitaciones se ve si el web check-in está **pendiente** o **completo**, y desde ahí puedes:
+Si tu hotel tiene contratado el web check-in, la cabecera de la reserva muestra siempre si está **pendiente** o **completo**.
 
-- **Marcar como realizado**, si el huésped ya dio sus datos en recepción. Pide confirmación y no se puede deshacer.
+En la pestaña **Avanzado** puedes:
+
+- **Marcar como realizado** el web check-in, si el huésped ya dio sus datos en recepción. Pide confirmación y no se puede deshacer.
 - **Activar o desactivar el aviso** automático de esa reserva.
 
-En el mismo lugar aparecen el código externo, el código promocional y los datos del vuelo, cuando la reserva los tiene. El resto de los datos de la reserva sigue en la pestaña **Avanzado**.
+### Llegada, vuelo y código promocional a la vista — NUEVO
+
+La cabecera de la reserva también muestra la hora de llegada, el vuelo y el código promocional, cuando la reserva los tiene. Se ven en todas las pestañas.
 
 ### Tarifa al cambiar una habitación de categoría — NUEVO
 
@@ -345,7 +367,7 @@ Si una habitación pasa a otra categoría, eliges qué hacer con la tarifa. La p
 - **Con huéspedes alojados**, si el cambio es **Desde hoy** no se pregunta: la tarifa se edita después, en la habitación nueva.
 - **Si tu usuario no puede editar tarifas**, la pregunta no aparece y se mantiene la actual.
 
-En la vista anterior del PMS funciona igual, en **Habitaciones y Huéspedes**.
+En el PMS funciona igual.
 
 ### Régimen de comidas de una habitación — NUEVO
 
@@ -364,7 +386,7 @@ La reserva muestra qué comidas le corresponden a cada habitación, también cua
 
 **Para cambiarlo:**
 
-1. En **Habitaciones y huéspedes**, abre las acciones de la habitación y elige **Editar habitación**. Para varias a la vez, selecciónalas y usa **Editar varias**.
+1. En **Habitaciones y huéspedes**, abre el menú **⋯** de la habitación y elige **Editar habitación**. Para varias a la vez, selecciónalas y usa **Editar varias**.
 2. En **Régimen de comidas**, elige el que corresponda. **Solo alojamiento** deja marcado que esa estadía no incluye desayuno, aunque su plan lo tenga.
 3. Guarda los cambios.
 
@@ -505,14 +527,14 @@ Dos habitaciones que comparten folio salen juntas. En todos los casos la ventana
 
 **Permisos:** hace falta poder editar tarifas o tener **Agregar y quitar habitaciones**, que permite dividir solo antes del ingreso. Con **Restringir anulación de pagos** puedes dividir la reserva, pero los pagos quedan en la original.
 
-En la vista anterior del PMS, el botón está en **Habitaciones y Huéspedes**, arriba de la lista de habitaciones. Si el titular nuevo todavía no existe, créalo antes en **Contactos**.
+En el PMS, el botón también está en **Habitaciones y Huéspedes**, arriba de la lista de habitaciones. Si el titular nuevo todavía no existe, créalo antes en **Contactos**.
 
 ### Agregar una cochera u otro espacio — NUEVO
 
 Suma una cochera, un salón u otro espacio a una reserva ya cargada, con su propio precio.
 
 1. Abre la reserva y entra en **Habitaciones y huéspedes**.
-2. Elige **Agregar espacio**. Aparecen solo los espacios libres en esas fechas.
+2. Toca **Agregar** y elige **Agregar espacio**. Aparecen solo los espacios libres en esas fechas.
 3. Marca el que necesitas y revisa la tarifa por noche. Si el plan no tiene tarifa para ese espacio, escríbela.
 4. Confirma.
 
@@ -525,8 +547,6 @@ El espacio queda en la reserva con su propio folio y su importe se suma al total
 - al quitarlo o cancelar la reserva, vuelve a estar libre para todos.
 
 Un administrador elige qué se comparte. Está explicado en la guía **Plano de Ocupación**, en **Espacios compartidos entre establecimientos**.
-
-En la vista anterior del PMS, el botón también está en **Habitaciones y Huéspedes**, debajo de la lista de habitaciones.
 
 ### Agregar y quitar habitaciones sin editar tarifas — NUEVO
 
@@ -575,8 +595,8 @@ Es a propósito: quien entra no hereda el check-in ni los datos del viaje del qu
 **No puedo cambiar las fechas.**
 La reserva tiene habitaciones asignadas: las fechas se cambian desde **Habitaciones y huéspedes** o estirando la reserva en el plano.
 
-**No veo los botones de early check-in y late check-out.**
-Aparecen en las habitaciones ya asignadas, mientras la reserva se puede editar. Sin habitación asignada, o en una reserva finalizada, no están.
+**No veo early check-in ni late check-out.**
+Aparecen en el menú **⋯** de las habitaciones ya asignadas, mientras la reserva se puede editar. Sin habitación asignada, o en una reserva finalizada, no están.
 
 **¿Cómo marco que una estadía no incluye desayuno?**
 Edita la habitación y elige **Solo alojamiento** en **Régimen de comidas**. El precio no cambia.
